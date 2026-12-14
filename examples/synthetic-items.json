@@ -1,0 +1,530 @@
+{
+  "_note": "Synthetic items only. Countries, sources and actors are placeholders. Reference as-of date: 2030-03-31.",
+  "items": [
+    {
+      "id": "SYN01",
+      "known_date": "2030-03-01",
+      "event_date": "2030-03-01",
+      "title": "Synthetic incident item 1",
+      "country": "Country A",
+      "sector": "cloud",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-a.example/synthetic/1",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN02",
+      "known_date": "2030-03-04",
+      "event_date": "2030-03-04",
+      "title": "Synthetic incident item 2",
+      "country": "Country A",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-b.example/synthetic/2",
+      "source_class": "S1",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN03",
+      "known_date": "2030-03-22",
+      "event_date": "2030-03-22",
+      "title": "Synthetic incident item 3",
+      "country": "Country B",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "claim-denied"
+      ],
+      "status": "denied",
+      "kind": "incident",
+      "source": "https://news-c.example/synthetic/3",
+      "source_class": "S1",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN04",
+      "known_date": "2030-03-05",
+      "event_date": "2030-03-05",
+      "title": "Synthetic incident item 4",
+      "country": "Country A",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-a.example/synthetic/4",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN05",
+      "known_date": "2030-03-07",
+      "event_date": "2030-03-07",
+      "title": "Synthetic incident item 5",
+      "country": "Country B",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-b.example/synthetic/5",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN06",
+      "known_date": "2030-03-09",
+      "event_date": "2030-03-09",
+      "title": "Synthetic incident item 6",
+      "country": "Country C",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-c.example/synthetic/6",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN07",
+      "known_date": "2030-03-10",
+      "event_date": "2030-03-10",
+      "title": "Synthetic incident item 7",
+      "country": "Country A",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-d.example/synthetic/7",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN08",
+      "known_date": "2030-03-12",
+      "event_date": "2030-03-12",
+      "title": "Synthetic incident item 8",
+      "country": "Country B",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-e.example/synthetic/8",
+      "source_class": "S4",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN09",
+      "known_date": "2030-03-14",
+      "event_date": "2030-03-14",
+      "title": "Synthetic incident item 9",
+      "country": "Country A",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-a.example/synthetic/9",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN10",
+      "known_date": "2030-03-16",
+      "event_date": "2030-03-16",
+      "title": "Synthetic incident item 10",
+      "country": "Country C",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-b.example/synthetic/10",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN11",
+      "known_date": "2030-03-18",
+      "event_date": "2030-03-18",
+      "title": "Synthetic incident item 11",
+      "country": "Country B",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "data-extortion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-c.example/synthetic/11",
+      "source_class": "S4",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN12",
+      "known_date": "2030-03-19",
+      "event_date": "2030-03-19",
+      "title": "Synthetic incident item 12",
+      "country": "Country A",
+      "sector": "water",
+      "actor": "unattributed",
+      "tags": [
+        "ics-ot-sabotage"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-d.example/synthetic/12",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN13",
+      "known_date": "2030-03-21",
+      "event_date": "2030-03-21",
+      "title": "Synthetic incident item 13",
+      "country": "Country C",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "long-dwell"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-e.example/synthetic/13",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN14",
+      "known_date": "2030-03-23",
+      "event_date": "2030-03-23",
+      "title": "Synthetic incident item 14",
+      "country": "Country B",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "ddos",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-a.example/synthetic/14",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN15",
+      "known_date": "2030-03-25",
+      "event_date": "2030-03-25",
+      "title": "Synthetic incident item 15",
+      "country": "Country A",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "credential-theft"
+      ],
+      "status": "unverified",
+      "kind": "incident",
+      "source": "https://news-f.example/synthetic/15",
+      "source_class": "S5",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN16",
+      "known_date": "2030-03-11",
+      "event_date": "2030-03-11",
+      "title": "Synthetic incident item 16",
+      "country": "Country A",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-a.example/synthetic/16",
+      "source_class": "S2",
+      "notes": "synthetic",
+      "actor_class": "ai-framework",
+      "attribution": "A3"
+    },
+    {
+      "id": "SYN17",
+      "known_date": "2030-03-17",
+      "event_date": "2030-03-17",
+      "title": "Synthetic incident item 17",
+      "country": "Country B",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-d.example/synthetic/17",
+      "source_class": "S2",
+      "notes": "synthetic",
+      "actor_class": "ai-framework",
+      "attribution": "A2"
+    },
+    {
+      "id": "SYN18",
+      "known_date": "2030-03-26",
+      "event_date": "2030-03-26",
+      "title": "Synthetic incident item 18",
+      "country": "Country C",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-c.example/synthetic/18",
+      "source_class": "S2",
+      "notes": "synthetic",
+      "actor_class": "ai-framework",
+      "attribution": "A3"
+    },
+    {
+      "id": "SYN19",
+      "known_date": "2030-03-08",
+      "event_date": "2030-03-08",
+      "title": "Synthetic incident item 19",
+      "country": "Country A",
+      "sector": "government",
+      "actor": "Example Actor A (self-claimed)",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-g.example/synthetic/19",
+      "source_class": "S4",
+      "notes": "synthetic",
+      "actor_class": "state-linked-theater",
+      "attribution": "A2"
+    },
+    {
+      "id": "SYN20",
+      "known_date": "2030-03-20",
+      "event_date": "2030-03-20",
+      "title": "Synthetic incident item 20",
+      "country": "Country B",
+      "sector": "government",
+      "actor": "Example Actor A (self-claimed)",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-g.example/synthetic/20",
+      "source_class": "S4",
+      "notes": "synthetic",
+      "actor_class": "state-linked-theater",
+      "attribution": "A2"
+    },
+    {
+      "id": "SYN21",
+      "known_date": "2030-03-27",
+      "event_date": "2030-03-27",
+      "title": "Synthetic incident item 21",
+      "country": "Country A",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-h.example/synthetic/21",
+      "source_class": "S3",
+      "notes": "synthetic",
+      "event_key": "syn-event-1",
+      "campaign_id": "syn-campaign-1"
+    },
+    {
+      "id": "SYN22",
+      "known_date": "2030-03-28",
+      "event_date": "2030-03-28",
+      "title": "Synthetic incident item 22",
+      "country": "Country A",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-i.example/synthetic/22",
+      "source_class": "S2",
+      "notes": "synthetic",
+      "event_key": "syn-event-1",
+      "campaign_id": "syn-campaign-1",
+      "status_history": [
+        {
+          "date": "2030-03-28",
+          "status": "verified"
+        }
+      ]
+    },
+    {
+      "id": "SYN23",
+      "known_date": "2030-03-15",
+      "event_date": "2030-03-15",
+      "title": "Synthetic incident item 23",
+      "country": "Region X",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-j.example/synthetic/23",
+      "source_class": "S1",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN24",
+      "known_date": "2030-03-22",
+      "event_date": "2030-03-22",
+      "title": "Synthetic incident item 24",
+      "country": "Region X",
+      "sector": "ports",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-k.example/synthetic/24",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN25",
+      "known_date": "2030-03-29",
+      "event_date": "2030-03-29",
+      "title": "Synthetic incident item 25",
+      "country": "Country C",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress",
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-l.example/synthetic/25",
+      "source_class": "S2",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN26",
+      "known_date": "2030-03-30",
+      "event_date": "2030-03-30",
+      "title": "Synthetic incident item 26",
+      "country": "Country A",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news-m.example/synthetic/26",
+      "source_class": "S1",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN27",
+      "known_date": "2030-03-24",
+      "event_date": "2030-03-24",
+      "title": "Synthetic incident item 27",
+      "country": "Country B",
+      "sector": "government",
+      "actor": "Example Actor A (named in an official notice)",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://news-n.example/synthetic/27",
+      "source_class": "S3",
+      "notes": "synthetic",
+      "actor_role": "target-of-response",
+      "actor_class": "state-linked-theater",
+      "attribution": "A3"
+    },
+    {
+      "id": "SYN28",
+      "known_date": "2030-03-26",
+      "event_date": "2030-03-26",
+      "title": "Synthetic context item 28",
+      "country": "International",
+      "sector": "media",
+      "actor": "unattributed",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://news-o.example/synthetic/28",
+      "source_class": "S3",
+      "notes": "synthetic"
+    },
+    {
+      "id": "SYN29",
+      "known_date": "2030-03-28",
+      "event_date": "2030-03-28",
+      "title": "Synthetic context item 29",
+      "country": "International",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://news-p.example/synthetic/29",
+      "source_class": "S5",
+      "notes": "synthetic"
+    }
+  ]
+}

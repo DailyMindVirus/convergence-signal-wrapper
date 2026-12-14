@@ -1,0 +1,12 @@
+[
+  {
+    "link_id": "LK-SYN-001",
+    "type": "LK1",
+    "item_ids": [
+      "SYN19",
+      "SYN20"
+    ],
+    "claim": "An official notice names the same actor across both items.",
+    "status": "verified"
+  }
+]

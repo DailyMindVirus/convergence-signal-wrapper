@@ -1,0 +1,140 @@
+{
+  "id": "ai-misuse-warning",
+  "name": "AI-misuse warning template (public warnings about AI-enabled cyberattacks and open-weight models)",
+  "provenance": {
+    "file": "templates/gates-rogue-ai.json",
+    "origin": "derived from the detector template originally named gates_ai_warnings",
+    "speaker_metadata": "Public statements by Bill Gates, 29 Nov to 11 Dec 2026. Metadata only: never used in scoring."
+  },
+  "what_it_is": "Public statements, not an exercise: a conference appearance, an interview, an open letter to a legislature, and a broadcast interview, made between 29 Nov and 11 Dec 2026.",
+  "described_scenario": [
+    "AI-assisted attack teams, especially using open-weight models with safeguards removed, succeed against hospital, bank and grid software.",
+    "AI tooling finds flaws and can disrupt or scramble digital systems, possibly without visible monitoring signals.",
+    "A significant cyber event reaches the news in most weeks over the next several years.",
+    "Autonomous attack agents that probe systems for vulnerabilities increase the volume of sophisticated attacks."
+  ],
+  "scope_limit": "Structural similarity only. Scores say how much the shape of current public events resembles the described scenario. They never infer motive, planning, coordination or foreknowledge by the speaker or anyone else.",
+  "timing_caveat": "These statements were made while the incident wave they describe was already under way. A match shows the description fits events, not that anyone knew in advance.",
+  "named_actor_roles": [
+    {
+      "id": "attack-teams-using-ai-tools",
+      "match_tags": [
+        "ai-assisted-intrusion",
+        "autonomous-exploitation"
+      ]
+    },
+    {
+      "id": "autonomous-ai-attack-agents",
+      "match_tags": [
+        "autonomous-exploitation"
+      ]
+    },
+    {
+      "id": "open-weight-model-releases",
+      "match_tags": [
+        "open-weight-model-used"
+      ]
+    },
+    {
+      "id": "government-regulators",
+      "match_tags": [
+        "institutional-emergency"
+      ]
+    }
+  ],
+  "target_sectors": [
+    {
+      "id": "health-hospitals",
+      "match_sectors": [
+        "health"
+      ]
+    },
+    {
+      "id": "banks-finance",
+      "match_sectors": [
+        "finance"
+      ]
+    },
+    {
+      "id": "electric-grid-energy",
+      "match_sectors": [
+        "energy"
+      ]
+    },
+    {
+      "id": "water",
+      "match_sectors": [
+        "water"
+      ]
+    },
+    {
+      "id": "government-digital-systems",
+      "match_sectors": [
+        "government",
+        "military",
+        "intelligence",
+        "courts"
+      ]
+    },
+    {
+      "id": "businesses-all-sizes",
+      "match_sectors": [
+        "manufacturing",
+        "retail",
+        "consumer",
+        "tech",
+        "insurance",
+        "education",
+        "food"
+      ]
+    }
+  ],
+  "scenario_features": [
+    {
+      "id": "ai-assisted-intrusion",
+      "match_tags": [
+        "ai-assisted-intrusion",
+        "autonomous-exploitation"
+      ]
+    },
+    {
+      "id": "autonomous-probing-agents",
+      "match_tags": [
+        "autonomous-exploitation"
+      ]
+    },
+    {
+      "id": "open-weight-safeguards-stripped",
+      "match_tags": [
+        "open-weight-model-used"
+      ]
+    },
+    {
+      "id": "systems-disrupted-or-scrambled",
+      "match_tags": [
+        "service-disruption"
+      ]
+    },
+    {
+      "id": "unseen-long-dwell",
+      "match_tags": [
+        "long-dwell"
+      ]
+    },
+    {
+      "id": "weekly-cadence",
+      "computed": "weeks in last 28 days with >=1 verified cyber incident, divided by 4"
+    }
+  ],
+  "sequence": [
+    "P2",
+    "P4",
+    "P5"
+  ],
+  "sources": [
+    "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms (opened 14 Dec 2026)",
+    "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks (opened 14 Dec 2026)",
+    "https://www.gatesnotes.com/an-open-letter-to-congress (opened 14 Dec 2026)",
+    "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html (opened 14 Dec 2026)"
+  ]
+}

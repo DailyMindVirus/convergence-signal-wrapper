@@ -1,0 +1,150 @@
+{
+  "id": "pandemic-tabletop",
+  "name": "Pandemic tabletop template (a public exercise on a fictional pandemic scenario)",
+  "provenance": {
+    "file": "templates/event-201.json",
+    "origin": "derived from the detector template originally named event201",
+    "exercise": "Event 201, 18 Oct 2019, New York"
+  },
+  "what_it_is": "A public 3.5-hour tabletop exercise built on a fictional scenario, hosted by the Johns Hopkins Center for Health Security with the World Economic Forum and the Bill & Melinda Gates Foundation. 15 business, government and public-health leaders played. The host says the inputs were fictional and it is a training resource.",
+  "organizers_metadata": [
+    "Johns Hopkins Center for Health Security",
+    "World Economic Forum",
+    "Bill & Melinda Gates Foundation"
+  ],
+  "organizers_used_in_scoring": false,
+  "scenario_summary": "Starts quietly on pig farms in Brazil, spreads in healthcare settings, explodes in dense South American megacities, exported by air to Portugal, the US and China, no country can keep control, no vaccine in year one, cases double weekly early on, economic and societal consequences grow; scenario ends at 18 months with 65 million deaths.",
+  "scope_limit": "Structural similarity only. This is a pandemic template: against a cyber-led set of events its scenario features are expected to score low, and a 'shape only' band is the expected result. Nothing is inferred about the exercise organizers or participants.",
+  "timing_caveat": "The exercise is a fictional training scenario from 2019.",
+  "note_on_wording": "The word 'lockdown' is not encoded as a feature because the opened source page does not use it.",
+  "named_actor_roles": [
+    {
+      "id": "governments",
+      "match_tags": [
+        "institutional-emergency"
+      ]
+    },
+    {
+      "id": "public-health-authorities",
+      "match_sectors": [
+        "health"
+      ],
+      "match_tags": [
+        "pathogen-outbreak"
+      ]
+    },
+    {
+      "id": "global-business",
+      "match_sectors": [
+        "manufacturing",
+        "retail",
+        "consumer",
+        "food"
+      ]
+    },
+    {
+      "id": "airlines-travel",
+      "match_sectors": [
+        "aviation"
+      ]
+    },
+    {
+      "id": "finance",
+      "match_sectors": [
+        "finance",
+        "insurance"
+      ]
+    },
+    {
+      "id": "media-communications",
+      "match_sectors": [
+        "media",
+        "telecom"
+      ]
+    }
+  ],
+  "target_sectors": [
+    {
+      "id": "health",
+      "match_sectors": [
+        "health"
+      ]
+    },
+    {
+      "id": "travel-aviation",
+      "match_sectors": [
+        "aviation"
+      ]
+    },
+    {
+      "id": "trade-supply-chain",
+      "match_sectors": [
+        "shipping",
+        "ports",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "finance",
+      "match_sectors": [
+        "finance",
+        "insurance"
+      ]
+    },
+    {
+      "id": "communications-media",
+      "match_sectors": [
+        "media",
+        "telecom"
+      ]
+    }
+  ],
+  "scenario_features": [
+    {
+      "id": "novel-pathogen-outbreak",
+      "match_tags": [
+        "pathogen-outbreak"
+      ]
+    },
+    {
+      "id": "spread-in-healthcare-settings",
+      "match_tags": [
+        "healthcare-spread"
+      ]
+    },
+    {
+      "id": "air-travel-export",
+      "match_tags": [
+        "pathogen-air-export"
+      ]
+    },
+    {
+      "id": "exponential-case-growth",
+      "match_tags": [
+        "pathogen-exponential"
+      ]
+    },
+    {
+      "id": "economic-societal-consequences",
+      "match_tags": [
+        "supply-stress"
+      ]
+    },
+    {
+      "id": "countermeasure-gap",
+      "match_tags": [
+        "countermeasure-shortage"
+      ]
+    }
+  ],
+  "sequence": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+  ],
+  "sources": [
+    "https://centerforhealthsecurity.org/our-work/tabletop-exercises/event-201-pandemic-tabletop-exercise (opened 14 Dec 2026)"
+  ]
+}

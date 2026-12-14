@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "kind": "counts-only sample baseline",
+  "note": "Counts only. No incident names, victims, agencies, vessels, identifiers or links. Not a list of anything; it exists to show the shape of a baseline and to sanity-check an implementation.",
+  "window_days_approx": 35,
+  "items_total": 85,
+  "by_kind": {
+    "incident": 68,
+    "context": 16,
+    "watch": 1
+  },
+  "by_phase": {
+    "P1": 15,
+    "P2": 42,
+    "P3": "computed, not tagged",
+    "P4": 9,
+    "P5": 4,
+    "P6": 0,
+    "no_phase_context_or_watch": 17
+  },
+  "by_phase_note": "An item can sit in more than one phase, so phase counts can exceed items_total minus no-phase items.",
+  "by_verification_status": {
+    "all_items": {
+      "verified": 67,
+      "claimed": 13,
+      "unverified": 3,
+      "denied": 2
+    },
+    "incidents_only": {
+      "verified": 54,
+      "claimed": 10,
+      "unverified": 2,
+      "denied": 2
+    }
+  },
+  "by_sector": {
+    "government": 20,
+    "tech": 16,
+    "shipping": 9,
+    "finance": 8,
+    "aviation": 5,
+    "military": 5,
+    "food": 3,
+    "nuclear-research": 3,
+    "cloud": 2,
+    "consumer": 2,
+    "energy": 2,
+    "intelligence": 2,
+    "courts": 1,
+    "education": 1,
+    "health": 1,
+    "insurance": 1,
+    "manufacturing": 1,
+    "media": 1,
+    "ports": 1,
+    "retail": 1
+  },
+  "by_actor_class": {
+    "unknown": 53,
+    "state-linked-theater": 5,
+    "ai-framework": 6,
+    "not-applicable": 17,
+    "other-state": 4
+  },
+  "by_actor_class_note": "Primary class by the heuristic in data/baseline-format.md. Incidents only; context and watch items are counted as not-applicable."
+}

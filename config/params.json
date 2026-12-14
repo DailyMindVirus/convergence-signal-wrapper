@@ -1,0 +1,189 @@
+{
+  "spec_version": "0.1.0-draft",
+  "status": "v0.1 draft, not released, unvalidated. All values are judgment calls, not fitted to outcomes.",
+  "status_weights": {
+    "verified": 1,
+    "claimed": 0.5,
+    "unverified": 0.3,
+    "denied": 0.15
+  },
+  "confirmed_statuses": [
+    "verified"
+  ],
+  "phase_active_threshold": 25,
+  "phases": {
+    "P1": {
+      "name": "Official denial or minimization",
+      "weight": 0.05,
+      "half_life_days": {
+        "unconfirmed": 5,
+        "confirmed": 14
+      },
+      "k": 4,
+      "tags": [
+        "official-noncyber-cause",
+        "official-benign-explanation",
+        "precautionary-no-exploit",
+        "claim-denied"
+      ]
+    },
+    "P2": {
+      "name": "Scattered unconnected incidents",
+      "weight": 0.1,
+      "half_life_days": {
+        "unconfirmed": 7,
+        "confirmed": 21
+      },
+      "k": 8,
+      "tags": [
+        "intrusion",
+        "data-theft",
+        "third-party-compromise",
+        "ai-assisted-intrusion",
+        "autonomous-exploitation",
+        "precautionary-offline",
+        "ddos",
+        "data-extortion",
+        "ics-ot-sabotage",
+        "malware",
+        "credential-theft"
+      ]
+    },
+    "P3": {
+      "name": "Cross-border actor or method repetition",
+      "weight": 0.15,
+      "half_life_days": {
+        "unconfirmed": 10,
+        "confirmed": 30
+      },
+      "k": 2,
+      "tags": []
+    },
+    "P4": {
+      "name": "Supply, market or theater pressure",
+      "weight": 0.2,
+      "half_life_days": {
+        "unconfirmed": 5,
+        "confirmed": 14
+      },
+      "k": 2.5,
+      "tags": [
+        "supply-stress"
+      ]
+    },
+    "P5": {
+      "name": "Institutional emergency response",
+      "weight": 0.2,
+      "half_life_days": {
+        "unconfirmed": 7,
+        "confirmed": 21
+      },
+      "k": 2,
+      "tags": [
+        "institutional-emergency"
+      ]
+    },
+    "P6": {
+      "name": "Formal service suspension or official stop",
+      "weight": 0.3,
+      "half_life_days": {
+        "unconfirmed": 3,
+        "confirmed": 10
+      },
+      "k": 1,
+      "tags": [
+        "authority-stop"
+      ]
+    }
+  },
+  "bands": {
+    "watch_line": 40,
+    "escalation_threshold": 75,
+    "gate": {
+      "S_P5_min": 50,
+      "S_P6_min": 50
+    }
+  },
+  "watchlist": {
+    "critical_sectors": [
+      "government",
+      "military",
+      "intelligence",
+      "energy",
+      "water",
+      "finance",
+      "aviation",
+      "shipping",
+      "ports",
+      "health",
+      "telecom",
+      "nuclear-research",
+      "courts",
+      "food"
+    ],
+    "critical_sector_weight": 1,
+    "other_sector_weight": 0.6,
+    "hit_threshold": 40,
+    "actor_match": {
+      "min_countries": 2,
+      "window_days": 365
+    },
+    "method_match": {
+      "min_countries": 2,
+      "min_events": 3,
+      "window_days": 30,
+      "cap": 50
+    }
+  },
+  "template_scoring": {
+    "weights": {
+      "sectors": 0.3,
+      "scenario_features": 0.4,
+      "sequence": 0.15,
+      "actor_roles": 0.15
+    },
+    "window_days": 30,
+    "scenario_floor": 0.5,
+    "scenario_gate": 50,
+    "near_match": 60,
+    "partial_match": 40,
+    "confidence": {
+      "w_vs": 0.5,
+      "w_items": 0.3,
+      "w_sc": 0.2,
+      "items_cap": 6,
+      "high": 70,
+      "medium": 40
+    }
+  },
+  "actor_classes": [
+    "state-linked-theater",
+    "ai-framework",
+    "other-state",
+    "unknown"
+  ],
+  "attribution_weights": {
+    "A3": 1,
+    "A2": 0.6,
+    "A1": 0.3,
+    "A0": 0
+  },
+  "skeptic": {
+    "lambda": 0.5,
+    "caps": {
+      "SEP": 1,
+      "IND": 0.75,
+      "BASE": 0.5,
+      "GAP": 0
+    },
+    "verdict_threshold": 0.5
+  },
+  "evidence_confidence": {
+    "w_verified": 0.4,
+    "w_undissented": 0.3,
+    "w_independent": 0.3,
+    "high": 70,
+    "medium": 40
+  },
+  "wording": "Co-occurrence score of public events; not a forecast of intent, and not proof of one connected campaign."
+}
