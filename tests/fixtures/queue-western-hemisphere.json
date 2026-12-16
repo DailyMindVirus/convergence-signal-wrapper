@@ -1,0 +1,134 @@
+[
+  {
+    "id": "460980054b6f8762ebab80bb",
+    "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+    "published": "2026-12-15",
+    "summary": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-12-11 05:00:44 UTC 2026-12-11 05:00:44 UTC at epicenter Location 65.228°N 149.400°W Depth 5.00 km (3.11 mi)",
+    "feed": "usgs",
+    "region": "Global",
+    "source_class": "S1",
+    "integrity": {
+      "invisible_chars": 0,
+      "unicode_tag_chars": 0,
+      "instruction_like_phrases": 0,
+      "quarantine": false
+    },
+    "first_seen": "2026-12-16T04:05:51.906936+00:00",
+    "duplicate": false,
+    "possible_duplicate": false,
+    "duplicate_matches": [],
+    "counts_as_new": true,
+    "decision": null,
+    "decision_reason": null,
+    "decided_at": null
+  },
+  {
+    "id": "0a9eaa0b374d2cc34bcd360b",
+    "title": "New proposals to improve wildfire risk communication in the Peruvian Amazon bring together institutions, Indigenous Peoples, and media",
+    "url": "https://reliefweb.int/report/peru/new-proposals-improve-wildfire-risk-communication-peruvian-amazon-bring-together-institutions-indigenous-peoples-and-media",
+    "published": "2026-12-15",
+    "summary": "Country: Peru Source: UN Office for Disaster Risk Reduction In Peru's central rainforest, in regions such as Junín, ancestral knowledge and science work hand in hand to warn of wildfire risk. \"We are the first to raise the alarm because we live in the territory,\" say Indigenous representatives. For the Asháninka people, for example, fire is an ally. But in a region where, in October, a single fire in the district of Río Tambo burned nearly 3,000 hectares of primary forest and affected more than 150 families, it can also pose a risk to people and their livelihoods. What communities observe on the ground reaches the Asháninka Central of the Ene River (CARE, by its Spanish acronym). CARE cross-checks maps and reports against satellite data and shares the alert with Peru's National Civil Defense Institute (INDECI, by its Spanish acronym). Together with the community, INDECI has worked on the use of the Emergency Early Warning Messaging System (SISMATE, by its Spanish acronym). The system sends alert messages to every mobile phone in a given area, so that people receive the warning in time and can protect themselves. This experience in Junín shows that when ancestral knowledge and science work together, warnings can protect people and save lives. Even so, challenges remain in a country where wildfires have become one of the fastest-growing environmental hazards. The Geophysical Institute of Peru (IGP, by its Spanish acronym) notes that their number has increased significantly over the past two decades. It attributes this to the interaction between climate factors and human activities, particularly burning for agricultural expansion and land-use change. In 2026, INDECI recorded 1,984 wildfire emergencies nationwide. Fires peak during the dry season, from June to December. In the Amazon, regions such as San Martín, Ucayali, Loreto, and Madre de Dios are increasingly exposed, with impacts on ecosystems, livelihoods, air quality, and community health. In some territories, fi",
+    "feed": "reliefweb",
+    "region": "Global",
+    "source_class": "unknown",
+    "integrity": {
+      "invisible_chars": 0,
+      "unicode_tag_chars": 0,
+      "instruction_like_phrases": 0,
+      "quarantine": false
+    },
+    "matched_sectors": [
+      "health"
+    ],
+    "first_seen": "2026-12-16T04:05:51.831542+00:00",
+    "duplicate": false,
+    "possible_duplicate": false,
+    "duplicate_matches": [],
+    "counts_as_new": true,
+    "decision": null,
+    "decision_reason": null,
+    "decided_at": null
+  },
+  {
+    "id": "4e91a2c52603602e218d2f47",
+    "title": "Jamaica: Caribbean countries strengthen disaster preparedness to protect development gains",
+    "url": "https://reliefweb.int/report/jamaica/caribbean-countries-strengthen-disaster-preparedness-protect-development-gains",
+    "published": "2026-12-15",
+    "summary": "Countries: Jamaica, Belize, Cuba, Dominica, Grenada, Saint Kitts and Nevis, Suriname, Trinidad and Tobago Source: UN Office for Disaster Risk Reduction In St. Ann's Bay, on Jamaica's north coast, fishing families know that the impact of a hurricane does not end when the storm passes. When electricity goes out, they can lose the catch they depend on for their income and that helps feed the local community. After Hurricane Melissa, the community now has a solar-powered cold-storage facility that keeps running during power outages. Developed with the National Fisheries Authority and run by the fishers themselves, it means that the next blackout does not have to mean losing their catch and their income. Across the Caribbean, countries are working to make that same shift: anticipating what families and communities will need before the next disaster happens. Governments and communities are strengthening preparedness in three connected areas: planning recovery in advance, improving the way assistance reaches families after a shock and expanding early warning so that it reaches everyone. For small island economies, where a single hurricane or other extreme weather event can set back years of development, these advances help protect livelihoods and development gains. National governments lead this work with the support of the European Union Caribbean Resilient Programme (EU-CARES), funded by the European Union under its Global Gateway strategy. The programme is implemented by the World Food Programme (WFP), the United Nations Office for Disaster Risk Reduction (UNDRR), the United Nations Development Programme (UNDP) and the United Nations International Children's Emergency Fund (UNICEF). In the Cuban provinces of Guantánamo and Santiago de Cuba, families will be able to rebuild safely with local materials and rely less on external supply chains. Communities trained in reinforced adobe construction produced more than 1,600 blocks, three prototype homes and two efficient kitch",
+    "feed": "reliefweb",
+    "region": "Global",
+    "source_class": "unknown",
+    "integrity": {
+      "invisible_chars": 0,
+      "unicode_tag_chars": 0,
+      "instruction_like_phrases": 0,
+      "quarantine": false
+    },
+    "matched_sectors": [
+      "food"
+    ],
+    "first_seen": "2026-12-16T04:05:51.831526+00:00",
+    "duplicate": false,
+    "possible_duplicate": false,
+    "duplicate_matches": [],
+    "counts_as_new": true,
+    "decision": null,
+    "decision_reason": null,
+    "decided_at": null
+  },
+  {
+    "id": "ead85682b5080b9c3fd3824e",
+    "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince (Flash Update n° 2, au 15 décembre 2026)",
+    "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-flash-update-ndeg-2-au-15-decembre-2026",
+    "published": "2026-12-15",
+    "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Plus de 30 000 personnes ont été déplacées par lesviolences armées à Carrefour et à Port-au-Princedepuis le 30 novembre, selon un bilan partiel del'Organisation internationale pour les migrations (OIM). La Direction générale de la protection civile (DGPC) etle Fonds d'assistance économique et sociale (FAES)organisent le transport des personnes déplacées versd'autres communes de l'Ouest et vers le Sud. L'Hôpital adventiste de Diquini est fermé depuis le 11décembre, et seules la maternité et les urgencesfonctionnent encore à l'Hôpital Raoul Pierre-Louis, àCarrefour. GOAL, Médecins Sans Frontières (MSF) et MouvmanFanm Vizyonè Dayiti (MOFAVIDA) ont suspendu desinterventions à Carrefour et dans ses environs enraison des contraintes d'accès et de sécurité. Environ 127 027 enfants n’ont plus accès à l'éducationà Carrefour, où environ 90 pour cent des écoles ne fonctionnent plus, selon le Cluster Éducation, Les marchés de Carrefour sont perturbés. Selon le Programme alimentaire mondial (PAM), le prix du gobelet deriz (14,5 onces) serait passé d'environ 0,76 à 2,29 dollars américains (100 à 300 gourdes chez certainscommerçants.",
+    "feed": "reliefweb",
+    "region": "Global",
+    "source_class": "unknown",
+    "integrity": {
+      "invisible_chars": 0,
+      "unicode_tag_chars": 0,
+      "instruction_like_phrases": 0,
+      "quarantine": false
+    },
+    "matched_sectors": [
+      "shipping"
+    ],
+    "first_seen": "2026-12-16T04:05:51.831467+00:00",
+    "duplicate": false,
+    "possible_duplicate": false,
+    "duplicate_matches": [],
+    "counts_as_new": true,
+    "decision": null,
+    "decision_reason": null,
+    "decided_at": null
+  },
+  {
+    "id": "8e33116f8976c3a305efdca6",
+    "title": "Dominican Rep.: DOM: Epidemia - 12-2026 - República Dominicana: Alerta Inminente de Brote de Dengue (DENV-2) - diciembre 2026 (2026-12-16)",
+    "url": "https://reliefweb.int/report/dominican-republic/dom-epidemia-12-2026-republica-dominicana-alerta-inminente-de-brote-de-dengue-denv-2-diciembre-2026-2026-12-16",
+    "published": "2026-12-16",
+    "summary": "Country: Dominican Republic Sources: Cruz Roja Dominicana, International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Notas La situación epidemiológica muestra un deterioro tras una tendencia ascendente acelerada desde la semana epidemiológica (SE) 40, con 854 casos de dengue confirmados por laboratorio hasta la SE 47 (un aumento del 185.6 % en comparación con los 299 casos del mismo período de 2025) y 2 defunciones confirmadas (en Monseñor Nouel y Santo Domingo). La transmisión se concentra principalmente en La Altagracia (385 casos confirmados; 45.1 % del total nacional; incidencia acumulada superior a 105 por cada 100,000 habitantes), seguida de Santo Domingo (110) y La Romana (52), con alto riesgo de expansión hacia zonas urbanas densamente pobladas del Gran Santo Domingo. Los adolescentes de 10 a 19 años constituyen el grupo más afectado (41.9 % de los casos), con un ligero predominio del sexo masculino (55.3 %). El 8 de diciembre de 2026, el Ministerio de Salud Pública confirmó la recirculación y el predominio del serotipo DENV-2 (alrededor del 97 % de las muestras tipificadas recientemente), reemplazando al DENV-3 (67 % en la epidemia de 2023). Especialistas en infectología advierten que el brote aún no ha alcanzado su punto máximo y proyectan un incremento sostenido hacia inicios de 2027. Fuentes para datos marcados como Otros Ministerio de Salud Pública (MSP) – Dirección de Epidemiología (DIEPI) / Boletines Epidemiológicas Semanales del SINAVE (SE 46–47 de 2026): [https://epidemiologia.gob.do/documentos-epidemiologicos/boletines-semanales/]( https://reliefweb.int/ https://epidemiologia.gob.do/documentos-epidemiologicos/boletines-semanales/ ) | Sistema de Alerta Temprana EWARS-csd de OMS/TDR en República Dominicana (noviembre de 2026): [https://tdr.who.int/newsroom/news/item/04-11-2026-from-climate-forecasts-to-public-health-action-strengthening-dengue-preparedness-in-the-dominican-republic]( https://reliefweb.int/ ht",
+    "feed": "reliefweb",
+    "region": "Global",
+    "source_class": "unknown",
+    "integrity": {
+      "invisible_chars": 0,
+      "unicode_tag_chars": 0,
+      "instruction_like_phrases": 0,
+      "quarantine": false
+    },
+    "matched_sectors": [
+      "health"
+    ],
+    "first_seen": "2026-12-16T04:05:51.831441+00:00",
+    "duplicate": false,
+    "possible_duplicate": false,
+    "duplicate_matches": [],
+    "counts_as_new": true,
+    "decision": null,
+    "decision_reason": null,
+    "decided_at": null
+  }
+]
