@@ -57,8 +57,8 @@
           "id": "nss-r1",
           "text": "Western Hemisphere first: Trump Corollary to the Monroe Doctrine; cartels, narco-terrorists, migration, extra-hemispheric competitors",
           "kind": "regional priority",
-          "theaters": [],
-          "note": "No current engine theater covers the Western Hemisphere."
+          "theaters": ["f"],
+          "note": "Covered by theater f, Western Hemisphere, added 16 Dec 2026."
         },
         {
           "id": "nss-r2",
@@ -493,13 +493,16 @@
           "nds-loe4"
         ],
         "nms": []
+      },
+      "f": {
+        "name": "Western Hemisphere",
+        "nss": ["nss-r1"],
+        "nds": ["nds-loe1", "nds-t1"],
+        "nms": [],
+        "note": "Added 16 Dec 2026. Reference annotation only, not a weight."
       }
     },
     "outside_current_theaters": [
-      {
-        "topic": "Western Hemisphere / homeland (NSS first region; NDS Line of Effort 1 and Homeland and Hemisphere)",
-        "note": "No current engine theater covers it."
-      },
       {
         "topic": "Simultaneity across multiple theaters (NDS)",
         "note": "Closest strategy concept to the proposed tree-line catch; a planning condition, not a named indicator, and not a documented action."

@@ -46,10 +46,13 @@ class Example(unittest.TestCase):
     def run_ex(self, **kw):
         return evaluate(self.items, "2030-03-31", registry=self.reg, **kw)
 
-    def test_dedup_merges_event_key(self):
+    def test_dedup_keeps_and_links_same_event_key(self):
+        # 16 Dec 2026 rule: same-event reports are no longer merged; both stay scored and linked.
         rep = self.run_ex()
-        self.assertEqual(rep["items_in"] - rep["items_after_dedup"], 1)
-        self.assertEqual(rep["merges"][0]["status"], "verified")
+        self.assertEqual(rep["items_in"], rep["items_after_dedup"])
+        self.assertEqual(rep["merges"], [])
+        self.assertIn({"from": "SYN22", "to": "SYN21", "link_type": "duplicate",
+                       "basis": "same event_key syn-event-1"}, rep["duplicate_links"])
 
     def test_no_hindsight(self):
         known = point_in_time(self.items, "2030-03-01", P)

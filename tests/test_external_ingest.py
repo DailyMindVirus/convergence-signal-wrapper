@@ -102,10 +102,16 @@ class ExternalIngestTests(unittest.TestCase):
         self.assertEqual(s['promoted'], 0); self.assertEqual(s['decisions_written'], 0)
 
     def test_collector_source_class_claim_not_trusted(self):
+        # 16 Dec 2026: committees.parliament.uk is now in the domain map, so the UK record's
+        # class comes from the domain. The ISW record's domain is not mapped, so its claimed
+        # S5 is kept only as a claim.
         ingest(self.c, self.sample)
-        row = [x for x in external_queue(self.c) if x['provenance']['original_id'] == 'gpt-draft-uk-fsb-centre16'][0]
+        row = [x for x in external_queue(self.c) if x['provenance']['original_id'] == 'gpt-draft-isw-china-taiwan-1211'][0]
         self.assertEqual(row['source_class'], 'unknown')
-        self.assertEqual(row['provenance']['claimed_source_class'], 'S1')
+        self.assertEqual(row['provenance']['claimed_source_class'], 'S5')
+        uk = [x for x in external_queue(self.c) if x['provenance']['original_id'] == 'gpt-draft-uk-fsb-centre16'][0]
+        self.assertEqual(uk['source_class'], 'S1')
+        self.assertEqual(uk['provenance']['claimed_source_class'], 'S1')
 
     def test_known_domain_keeps_gate_class(self):
         ingest(self.c, [self.one(url='https://www.cisa.gov/news/ext-test', source_class='S5')])
@@ -185,7 +191,10 @@ class ExternalIngestTests(unittest.TestCase):
         decide(self.c, row['id'], 'approve', 'analyst read the ISW page')
         rec = dict(draft(row), event_date='2026-12-04', country='United States', sector='government', kind='context',
                    tags=[], event_key='ext-isw-1211', reviewer='analyst', review_basis='fixture review',
-                   source_class='S5', external_provenance={'tampered': True})
+                   source_class='S5', external_provenance={'tampered': True},
+                   # 16 Dec 2026: the ISW domain is not mapped and the record's own label no longer
+                   # makes it classifiable, so the fixture adds a mapped corroborating source.
+                   independent_sources=['https://www.reuters.com/synthetic/isw-1211-corroboration'])
         promote(self.c, [rec], approve, queue)
         stored = json.loads(self.c.execute('SELECT payload FROM reviews').fetchone()[0])
         self.assertEqual(stored['status'], 'unverified')
