@@ -1,0 +1,1590 @@
+{
+  "items": [
+    {
+      "id": "LIVE01",
+      "title": "Multistate unemployment cyber incidents and federal criminal investigation",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "institutional-emergency",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://www.reuters.com/legal/litigation/unemployment-insurance-websites-down-several-us-states-after-suspected-2026-12-10/",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE02",
+      "title": "Maryland emergency declaration and protective portal shutdown",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "source_class": "S1",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE03",
+      "title": "Missouri emergency declaration",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "source": "https://apnews.com/article/1256c8fe80d13b0aa2ee2dee36e22d81",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE04",
+      "title": "Virginia National Guard mobilization following separate agency intrusion",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency",
+        "intrusion"
+      ],
+      "source": "https://apnews.com/article/1256c8fe80d13b0aa2ee2dee36e22d81",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE05",
+      "title": "SSA restricts connections to state systems",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://apnews.com/article/1256c8fe80d13b0aa2ee2dee36e22d81",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE06",
+      "title": "UK sanctions FSB Centre 16",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "UK",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "source": "https://commonsbusiness.parliament.uk/Document/109809/Pdf?subType=Standard",
+      "source_class": "S1",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE07",
+      "title": "UK energy attack disclosed; June occurrence",
+      "known_date": "2026-12-14",
+      "event_date": "2026-06-30",
+      "country": "UK",
+      "sector": "energy",
+      "actor": "FSB Centre 16",
+      "tags": [
+        "intrusion"
+      ],
+      "source": "https://apnews.com/article/a8646cad0806bb776a974cf14f9840ba",
+      "source_class": "S3",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE08",
+      "title": "Polish energy attack attributed to same unit; December 2025 occurrence",
+      "known_date": "2026-12-15",
+      "event_date": "2025-12-31",
+      "country": "Poland",
+      "sector": "energy",
+      "actor": "FSB Centre 16",
+      "tags": [
+        "intrusion"
+      ],
+      "source": "https://commonsbusiness.parliament.uk/Document/109809/Pdf?subType=Standard",
+      "source_class": "S1",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE09",
+      "title": "Akira multinational law enforcement disruption",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "source": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks",
+      "source_class": "S1",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE10",
+      "title": "Bunnings customer data intrusion",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "country": "Australia",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "data-theft"
+      ],
+      "source": "https://www.reuters.com/legal/litigation/australias-wesfarmers-flags-further-customer-data-breach-bunnings-2026-12-14/",
+      "source_class": "S3",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE11",
+      "title": "Woolworths cyber disruption and supply problems",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "Australia",
+      "sector": "food",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "supply-stress",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE12",
+      "title": "Australia Post data exposure",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "Australia",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "data-theft"
+      ],
+      "source": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis",
+      "source_class": "S3",
+      "status": "claimed",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE13",
+      "title": "Basra tanker strike amid export disruption",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "country": "Iraq",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "source": "https://www.reuters.com/world/middle-east/drone-attack-strikes-tanker-near-iraqs-basra-oil-port-sources-say-2026-12-15/",
+      "source_class": "S3",
+      "status": "verified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE14",
+      "title": "Athene protective shutdown",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-09",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-09&startDate=2026-01-01&statuses=active",
+      "source_class": "S5",
+      "status": "unverified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE15",
+      "title": "Puerto Rico server isolation",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-09",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-09&startDate=2026-01-01&statuses=active",
+      "source_class": "S5",
+      "status": "unverified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE16",
+      "title": "CGI platform shutdown",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-08",
+      "country": "US",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-09&startDate=2026-01-01&statuses=active",
+      "source_class": "S5",
+      "status": "unverified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE17",
+      "title": "Pipedream cyberattack shutdown",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-02",
+      "country": "US",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-09&startDate=2026-01-01&statuses=active",
+      "source_class": "S5",
+      "status": "unverified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "LIVE18",
+      "title": "Principal Financial protective shutdown",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-02",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-09&startDate=2026-01-01&statuses=active",
+      "source_class": "S5",
+      "status": "unverified",
+      "kind": "incident",
+      "notes": "Event date is report date proxy unless explicitly specified."
+    },
+    {
+      "id": "G018",
+      "known_date": "2026-12-12",
+      "event_date": "2026-12-09",
+      "title": "UKAEA precautionary isolation",
+      "country": "UK",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://lab.globaltradealert.org/cyber-incidents",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G019",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-03",
+      "title": "APEXX payment provider breach and airline suspension",
+      "country": "Ireland",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://lab.globaltradealert.org/cyber-incidents",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G020",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Bern Bedag AI-supported attack",
+      "country": "Switzerland",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops",
+        "ai-assisted-intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://lab.globaltradealert.org/cyber-incidents",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G021",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "title": "Interior ministry disconnects network and suspends identity services",
+      "country": "Czechia",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops",
+        "institutional-emergency"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://lab.globaltradealert.org/cyber-incidents",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G022",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-06",
+      "title": "Transnet malware and five terminal force majeure",
+      "country": "South Africa",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops",
+        "supply-stress"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://interportpolice.org/SecurityWatch",
+      "source_class": "unknown",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G023",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Nigeria immigration data exposure",
+      "country": "Nigeria",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G024",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "RESE ransomware",
+      "country": "France",
+      "sector": "water",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G025",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "B&Q Wickes Travis Perkins ransomware reports",
+      "country": "UK",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G026",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "HashiCorp breach",
+      "country": "US",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G027",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "GitHub third-party compromise",
+      "country": "US",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G028",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "title": "Hargreaves Lansdown breach",
+      "country": "UK",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G029",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "East Midlands Ambulance data breach",
+      "country": "UK",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G030",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "BIOPATH breach",
+      "country": "France",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G031",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "National AI center incident",
+      "country": "South Korea",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G032",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Automotive battery supplier incident",
+      "country": "Germany",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G033",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Dille Kamille third-party incident",
+      "country": "Netherlands",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G034",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Clarios incident",
+      "country": "US",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G035",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "LG Electronics ransomware",
+      "country": "South Korea",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G036",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Sherbrooke university incident",
+      "country": "Canada",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G037",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "WHI Holdings incident",
+      "country": "Japan",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G038",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Highlands school incident",
+      "country": "US",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://iccso.org.uk/incident-tracker/global",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G039",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Transplant organization systems slowed",
+      "country": "Spain",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G040",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Chemnitz hospital laboratory intrusion",
+      "country": "Germany",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G041",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "National e-prescription system precautionary shutdown",
+      "country": "Czechia",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G042",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Business portal shutdown",
+      "country": "Poland",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G043",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Bolzano province cyber incident",
+      "country": "Italy",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G044",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Tasmania government incident",
+      "country": "Australia",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G045",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Alamogordo computers taken offline",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G046",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Gumtree data copied",
+      "country": "UK",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G047",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "New Look online sales paused",
+      "country": "UK",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G048",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Prague parking system shutdown",
+      "country": "Czechia",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G049",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Clinique Bizet surgery cancellations",
+      "country": "France",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G050",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Nestle data accessed",
+      "country": "Switzerland",
+      "sector": "food",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G051",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Brest university data leak",
+      "country": "France",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G052",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "ULB systems shutdown",
+      "country": "Belgium",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G053",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Munich Re internet-facing systems offline",
+      "country": "Germany",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G054",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Clinical research committee unauthorized access",
+      "country": "Japan",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G055",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Lighthouse reservation software access",
+      "country": "Belgium",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G056",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Moncucco ransomware",
+      "country": "Switzerland",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G057",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Crown Resorts third party breach",
+      "country": "Australia",
+      "sector": "hospitality",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G058",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Lezhin data leak",
+      "country": "South Korea",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G059",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Woongjin data leak",
+      "country": "South Korea",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G060",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Korea Development Bank suspicious access",
+      "country": "South Korea",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G061",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Osaka Gas unauthorized access",
+      "country": "Japan",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G062",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Cormeilles ransomware",
+      "country": "France",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G063",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Kontist systems offline",
+      "country": "Germany",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G064",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Political party possible data leak",
+      "country": "Japan",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G065",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Mont-bell possible data leak",
+      "country": "Japan",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G066",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Arrests over financial sector attacks",
+      "country": "Ghana",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G067",
+      "known_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "title": "European Commission maintenance explanation",
+      "country": "Belgium",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G068",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Monash IVF data copied",
+      "country": "Australia",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G069",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Regis Healthcare data incident",
+      "country": "Australia",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G070",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "109 Cinemas ticket sales stopped",
+      "country": "Japan",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G071",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Foreign ministry network intrusion",
+      "country": "Greece",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G072",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Justice ministry targeted",
+      "country": "Greece",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G073",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "NEXCOL export permit breach",
+      "country": "Canada",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G074",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "BRED online banking suspended",
+      "country": "France",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G075",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Bochum university suspected attack",
+      "country": "Germany",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G076",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Deployteq email platform offline",
+      "country": "Netherlands",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G077",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Carmel Catholic classes cancelled",
+      "country": "US",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G078",
+      "known_date": "2026-12-01",
+      "event_date": "2026-12-01",
+      "title": "Styria tourism portals offline",
+      "country": "Austria",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://thewarrecord.com/cyber-war/timeline/2026-12/",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G079",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-10",
+      "title": "Suntory domestic shipments suspended",
+      "country": "Japan",
+      "sector": "food",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops",
+        "supply-stress"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.viakoo.com/blog/daily-ot-security-news-december-15-2026/",
+      "source_class": "unknown",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G080",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Atlas Copco applications taken offline",
+      "country": "Sweden",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://attackbrief.com/brief/outages",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G081",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Cobre infrastructure update payment disruption",
+      "country": "Colombia",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://attackbrief.com/brief/outages",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G082",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "IndiGo Azure disruption flight cancellations",
+      "country": "India",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://attackbrief.com/brief/outages",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G083",
+      "known_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "title": "Inghams guidance withdrawn after Woolworths disruption",
+      "country": "Australia",
+      "sector": "food",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://attackbrief.com/brief/outages",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G084",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Haines Borough email cyber incident",
+      "country": "US",
+      "sector": "technology",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-15&operationalImpacts=39&startDate=2026-01-01",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G085",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-09",
+      "title": "eDOC credit union service disruption",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-15&operationalImpacts=39&startDate=2026-01-01",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G086",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-06",
+      "title": "Granicus suspended services",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-15&operationalImpacts=39&startDate=2026-01-01",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G087",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-05",
+      "title": "Texas workforce online services disruption",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://dysruptionhub.com/incidents/?endDate=2026-12-15&operationalImpacts=39&startDate=2026-01-01",
+      "source_class": "S5",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G088",
+      "known_date": "2026-11-18",
+      "event_date": "2026-11-06",
+      "title": "Santos port administrative disruption update",
+      "country": "Brazil",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "supply-stress"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.porttechnology.org/news/safety-and-security/port-of-santos-cyber-incident/",
+      "source_class": "unknown",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    },
+    {
+      "id": "G089",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "EIA regional oil production shut-ins",
+      "country": "Middle East",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+      "source_class": "S1",
+      "notes": "Secondary report; date is disclosure proxy unless specified."
+    }
+  ]
+}
