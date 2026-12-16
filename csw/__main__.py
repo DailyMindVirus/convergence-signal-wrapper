@@ -40,6 +40,11 @@ def main(argv=None):
     print("phases: " + "  ".join("%s %.1f" % (p, S[p]) for p in S))
     print("arc_raw %.1f | D %.3f L %.3f M %.3f | arc_adj %.1f | band %s | gate met %s | P6 tripwire %s"
           % (rep["arc_raw"], rep["D"], rep["L"], rep["M"], rep["arc_adj"], rep["band"], rep["gate_met"], rep["p6_tripwire"]))
+    p6a = rep.get("p6a") or {}
+    print("P6a %s/%s | distinct precursors %s | detected %s | arc ceiling without P6 %s | P6 item count %s"
+          % (p6a.get("points"), p6a.get("max_points"), p6a.get("distinct_precursors"),
+             p6a.get("detected"), rep.get("arc_ceiling_without_p6"),
+             (rep.get("phase_counts") or {}).get("P6")))
     print("furthest active phase %s | verdict %s | evidence confidence %s (%.1f)" % (
         rep["furthest_active_phase"], rep["verdict"], rep["evidence_confidence"]["label"], rep["evidence_confidence"]["value"]))
     print("actor arcs: " + "  ".join("%s %.1f" % kv for kv in rep["actor_arcs"].items()))
