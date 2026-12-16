@@ -1,0 +1,25 @@
+{
+ "label": "documented action-type overlay, local prototype",
+ "created": "2026-12-16",
+ "status": "applied to copies at scoring time only; runtime/queue.json, runtime/csw.sqlite and the reference lists are not retagged",
+ "rule": "An action type (military-deployment, sanctions-escalation, infrastructure-takeover) is annotated only where the record's own text or an already opened source clearly documents that action. No keyword bulk-tagging. Records without an annotation stay untagged and are counted.",
+ "annotations": [
+  {
+   "id": "L35",
+   "action_type": "sanctions-escalation",
+   "evidence_url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+   "evidence_quote": "The European Union has announced new sanctions in response to hacking attacks on refrigeration units that impacted supermarkets in France and across the continent.",
+   "opened": "2026-12-16",
+   "record_text": "EU sanctions IRGC cyber unit Shahid Kaveh + 3 officers",
+   "basis": "New EU sanctions (asset freezes, travel bans) on an IRGC unit and three officers, documented by the already opened Al Jazeera page recorded for link enables-L33-L35. No new source opened.",
+   "effect": "Cannot raise the rung by itself: L35 is linked from one other theater only (L33), and the link's relationship is not fully established."
+  }
+ ],
+ "considered_not_annotated": [
+  {
+   "id": "LIVE06",
+   "candidate_type": "sanctions-escalation",
+   "reason": "The record title says the UK sanctioned FSB Centre 16, but no opened-source note is recorded for its parliament PDF in this log, and whether it is a new designation or an escalation is not stated in the record. Left for a reviewer."
+  }
+ ]
+}
