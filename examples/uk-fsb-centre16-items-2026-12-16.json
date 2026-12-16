@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "id": "UK-RU-ENERGY-2026-06",
+      "known_date": "2026-12-14",
+      "event_date": "2026-06-15",
+      "title": "UK attributes limited-impact offensive cyber-attack on energy sector to Russian FSB Centre 16",
+      "country": "United Kingdom",
+      "sector": "energy",
+      "actor": "FSB Centre 16",
+      "actor_role": "perpetrator",
+      "actor_class": "state-linked-theater",
+      "attribution": "A2",
+      "tags": ["intrusion", "ics-ot-sabotage"],
+      "status": "verified",
+      "kind": "incident",
+      "event_key": "uk-energy-fsb-june-2026",
+      "source": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "source_class": "S1",
+      "independent_sources": [
+        "https://www.bbc.co.uk/news/articles/cx5y1l9e8znjo",
+        "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+        "https://www.reuters.com/world/uk/uk-almost-certain-russia-behind-energy-cyberattack-burnham-says-2026-12-14/"
+      ],
+      "notes": "Official UK government attribution (14 Dec 2026) of a June 2026 limited-impact cyber-attack on a small-scale UK energy sector target (below CNI). Same unit previously linked to Dec 2025 Poland energy grid operation. Impact limited; no supply disruption. Sanctions imposed on FSB Centre 16."
+    },
+    {
+      "id": "UK-RU-SANCTIONS-2026-12",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "UK imposes sanctions on FSB Centre 16 following energy sector attribution",
+      "country": "United Kingdom",
+      "sector": "government",
+      "actor": "United Kingdom",
+      "actor_role": "target-of-response",
+      "actor_class": "state-linked-theater",
+      "attribution": "A1",
+      "tags": ["institutional-emergency"],
+      "status": "verified",
+      "kind": "incident",
+      "event_key": "uk-sanctions-fsb-centre16-2026",
+      "source": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "source_class": "S1",
+      "notes": "Sanctions under Cyber (Sanctions) (EU Exit) Regulations 2020 in response to the attributed attack. Institutional response, not a new operational incident."
+    },
+    {
+      "id": "POLAND-ENERGY-2025-12",
+      "known_date": "2026-07-01",
+      "event_date": "2025-12-15",
+      "title": "Poland energy grid cyber operation attributed to FSB Centre 16 (context for pattern)",
+      "country": "Poland",
+      "sector": "energy",
+      "actor": "FSB Centre 16",
+      "actor_role": "perpetrator",
+      "actor_class": "state-linked-theater",
+      "attribution": "A2",
+      "tags": ["intrusion", "ics-ot-sabotage"],
+      "status": "verified",
+      "kind": "context",
+      "event_key": "poland-energy-fsb-dec-2025",
+      "source": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
+      "source_class": "S1",
+      "notes": "Prior related attribution mentioned in UK Dec 2026 statements. Included as context only; outside current tight window for scoring if decayed."
+    }
+  ]
+}
