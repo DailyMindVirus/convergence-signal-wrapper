@@ -1,0 +1,33 @@
+{
+  "label": "ChatGPT research draft; not human approved",
+  "collector": "ChatGPT web research (relayed by the project owner)",
+  "collection_method": "web-research",
+  "collected_at": "2026-12-16T09:38:00Z",
+  "fixture_note": "Sample shaped on GPT's 16 Dec 2026 hybrid-collection drafts. The URLs use EXAMPLE paths because the exact URLs from the paste were not saved locally. Unverified. Do not ingest into the live queue.",
+  "items": [
+    {
+      "id": "gpt-draft-uk-fsb-centre16",
+      "title": "UK attributes June 2026 energy-sector cyberattack to FSB Centre 16",
+      "url": "https://committees.parliament.uk/publications/EXAMPLE-fsb-centre-16-attribution.pdf",
+      "publication_date": "2026-12-09",
+      "event_date": "2026-06-15",
+      "source_class": "S1",
+      "status": "unverified",
+      "theater": "b",
+      "country": "United Kingdom",
+      "summary": "Research draft: UK parliamentary material attributing a June 2026 energy-sector cyberattack to FSB Centre 16. Same attribution as local reference records LIVE06/LIVE07."
+    },
+    {
+      "id": "gpt-draft-isw-china-taiwan-1211",
+      "title": "ISW China and Taiwan Update, December 11, 2026",
+      "url": "https://understandingwar.org/research/china-taiwan/EXAMPLE-china-taiwan-update-december-11-2026/",
+      "publication_date": "2026-12-11",
+      "event_date": "2026-12-04",
+      "source_class": "S5",
+      "status": "unverified",
+      "theater": "c",
+      "country": "United States",
+      "summary": "Research draft: relays 4 Dec 2026 reporting of suspected PRC-linked breaches of US government systems; significance described as unclear."
+    }
+  ]
+}
