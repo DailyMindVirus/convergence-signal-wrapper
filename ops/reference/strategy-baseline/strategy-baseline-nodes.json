@@ -1,0 +1,509 @@
+{
+  "label": "POST-PAUSE local strategy baseline reference nodes",
+  "created": "2026-12-16 America/New_York",
+  "requested_by": "project owner, 16 Dec 2026",
+  "feeds_live_composite": false,
+  "feeds_frozen_test": false,
+  "rule": "Strategy statements are not documented actions. A reference node cannot be an enables link, cannot force a rung, and cannot move the index, composite, or theater directions.",
+  "documents": [
+    {
+      "id": "strategy-nss-2025-11",
+      "node_type": "strategy_baseline_reference",
+      "document": "National Security Strategy of the United States of America",
+      "edition": "November 2025",
+      "public_release": "2025-12-04",
+      "status": "authoritative baseline, reference only",
+      "source": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+      "local_copy": "ops/reference/strategy-baseline/nss-2025-11.pdf",
+      "local_copy_sha256": "df82a9913ce702b91a4599539d96fcb2378c0231de401d30ea71182bf356f161",
+      "priority_threats_and_priorities": [
+        {
+          "id": "nss-p1",
+          "text": "Border security is the primary element of national security; end the era of mass migration",
+          "kind": "priority",
+          "theaters": []
+        },
+        {
+          "id": "nss-p2",
+          "text": "Protection of core rights and liberties",
+          "kind": "priority",
+          "theaters": []
+        },
+        {
+          "id": "nss-p3",
+          "text": "Burden-sharing and burden-shifting (Hague 5 percent commitment)",
+          "kind": "priority",
+          "theaters": [
+            "b"
+          ]
+        },
+        {
+          "id": "nss-p4",
+          "text": "Realignment through peace",
+          "kind": "priority",
+          "theaters": []
+        },
+        {
+          "id": "nss-p5",
+          "text": "Economic security: balanced trade; securing access to critical supply chains and materials, including critical minerals and rare earths; reindustrialization; defense industrial base; energy dominance; financial dominance",
+          "kind": "priority",
+          "theaters": [
+            "c",
+            "e"
+          ]
+        },
+        {
+          "id": "nss-r1",
+          "text": "Western Hemisphere first: Trump Corollary to the Monroe Doctrine; cartels, narco-terrorists, migration, extra-hemispheric competitors",
+          "kind": "regional priority",
+          "theaters": [],
+          "note": "No current engine theater covers the Western Hemisphere."
+        },
+        {
+          "id": "nss-r2",
+          "text": "Asia: deterring a conflict over Taiwan, partly because of semiconductors; keep South China Sea lanes open",
+          "kind": "regional priority",
+          "theaters": [
+            "c"
+          ]
+        },
+        {
+          "id": "nss-r3",
+          "text": "Europe: expeditious cessation of hostilities in Ukraine; strategic stability with Russia; risk of conflict between Russia and European states",
+          "kind": "regional priority",
+          "theaters": [
+            "b"
+          ]
+        },
+        {
+          "id": "nss-r4",
+          "text": "Middle East: Iran, the region's chief destabilizing force, described as greatly weakened; Gulf energy supplies not in enemy hands",
+          "kind": "regional priority",
+          "theaters": [
+            "a"
+          ]
+        },
+        {
+          "id": "nss-r5",
+          "text": "Africa: critical minerals competition",
+          "kind": "regional priority",
+          "theaters": [
+            "c",
+            "e"
+          ]
+        },
+        {
+          "id": "nss-n1",
+          "text": "World's most robust, credible, and modern nuclear deterrent",
+          "kind": "stated objective",
+          "theaters": [
+            "d"
+          ]
+        }
+      ],
+      "named_escalation_indicators": [],
+      "named_warning_conditions": [],
+      "indicators_statement": "This document names no indicators or warning conditions for escalation or conflict onset. The words 'indicator' and 'warning' do not appear in the NSS text.",
+      "nearby_conditions_not_named_indicators": [
+        {
+          "id": "nss-c1",
+          "label": "condition, not a named indicator",
+          "text": "Core interest that Gulf energy supplies do not fall into the hands of an outright enemy",
+          "theaters": [
+            "a"
+          ],
+          "basis": "NSS Middle East section"
+        },
+        {
+          "id": "nss-c2",
+          "label": "condition, not a named indicator",
+          "text": "Core interest that the Strait of Hormuz remain open",
+          "theaters": [
+            "a"
+          ],
+          "basis": "NSS Middle East section"
+        },
+        {
+          "id": "nss-c3",
+          "label": "condition, not a named indicator",
+          "text": "Core interest that the Red Sea remain navigable",
+          "theaters": [
+            "a"
+          ],
+          "basis": "NSS Middle East section"
+        },
+        {
+          "id": "nss-c4",
+          "label": "condition, not a named indicator",
+          "text": "Deterring a conflict over Taiwan, ideally by preserving military overmatch",
+          "theaters": [
+            "c"
+          ],
+          "basis": "NSS Asia, Deterring Military Threats"
+        },
+        {
+          "id": "nss-c5",
+          "label": "condition, not a named indicator",
+          "text": "Keep South China Sea lanes open, free of tolls, and not subject to arbitrary closure by one country",
+          "theaters": [
+            "c"
+          ],
+          "basis": "NSS Asia, Deterring Military Threats"
+        },
+        {
+          "id": "nss-c6",
+          "label": "condition, not a named indicator",
+          "text": "Threats against supply chains that risk U.S. access to critical resources, including minerals and rare earth elements",
+          "theaters": [
+            "c",
+            "e"
+          ],
+          "basis": "NSS Asia, Economics"
+        },
+        {
+          "id": "nss-c7",
+          "label": "monitoring task, not a named indicator",
+          "text": "The Intelligence Community will monitor key supply chains and technological advances around the world",
+          "theaters": [
+            "e"
+          ],
+          "basis": "NSS Priorities, Economic Security"
+        }
+      ],
+      "evidence_gate": {
+        "allowed": true,
+        "classified_sources": [
+          {
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+            "source_class": "S1"
+          },
+          {
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/2025-National-Security-Strategy.pdf",
+            "source_class": "S1"
+          }
+        ],
+        "domain_map_class_of_primary_url": "S1",
+        "classified_via_record_own_known_class": false
+      }
+    },
+    {
+      "id": "strategy-nds-2026-01-23",
+      "node_type": "strategy_baseline_reference",
+      "document": "2026 National Defense Strategy",
+      "edition": "dated January 23, 2026",
+      "status": "authoritative baseline, reference only",
+      "source": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSE-STRATEGY.PDF",
+      "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSE-STRATEGY.PDF",
+      "official_url_fetch": "returned 403 on 16 Dec 2026",
+      "copy_url": "https://www.politico.eu/wp-content/uploads/2026/01/25/Document-2026-National-Defense-Strategy.pdf",
+      "source_class": "S1",
+      "source_class_note": "media.defense.gov and politico.eu are not in the evidence-gate domain map. This record carries S1 so its own primary URL, the official Department of War PDF, is classifiable under the record's-own-known-class rule. The local copy came from the politico.eu copy of the same document.",
+      "local_copy": "ops/reference/strategy-baseline/nds-2026-01-23.pdf",
+      "local_copy_sha256": "4292f8812900e0e5bf37295e5c45170f7b71d3eeb6b4e8f45778c07f063423f3",
+      "text_note": "Most NDS pages are images; threat and simultaneity pages were read from rendered page images.",
+      "priority_threats_and_priorities": [
+        {
+          "id": "nds-loe1",
+          "text": "Line of Effort 1: Defend the U.S. Homeland",
+          "kind": "line of effort",
+          "theaters": []
+        },
+        {
+          "id": "nds-loe2",
+          "text": "Line of Effort 2: Deter China in the Indo-Pacific Through Strength, Not Confrontation",
+          "kind": "line of effort",
+          "theaters": [
+            "c"
+          ]
+        },
+        {
+          "id": "nds-loe3",
+          "text": "Line of Effort 3: Increase Burden-Sharing with U.S. Allies and Partners",
+          "kind": "line of effort",
+          "theaters": [
+            "b"
+          ]
+        },
+        {
+          "id": "nds-loe4",
+          "text": "Line of Effort 4: Supercharge the U.S. Defense Industrial Base",
+          "kind": "line of effort",
+          "theaters": [
+            "e"
+          ]
+        },
+        {
+          "id": "nds-t1",
+          "text": "Homeland and Hemisphere: narco-terrorists, illegal migration, nuclear, conventional strike, space, cyber and electromagnetic threats, Islamic terrorists, adversary influence over Greenland, Gulf of America, Panama Canal",
+          "kind": "threat section",
+          "theaters": []
+        },
+        {
+          "id": "nds-t2",
+          "text": "People's Republic of China: historic military buildup",
+          "kind": "threat section",
+          "theaters": [
+            "c"
+          ]
+        },
+        {
+          "id": "nds-t3",
+          "text": "Russia: persistent but manageable threat to NATO's eastern members",
+          "kind": "threat section",
+          "theaters": [
+            "b"
+          ]
+        },
+        {
+          "id": "nds-t4",
+          "text": "Iran: weakened regime; intent to destroy Israel; proxies that instigate regional crises",
+          "kind": "threat section",
+          "theaters": [
+            "a"
+          ]
+        },
+        {
+          "id": "nds-t5",
+          "text": "DPRK: threat to ROK and Japan; nuclear forces increasingly capable of threatening the U.S. Homeland",
+          "kind": "threat section",
+          "theaters": [
+            "d",
+            "b"
+          ]
+        },
+        {
+          "id": "nds-t6",
+          "text": "The Simultaneity Problem: one or more potential opponents might act together in a coordinated or opportunistic fashion across multiple theaters",
+          "kind": "threat section",
+          "theaters": [
+            "cross-theater"
+          ]
+        }
+      ],
+      "named_escalation_indicators": [],
+      "named_warning_conditions": [],
+      "indicators_statement": "This document names no indicators or warning conditions for escalation or conflict onset.",
+      "nearby_conditions_not_named_indicators": [
+        {
+          "id": "nds-c1",
+          "label": "planning condition, not a named indicator",
+          "text": "Possibility that one or more potential opponents might act together in a coordinated or opportunistic fashion across multiple theaters",
+          "theaters": [
+            "cross-theater"
+          ],
+          "basis": "NDS, The Simultaneity Problem and Implications for Allied Burden-Sharing, printed p. 13"
+        },
+        {
+          "id": "nds-c2",
+          "label": "stated risk, not a named indicator",
+          "text": "Increased risk of America being drawn into simultaneous major wars across theaters",
+          "theaters": [
+            "cross-theater"
+          ],
+          "basis": "NDS introduction"
+        }
+      ],
+      "evidence_gate": {
+        "allowed": true,
+        "classified_sources": [
+          {
+            "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSE-STRATEGY.PDF",
+            "source_class": "S1"
+          },
+          {
+            "url": "https://media.defense.gov/2026/Jan/23/2003864773/-1/-1/0/2026-NATIONAL-DEFENSE-STRATEGY.PDF",
+            "source_class": "S1"
+          }
+        ],
+        "domain_map_class_of_primary_url": null,
+        "classified_via_record_own_known_class": true,
+        "copy_url_domain_map_class": null
+      }
+    },
+    {
+      "id": "strategy-nms-2018-description",
+      "node_type": "strategy_baseline_reference",
+      "document": "Description of the 2018 National Military Strategy (unclassified)",
+      "edition": "2018 NMS; unclassified description released July 12, 2019",
+      "status": "authoritative baseline, reference only; the NMS itself is classified and no later public NMS was found",
+      "source": "https://www.jcs.mil/Portals/36/Documents/Publications/UNCLASS_2018_National_Military_Strategy_Description.pdf",
+      "url": "https://www.jcs.mil/Portals/36/Documents/Publications/UNCLASS_2018_National_Military_Strategy_Description.pdf",
+      "official_url_fetch": "returned 403 on 16 Dec 2026",
+      "reproduction_url": "https://www.biedsociety.com/single-post/description-of-the-national-military-strategy-2018-review",
+      "source_class": "S1",
+      "source_class_note": "jcs.mil is not in the evidence-gate domain map. This record carries S1 so its own primary URL, the official Joint Staff description, is classifiable under the record's-own-known-class rule. The text was read from the BIED Society reproduction, which cites the official PDF.",
+      "local_copy": "ops/reference/strategy-baseline/nms-2018-description-biedsociety-reproduction.html",
+      "local_copy_sha256": "9f82e93fb6cd80908584c6b532f0e564edad892f36224a7ba17e4208962a31fe",
+      "priority_threats_and_priorities": [
+        {
+          "id": "nms-m1",
+          "text": "Mission area: Respond to Threats",
+          "kind": "mission area",
+          "theaters": []
+        },
+        {
+          "id": "nms-m2",
+          "text": "Mission area: Deter Strategic Attack (and proliferation of WMD)",
+          "kind": "mission area",
+          "theaters": [
+            "d"
+          ]
+        },
+        {
+          "id": "nms-m3",
+          "text": "Mission area: Deter Conventional Attack",
+          "kind": "mission area",
+          "theaters": []
+        },
+        {
+          "id": "nms-m4",
+          "text": "Mission area: Assure Allies and Partners",
+          "kind": "mission area",
+          "theaters": []
+        },
+        {
+          "id": "nms-m5",
+          "text": "Mission area: Compete Below the Level of Armed Conflict (with a military dimension)",
+          "kind": "mission area",
+          "theaters": []
+        },
+        {
+          "id": "nms-t1",
+          "text": "Reemergence of great-power competition with China and Russia",
+          "kind": "security trend",
+          "theaters": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "nms-t2",
+          "text": "Threat of weapons of mass destruction",
+          "kind": "security trend",
+          "theaters": [
+            "d"
+          ]
+        },
+        {
+          "id": "nms-t3",
+          "text": "Empowered non-state actors",
+          "kind": "security trend",
+          "theaters": []
+        },
+        {
+          "id": "nms-t4",
+          "text": "Homeland is no longer a sanctuary; competitors operate across regions and span multiple domains",
+          "kind": "security trend",
+          "theaters": []
+        }
+      ],
+      "named_escalation_indicators": [],
+      "named_warning_conditions": [],
+      "indicators_statement": "This document names no indicators or warning conditions for escalation or conflict onset. It describes a continuum of conflict and competition below armed conflict.",
+      "nearby_conditions_not_named_indicators": [],
+      "evidence_gate": {
+        "allowed": true,
+        "classified_sources": [
+          {
+            "url": "https://www.jcs.mil/Portals/36/Documents/Publications/UNCLASS_2018_National_Military_Strategy_Description.pdf",
+            "source_class": "S1"
+          },
+          {
+            "url": "https://www.jcs.mil/Portals/36/Documents/Publications/UNCLASS_2018_National_Military_Strategy_Description.pdf",
+            "source_class": "S1"
+          }
+        ],
+        "domain_map_class_of_primary_url": null,
+        "classified_via_record_own_known_class": true,
+        "reproduction_url_domain_map_class": null
+      }
+    }
+  ],
+  "theater_priority_annotation": {
+    "id": "strategy-theater-priority-annotation",
+    "kind": "reference annotation, not a weight",
+    "note": "The theater scorer (ops/theater_score.py) has no numeric theater weights. Strategy priorities are recorded here as a mapping only. No weighted score was computed and theater directions were not recomputed from weights.",
+    "theater_map": {
+      "a": {
+        "name": "Iran / Hormuz / Gulf energy",
+        "nss": [
+          "nss-r4",
+          "nss-c1",
+          "nss-c2",
+          "nss-c3"
+        ],
+        "nds": [
+          "nds-t4"
+        ],
+        "nms": []
+      },
+      "b": {
+        "name": "Russia / NATO / Ukraine",
+        "nss": [
+          "nss-r3",
+          "nss-p3"
+        ],
+        "nds": [
+          "nds-t3",
+          "nds-loe3",
+          "nds-t5"
+        ],
+        "nms": [
+          "nms-t1"
+        ]
+      },
+      "c": {
+        "name": "China / Taiwan / chips / minerals",
+        "nss": [
+          "nss-r2",
+          "nss-c4",
+          "nss-c5",
+          "nss-c6",
+          "nss-p5"
+        ],
+        "nds": [
+          "nds-t2",
+          "nds-loe2"
+        ],
+        "nms": [
+          "nms-t1"
+        ]
+      },
+      "d": {
+        "name": "Nuclear sites and signaling",
+        "nss": [
+          "nss-n1"
+        ],
+        "nds": [
+          "nds-t5"
+        ],
+        "nms": [
+          "nms-m2",
+          "nms-t2"
+        ]
+      },
+      "e": {
+        "name": "Strategic stockpiling and reserves",
+        "nss": [
+          "nss-p5",
+          "nss-c7"
+        ],
+        "nds": [
+          "nds-loe4"
+        ],
+        "nms": []
+      }
+    },
+    "outside_current_theaters": [
+      {
+        "topic": "Western Hemisphere / homeland (NSS first region; NDS Line of Effort 1 and Homeland and Hemisphere)",
+        "note": "No current engine theater covers it."
+      },
+      {
+        "topic": "Simultaneity across multiple theaters (NDS)",
+        "note": "Closest strategy concept to the proposed tree-line catch; a planning condition, not a named indicator, and not a documented action."
+      }
+    ]
+  }
+}
