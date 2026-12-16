@@ -1,0 +1,180 @@
+{
+ "label": "shadow targeted queries",
+ "status": "shadow",
+ "feeds_live_composite": false,
+ "feeds_frozen_test": false,
+ "note": "Local shadow queries for six cross-domain event classes. Does not replace ops/feeds.json and does not change live collection. Pointed at specialist defense and regional security outlets beyond BleepingComputer, The Record, and CISA.",
+ "queries": [
+  {
+   "id": "dprk_russia_ukraine",
+   "class": "North Korean deployments supporting Russia",
+   "theater": "b",
+   "query": "(\"North Korea\" OR DPRK OR Pyongyang) (Russia OR Ukraine) (troops OR soldiers OR deploy OR deployment OR missiles OR ammunition)"
+  },
+  {
+   "id": "europe_ukraine_military",
+   "class": "European force pledges for Ukraine",
+   "theater": "b",
+   "query": "(Europe OR EU OR France OR Germany OR Poland OR NATO) Ukraine (pledge OR \"military aid\" OR \"military support\" OR \"air defense\" OR \"air defence\" OR troops OR deployment)"
+  },
+  {
+   "id": "china_chips",
+   "class": "China chip export or market moves",
+   "theater": "c",
+   "query": "(China OR Beijing) (chip OR chips OR semiconductor OR Nvidia) (export OR shipment OR halt OR restrict OR controls OR market)"
+  },
+  {
+   "id": "iran_middle_east",
+   "class": "Iran kinetic actions across Middle Eastern countries",
+   "theater": "a",
+   "query": "(Iran OR IRGC) (Kuwait OR Bahrain OR Qatar OR Saudi OR Hormuz OR Gulf) (attack OR strike OR drone OR missile OR mine)"
+  },
+  {
+   "id": "irgc_cyber_europe",
+   "class": "IRGC cyber incidents against European infrastructure",
+   "theater": "b",
+   "query": "(IRGC OR Iran) (cyber OR hack OR sabotage) (Europe OR France OR EU OR infrastructure)"
+  },
+  {
+   "id": "us_infra_probe",
+   "class": "US infrastructure probing",
+   "theater": "f",
+   "theater_note": "cyber dimension; mapped to theater f (Western Hemisphere, North America) for coverage on 16 Dec 2026. Previously: cyber dimension, not one of the five escalation theaters. The normalizer still leaves US infrastructure probing items untagged, and a catalog or advisory notice is not a documented probe by a state actor.",
+   "query": "(\"critical infrastructure\" OR grid OR utility OR pipeline) (probe OR probing OR exploited OR intrusion) (US OR \"United States\")",
+   "subregion": "north-america"
+  },
+  {
+   "id": "wh_north_america_security",
+   "class": "Western Hemisphere: North America security actions",
+   "theater": "f",
+   "subregion": "north-america",
+   "status": "shadow",
+   "query": "(\"United States\" OR US OR Canada OR Mexico OR Greenland OR Alaska OR Arctic) (cartel OR \"narco-terrorist\" OR border OR military OR deployment OR troops OR strike OR sanctions OR \"critical infrastructure\") (security OR defense OR defence OR operation)"
+  },
+  {
+   "id": "wh_central_america_caribbean_security",
+   "class": "Western Hemisphere: Central America and Caribbean security actions",
+   "theater": "f",
+   "subregion": "central-america-caribbean",
+   "status": "shadow",
+   "query": "(Haiti OR \"Dominican Republic\" OR Jamaica OR Caribbean OR Cuba OR Panama OR \"Panama Canal\" OR Guatemala OR Honduras OR \"Central America\") (gang OR gangs OR violence OR cartel OR military OR deployment OR troops OR intervention OR sanctions OR blockade)"
+  },
+  {
+   "id": "wh_south_america_security",
+   "class": "Western Hemisphere: South America security actions",
+   "theater": "f",
+   "subregion": "south-america",
+   "status": "shadow",
+   "query": "(Venezuela OR Colombia OR Brazil OR Peru OR Ecuador OR Guyana OR \"South America\" OR \"Latin America\") (military OR deployment OR troops OR strike OR cartel OR \"narco-terrorist\" OR sanctions OR blockade OR \"naval\")"
+  }
+ ],
+ "specialist_outlets": [
+  {
+   "id": "defense-news",
+   "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
+   "kind": "defense"
+  },
+  {
+   "id": "breaking-defense",
+   "url": "https://breakingdefense.com/feed/",
+   "kind": "defense"
+  },
+  {
+   "id": "defense-one",
+   "url": "https://www.defenseone.com/rss/all/",
+   "kind": "defense"
+  },
+  {
+   "id": "long-war-journal",
+   "url": "https://www.longwarjournal.org/feed",
+   "kind": "regional security"
+  },
+  {
+   "id": "kyiv-independent",
+   "url": "https://kyivindependent.com/news-archive/rss/",
+   "kind": "regional security"
+  },
+  {
+   "id": "al-monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "kind": "regional security"
+  },
+  {
+   "id": "bbc-world",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "kind": "regional news",
+   "source_class": "S3"
+  },
+  {
+   "id": "aljazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "kind": "regional news",
+   "source_class": "S3"
+  },
+  {
+   "id": "apnews",
+   "url": "https://apnews.com/",
+   "kind": "regional news",
+   "source_class": "S3"
+  }
+ ],
+ "theaters": {
+  "a": "Iran / Hormuz / Gulf energy",
+  "b": "Russia-NATO / Europe + Ukraine",
+  "c": "China-Taiwan / Indo-Pacific + chips / minerals",
+  "d": "Nuclear sites and signaling",
+  "e": "Strategic stockpiling and reserves",
+  "f": "Western Hemisphere"
+ },
+ "western_hemisphere_subregions": {
+  "north-america": "North America",
+  "central-america-caribbean": "Central America / Caribbean",
+  "south-america": "South America"
+ },
+ "western_hemisphere_note": "Theater f added 16 Dec 2026 (local only) to match the NSS 'Western Hemisphere first' regional priority and the NDS Line of Effort 1 / Homeland and Hemisphere section. Strategy priorities are statements, not documented actions, and name no escalation indicators. Mapping a query to f is coverage only.",
+ "feed_theater_map": [
+  {
+   "feed": "cisa",
+   "feed_region": "North America",
+   "theater": "f",
+   "subregion": "north-america",
+   "note": "CISA feed region is North America; mapped to theater f for coverage only. Individual items are still tagged by the normalizer, which leaves vulnerability advisories as cyber dimension."
+  },
+  {
+   "feed": "cert-eu",
+   "feed_region": "Europe",
+   "theater": null,
+   "subregion": null,
+   "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  },
+  {
+   "feed": "reliefweb",
+   "feed_region": "Global",
+   "theater": null,
+   "subregion": null,
+   "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  },
+  {
+   "feed": "usgs",
+   "feed_region": "Global",
+   "theater": null,
+   "subregion": null,
+   "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  },
+  {
+   "feed": "bbc-world",
+   "feed_region": "Global",
+   "theater": null,
+   "subregion": null,
+   "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  },
+  {
+   "feed": "aljazeera",
+   "feed_region": "Global",
+   "theater": null,
+   "subregion": null,
+   "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  }
+ ],
+ "feed_theater_map_note": "Annotation only. ops/feeds.json and feeds/config.json are unchanged."
+}
