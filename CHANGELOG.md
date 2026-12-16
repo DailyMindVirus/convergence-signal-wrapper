@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.5-draft (2026-12-15)
+
+P6a accumulation warning. Review only.
+
+- When one precursor type appears on 5 or more items inside the 10-day window, the engine sets an accumulation warning for review.
+- The warning does not change P6a points, P6a detection, the arc, the band, or escalation.
+
+
 ## 0.1.4-draft (2026-12-15)
 
 P6a safeguards after the independent v0.1.3 test. Checklist point values are unchanged.

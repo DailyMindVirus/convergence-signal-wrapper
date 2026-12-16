@@ -168,3 +168,65 @@ class P6aSafeguards(unittest.TestCase):
         ])
         self.assertEqual(scored["points"], 6)
         self.assertTrue(scored["detected"])
+
+
+class P6aAccumulationWarning(unittest.TestCase):
+    def _run(self, items, asof="2026-12-15"):
+        return evaluate(items, asof, params=load_params())
+
+    def test_five_items_of_one_precursor_in_window_flags_accumulation(self):
+        items = [_item(i, ["precursor-partial-local-stops"]) for i in range(1, 6)]
+        scored = self._run(items)["p6a"]
+        self.assertTrue(scored["accumulation_warning"])
+        self.assertEqual(scored["accumulation_threshold"], 5)
+        self.assertEqual(scored["accumulation_types"][0]["precursor"], "partial_or_local_stops_stacking")
+        self.assertEqual(scored["accumulation_types"][0]["item_count"], 5)
+        self.assertTrue(scored["accumulation_review_only"])
+        self.assertFalse(scored["accumulation_triggers_escalation"])
+
+    def test_fewer_than_five_items_of_one_precursor_does_not_flag(self):
+        items = [_item(i, ["precursor-partial-local-stops"]) for i in range(1, 5)]
+        scored = self._run(items)["p6a"]
+        self.assertFalse(scored["accumulation_warning"])
+        self.assertEqual(scored["accumulation_types"], [])
+
+    def test_accumulation_flag_does_not_change_arc_or_detection(self):
+        params = load_params()
+        base_items = json.loads((ROOT / "examples" / "synthetic-items.json").read_text())
+        if isinstance(base_items, dict):
+            base_items = base_items["items"]
+        plain = evaluate(base_items, "2030-03-31", params=params)
+        stacked = []
+        for i in range(1, 6):
+            extra = _item(200 + i, ["precursor-partial-local-stops"])
+            extra["known_date"] = "2030-03-31"
+            extra["event_date"] = "2030-03-31"
+            stacked.append(extra)
+        flagged = evaluate(base_items + stacked, "2030-03-31", params=params)
+        self.assertTrue(flagged["p6a"]["accumulation_warning"])
+        self.assertEqual(flagged["arc_adj"], plain["arc_adj"])
+        self.assertEqual(flagged["phase_scores"], plain["phase_scores"])
+        self.assertEqual(flagged["band"], plain["band"])
+        self.assertEqual(flagged["gate_met"], plain["gate_met"])
+        # One precursor type, even stacked, does not meet the two-precursor detection rule.
+        self.assertEqual(flagged["p6a"]["points"], 3)
+        self.assertFalse(flagged["p6a"]["detected"])
+        self.assertEqual(flagged["p6a"]["detected"], plain["p6a"]["detected"])
+        self.assertFalse(flagged["p6a"]["folded_into_arc"])
+
+    def test_two_precursors_each_below_five_do_not_flag_accumulation(self):
+        items = [
+            _item(1, ["precursor-partial-local-stops"]),
+            _item(2, ["precursor-partial-local-stops"]),
+            _item(3, ["precursor-partial-local-stops"]),
+            _item(4, ["precursor-partial-local-stops"]),
+            _item(5, ["precursor-emergency-support"]),
+            _item(6, ["precursor-emergency-support"]),
+            _item(7, ["precursor-emergency-support"]),
+            _item(8, ["precursor-emergency-support"]),
+        ]
+        scored = self._run(items)["p6a"]
+        self.assertFalse(scored["accumulation_warning"])
+        self.assertEqual(scored["distinct_precursors"], 2)
+        # 3 + 2 = 5, below the 6-point line, so detection stays off.
+        self.assertFalse(scored["detected"])

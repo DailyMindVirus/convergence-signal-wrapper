@@ -121,6 +121,7 @@ def score_p6a(items, asof=None):
         and len(record_ids) >= 2
         and len(verified_records) >= 1
     )
+    accumulation = _accumulation_warning(items, asof)
     return {
         "points": total,
         "max_points": MAX_POINTS,
@@ -135,7 +136,60 @@ def score_p6a(items, asof=None):
         "present": present,
         "abnormal_flow_points": 1,
         "folded_into_arc": False,
+        "accumulation_warning": accumulation["flagged"],
+        "accumulation_threshold": ACCUMULATION_ITEMS,
+        "accumulation_types": accumulation["types"],
+        "accumulation_review_only": True,
+        "accumulation_changes_detection": False,
+        "accumulation_changes_arc": False,
+        "accumulation_triggers_escalation": False,
     }
+
+
+ACCUMULATION_ITEMS = 5
+
+
+def _in_strict_window(item, asof):
+    """10-day window ending on asof, with no earlier-waves exception."""
+    if not asof:
+        return True
+    stamp = _item_date(item)
+    if not stamp or stamp > asof:
+        return False
+    from datetime import date, timedelta
+    start = (date.fromisoformat(asof) - timedelta(days=WINDOW_DAYS)).isoformat()
+    return stamp >= start
+
+
+def _accumulation_warning(items, asof):
+    """Softer review flag. One precursor type on 5 or more items in the 10-day window.
+
+    This does not change P6a points, P6a detection, the arc, or escalation.
+    """
+    types = []
+    for key, tag, points in PRECURSORS:
+        ids = []
+        for it in items:
+            tags = set(it.get("tags") or [])
+            if tag not in tags:
+                continue
+            if key == "abnormal_money_or_market_flows" and _excluded_flow(it):
+                continue
+            if not _eligible(it):
+                continue
+            if not _in_strict_window(it, asof):
+                continue
+            item_id = it.get("id")
+            if item_id not in ids:
+                ids.append(item_id)
+        if len(ids) >= ACCUMULATION_ITEMS:
+            types.append({
+                "precursor": key,
+                "tag": tag,
+                "item_count": len(ids),
+                "item_ids": ids,
+            })
+    return {"flagged": bool(types), "types": types}
 
 
 def phase_counts(items):
