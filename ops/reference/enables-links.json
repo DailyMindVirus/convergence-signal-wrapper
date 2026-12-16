@@ -1,0 +1,121 @@
+{
+ "label": "documented enables links, local prototype overlay",
+ "created": "2026-12-16",
+ "status": "run-time overlay; not written into runtime/queue.json, runtime/csw.sqlite or the reference lists",
+ "rule": "An enables link is recorded only where a source documents that a sourced action in one theater enabled or forced an action in another theater. Each link carries its own evidence URL, opened on the date given, that supports the connection itself. Same-actor and same-target association is never recorded here.",
+ "theater_assignment_note": "The keyword tagger in ops/normalize.py tags L35 as theater a (its title names the IRGC) and leaves L33 untagged. For this link the theaters are assigned by who acted: L33 is an action by an IRGC unit (Iran, theater a) and L35 is an action by the Council of the EU (Europe, theater b). This assignment is an analyst judgment and is recorded here, not written into the reference lists.",
+ "links": [
+  {
+   "id": "enables-L33-L35",
+   "from": "L33",
+   "to": "L35",
+   "link_type": "enables",
+   "relation": "forced",
+   "from_theater": "a",
+   "to_theater": "b",
+   "from_action": "IRGC cyber unit Shahid Kaveh sabotage of refrigeration systems at French supermarkets and small hydro plants (Oct-Nov 2026), attributed by France in November",
+   "to_action": "Council of the EU sanctions (asset freezes, travel bans) on Shahid Kaveh and three IRGC officers, 14 Dec 2026",
+   "source": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+   "source_class": "S3",
+   "evidence_quote": "The European Union has announced new sanctions in response to hacking attacks on refrigeration units that impacted supermarkets in France and across the continent.",
+   "corroborating_sources": [
+    {
+     "url": "https://therecord.media/iran-cyberattacks-france-eu",
+     "note": "EU sanctioned the unit 'over attacks that disrupted refrigeration systems at about 700 French supermarkets'; France said it would pursue European sanctions. Domain not in the evidence-gate map."
+    }
+   ],
+   "opened": "2026-12-16",
+   "theater_basis": "see theater_assignment_note",
+   "event_evidence_overlay": {
+    "L33": {
+     "independent_sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+     ],
+     "theater": "a"
+    },
+    "L35": {
+     "independent_sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+     ],
+     "theater": "b"
+    }
+   },
+   "effect_on_index": "none by itself: one link across two theaters is not a three-theater chain and L35 is a sanctions response, not a documented third-theater action",
+   "relationship_evidence": {
+    "filled_from": "evidence already recorded for this link on 16 Dec 2026 (the Al Jazeera quote, The Record note, and the L33 and L35 record dates and notes). No new sources were opened. Fields the recorded evidence does not support are marked not established or not assessed.",
+    "temporal_ordering": {
+     "status": "established",
+     "basis": "L33 attacks Oct-Nov 2026, attributed by France in November (L33 record notes); L35 sanctions announced 14 Dec 2026 (Al Jazeera report dated 14 Dec 2026). The sabotage precedes the sanctions.",
+     "sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+      "https://therecord.media/iran-cyberattacks-france-eu"
+     ]
+    },
+    "documented_mechanism": {
+     "status": "established",
+     "basis": "Policy response: the EU states the sanctions are a response to the refrigeration hacks (Al Jazeera quote); France said it would pursue European sanctions (The Record note). This is the stated rationale as reported by an S3 outlet; the Council legal act itself was not opened.",
+     "sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+      "https://therecord.media/iran-cyberattacks-france-eu"
+     ]
+    },
+    "causal_direction": {
+     "status": "established",
+     "basis": "The reported rationale runs from the sabotage (L33) to the sanctions (L35): 'in response to hacking attacks on refrigeration units'.",
+     "sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks"
+     ]
+    },
+    "material_effect": {
+     "status": "not established",
+     "basis": "The sanctions themselves (asset freezes and travel bans on the unit and three officers) are documented. No opened source documents a material escalatory consequence of the link, such as a response by Iran or a change in either theater. effect_on_index already records none.",
+     "sources": []
+    },
+    "alternative_explanations": {
+     "status": "not assessed",
+     "basis": "No opened source was checked for other drivers of the sanctions decision, such as a wider EU Iran sanctions track. Recorded nearby fact: Al Jazeera says the Council did not directly refer to the second-wave attacks (L34), which bears on scope, not on an alternative cause.",
+     "sources": []
+    },
+    "independence_of_events": {
+     "status": "partly established",
+     "basis": "Different actors and different acts about a month apart (IRGC unit sabotage; Council of the EU sanctions). Reporting is not independent at record level: L33 and L35 both cite the same Record article as their primary source; Al Jazeera is the second outlet for the link.",
+     "sources": [
+      "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+      "https://therecord.media/iran-cyberattacks-france-eu"
+     ]
+    }
+   }
+  }
+ ],
+ "considered_not_linked": [
+  {
+   "pair": "L34 -> L35",
+   "reason": "Second-wave attacks in 11+ countries are unattributed in the record, and the Al Jazeera report says the Council did not directly refer to the second attack."
+  },
+  {
+   "pair": "LIVE07 -> LIVE06",
+   "reason": "UK energy intrusion by FSB Centre 16 and the UK sanctions on FSB Centre 16 are both in theater b. Same theater, so not a cross-theater enables link."
+  },
+  {
+   "pair": "Gulf records L07, L09, L10, L16, L25, L32, N07 and the 14-15 Dec Kuwait and Qatar items",
+   "reason": "All inside theater a. No source in the local data documents one of them forcing an action in another theater."
+  },
+  {
+   "pair": "Nvidia China shipment halt (theater c)",
+   "reason": "The Reuters page was not opened (the earlier fetch was refused); the search excerpt cites US scrutiny, not a documented action in another theater forcing it."
+  },
+  {
+   "pair": "North Korea items (Kyiv Post 50,000 troops plan; Al Jazeera nuclear goals)",
+   "reason": "A stated plan and nuclear signaling. Neither documents a deployment enabled or forced by an action in another theater."
+  },
+  {
+   "pair": "Hegseth draft memo L20",
+   "reason": "Unsigned draft conditional on a shutdown; not a documented action."
+  },
+  {
+   "pair": "Western Hemisphere queue items (USGS, ReliefWeb Haiti, Jamaica)",
+   "reason": "Seismic, displacement and preparedness reports; no documented cross-theater action."
+  }
+ ],
+ "relationship_rule": "16 Dec 2026 (pre-push fixes): a classifiable evidence URL makes a link detectable; it does not establish the relationship. Relationship status is computed from relationship_evidence (temporal ordering, documented mechanism, causal direction, material effect, alternative explanations) and reported separately from detection. Only an established relationship can support a rung-up proposal."
+}
