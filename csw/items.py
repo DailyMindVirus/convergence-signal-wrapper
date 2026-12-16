@@ -4,6 +4,7 @@ from urllib.parse import urlparse
 
 REQUIRED = ["id", "known_date", "event_date", "title", "country", "sector", "actor", "tags",
             "status", "kind", "source", "source_class"]
+LINK_TYPES = ("enables", "depends-on", "same-actor", "same-target")
 STATUS_RANK = {"denied": 0, "unverified": 1, "claimed": 2, "verified": 3}
 
 INVISIBLE = ["\u200b", "\u200c", "\u200d", "\u2060", "\ufeff"]
@@ -40,6 +41,21 @@ def validate(item):
         raise ValueError("item %s has unknown status %r" % (item["id"], item["status"]))
     if item["kind"] not in ("incident", "context", "watch"):
         raise ValueError("item %s has unknown kind %r" % (item["id"], item["kind"]))
+    refs = item.get("cross_references", [])
+    if refs is None:
+        refs = []
+    if not isinstance(refs, list):
+        raise ValueError("item %s cross_references must be a list" % item.get("id"))
+    for ref in refs:
+        if not isinstance(ref, dict):
+            raise ValueError("item %s cross_references entries must be objects" % item.get("id"))
+        ident = ref.get("id")
+        if not isinstance(ident, str) or not ident.strip():
+            raise ValueError("item %s cross_references entry needs an event or candidate id" % item.get("id"))
+        if ref.get("link_type") not in LINK_TYPES:
+            raise ValueError("item %s has unknown link type %r" % (item.get("id"), ref.get("link_type")))
+        if "note" in ref and ref["note"] is not None and not isinstance(ref["note"], str):
+            raise ValueError("item %s cross_references note must be text" % item.get("id"))
     return item
 
 

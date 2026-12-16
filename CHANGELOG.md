@@ -1,5 +1,35 @@
 # Changelog
 
+## 0.1.7-draft (2026-12-16)
+
+Public update: operations layer, tests, calibration layer, review records and test post-mortem. No scoring change.
+
+- Publishes the operations layer under ops/: schema cross-references with enables links, scorer and theater scoring, evidence gate, one-review-per-candidate guard, CEO-departure calibration node, six shadow cross-domain queries with normalization, Western Hemisphere theater (f) with subregions, and external JSON ingestion. OPERATIONS.md describes it.
+- Publishes the test suite (135 tests). tests/fixtures/queue-western-hemisphere.json holds the five queue records the subregion test needs, so the live queue is not published.
+- Adds the calibration layer in ops/reference/strategy-baseline/: text extracts of the 2025 NSS, the 2026 NDS (OCR for image-only pages) and the 2018 NMS description, beside the reference nodes. Original PDFs are not stored in the repository; the nodes give their source URLs and SHA-256 digests.
+- Adds docs/forecast-test-72h-post-mortem.md. The frozen 72-hour test found no predictive signal.
+- Adds examples/external-candidates-gpt.json: four unverified external research drafts with provenance, collected while RSS was unavailable. Not approved.
+- Adds docs/review-structure/: Phase 1 queue decision, review records and scores, with analyst notes generalized to the review pattern.
+- The external-ingest payload-marker guard stores marker digests instead of marker text; CSW_BLOCKED_MARKERS adds local markers.
+- README adds four warnings: one analyst's judgment calls, the evidence gate checks source shape not truth, the composite is a severity dial not a forecast, and the 72-hour test found no predictive signal.
+- Not published: the runtime SQLite database, the live candidate queue and runtime reports beyond the Phase 1 copies above.
+- Scoring parameters unchanged (params SHA-256 5e640e2e...eb760c).
+- Approver: requested by the project owner, 16 Dec 2026.
+
+## 0.1.6-draft (2026-12-16)
+
+External JSON candidate ingestion (side door). Review queue only.
+
+- Added ops/external_ingest.py and the commands ingest-external (with --dry-run) and external-queue.
+- External candidates enter the candidate queue marked collection_source external, with a provenance block: source URL, collector, collection method, collected_at, ingested_at, batch id, input SHA-256, original id, publication date and event date kept separately, the collector's claimed class and status, label, theater, country, warnings, guards fired, and the duplicate screen at ingest.
+- Ingestion never writes a queue decision, a review or a feed-health row. A claimed verified status, a decision, a promotion flag, reviewer, review basis, event key, verification basis or duplicate override is stripped and logged as a guard. A collector's source-class label is kept as a claim only; the queued class is the evidence gate's domain class or unknown.
+- Records with quarantined text or blocked payload markers are rejected and their text is not stored.
+- Promotion still needs a queue approve decision, ops.workflow.promote and approve. For external candidates promote() re-copies provenance from the queue record and applies the evidence gate at promotion.
+- Reports add an external_collection section, apart from native RSS feed health. It never counts toward fresh_success.
+- Scoring parameters unchanged (params SHA-256 5e640e2e...eb760c). Precursor logic and the accumulation warning unchanged.
+- Approver: requested by the project owner, 16 Dec 2026.
+
+
 ## 0.1.5-draft (2026-12-15)
 
 P6a accumulation warning. Review only.

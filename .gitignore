@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 reports/
+
+runtime/
+
+# Original strategy documents stay local (binary or third-party page); text extracts are committed.
+ops/reference/strategy-baseline/*.pdf
+ops/reference/strategy-baseline/*.html

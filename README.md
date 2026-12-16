@@ -14,6 +14,13 @@ scenarios on **isolated template tracks**.
 3. **Template matching is similarity only.** A template score says how much the *shape* of current events resembles a reference scenario. It never says anyone planned, knew about or caused anything.
 4. **Public reporting lags events**, skews toward English-language and US-centered coverage unless fed globally, and the source-domain proxy for "independent" is crude.
 
+### Warnings for the operations layer, review records and test results (added 16 Dec 2026)
+
+5. **Scores reflect one analyst's judgment calls.** Every reviewed record, phase assignment, evidence class and score in this repository (including docs/review-structure/) comes from a single analyst's calls. Nobody else has checked them.
+6. **The evidence gate checks source shape, not truth.** ops/evidence_gate.py looks at the kind of source (domain class, required fields, dates). A record can pass the gate and still be wrong.
+7. **The composite is a severity dial, not a forecast.** It summarizes how much reviewed public evidence is stacked up right now. It does not predict what happens next.
+8. **The 72-hour forecasting test found no predictive signal.** A frozen 72-hour test (12 to 15 Dec 2026) scored all 8 flags as hits only because one theater stayed labeled as tightening; no flag led a later escalation marker. See docs/forecast-test-72h-post-mortem.md.
+
 ## What it measures
 
 - How many separate public incidents are active at once, how recent and how well confirmed they are (verified, claimed, unverified or denied), and how far a set of events has progressed through six phases (P1 to P6).
@@ -43,6 +50,12 @@ scenarios on **isolated template tracks**.
 | csw/ | Dependency-free Python reference implementation |
 | examples/ | Synthetic items, dissent log, link ledger and registry that run end to end |
 | CONTRIBUTING.md | How to run it on your own public sources and propose changes |
+| ops/ | Local operations layer: feed collection, review queue, evidence gate, one-review-per-candidate guard, cross-reference (enables) links, calibration indicators (including the CEO-departure node), six shadow cross-domain queries with normalization, Western Hemisphere theater, and external JSON ingestion. See OPERATIONS.md |
+| ops/reference/strategy-baseline/ | Calibration layer: NSS (Nov 2025), NDS (Jan 2026) and NMS 2018 description as text extracts, plus reference nodes. Reference only; never moves the index |
+| tests/ | Unit tests (python3 -m unittest discover -s tests) |
+| docs/forecast-test-72h-post-mortem.md | Post-mortem of the 72-hour forecasting test (no predictive signal) |
+| docs/review-structure/ | Phase 1 review records and scores, with analyst notes generalized |
+| examples/external-candidates-gpt.json | Four unverified external research drafts with provenance; not approved |
 
 ## Quick start
 
