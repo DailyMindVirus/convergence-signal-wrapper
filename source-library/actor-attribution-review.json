@@ -1,0 +1,533 @@
+{
+  "note": "Hand review of the 75 items previously stored as unknown. A named victim or target was not treated as the actor. Unknown remains where the text and notes give no attribution signal.",
+  "reviewed": 75,
+  "changed": 17,
+  "still_unknown": 58,
+  "items": [
+    {
+      "id": "L34",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The notes say the attacks are not attributed.",
+      "changed": false
+    },
+    {
+      "id": "VL01",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL02",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL03",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL04",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The notes say there is no attribution or no named group.",
+      "changed": false
+    },
+    {
+      "id": "L01",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The actor field mentions Russian-language config comments only, and the notes say no named group or state.",
+      "changed": false
+    },
+    {
+      "id": "L03",
+      "previous": "unknown",
+      "actor": "FBI",
+      "justification": "The title is an FBI FLASH, so the FBI produced the alert.",
+      "changed": true
+    },
+    {
+      "id": "VL05",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL06",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L02",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL07",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL08",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL09",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL13",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL20",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL14",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L04",
+      "previous": "unknown",
+      "actor": "CISA",
+      "justification": "The title is a CISA advisory, so CISA produced it.",
+      "changed": true
+    },
+    {
+      "id": "VL15",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL16",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL17",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL18",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL29",
+      "previous": "unknown",
+      "actor": "IBM",
+      "justification": "The title is an IBM CEO warning, so IBM produced the statement.",
+      "changed": true
+    },
+    {
+      "id": "L05",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL19",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL21",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L06",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L07",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL22",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL23",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L09",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L12",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L13",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L15",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL24",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L11",
+      "previous": "unknown",
+      "actor": "India",
+      "justification": "The title is an India emergency exemption, so India is the actor that took the action.",
+      "changed": true
+    },
+    {
+      "id": "L14",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L17",
+      "previous": "unknown",
+      "actor": "Brad Smith (Microsoft)",
+      "justification": "The title names Brad Smith of Microsoft as the speaker.",
+      "changed": true
+    },
+    {
+      "id": "L18",
+      "previous": "unknown",
+      "actor": "Anthropic",
+      "justification": "The title is an Anthropic usage-policy ban, so Anthropic produced it.",
+      "changed": true
+    },
+    {
+      "id": "L20",
+      "previous": "unknown",
+      "actor": "Hegseth",
+      "justification": "The title names a Hegseth draft memo.",
+      "changed": true
+    },
+    {
+      "id": "VL25",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L19",
+      "previous": "unknown",
+      "actor": "Trump aide (unnamed)",
+      "justification": "The title says a Trump aide sent the email, without naming the aide.",
+      "changed": true
+    },
+    {
+      "id": "N06",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is n/a, and the text does not name a responsible actor or producer.",
+      "changed": false
+    },
+    {
+      "id": "VL26",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL27",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "N01",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "N03",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is n/a, and the text does not name a responsible actor or producer.",
+      "changed": false
+    },
+    {
+      "id": "VL28",
+      "previous": "unknown",
+      "actor": "foreign adversary (unnamed, claimed)",
+      "justification": "The compiled actor field says foreign adversary (unnamed, claimed).",
+      "changed": true
+    },
+    {
+      "id": "VL30",
+      "previous": "unknown",
+      "actor": "NATO CCDCOE chief",
+      "justification": "The title names the NATO CCDCOE chief as the speaker.",
+      "changed": true
+    },
+    {
+      "id": "VL31",
+      "previous": "unknown",
+      "actor": "Google engineer (unnamed)",
+      "justification": "The title says a Google engineer resigned, without naming the engineer.",
+      "changed": true
+    },
+    {
+      "id": "VL37",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The notes say the Chinese code is a code origin, not an attack attribution.",
+      "changed": false
+    },
+    {
+      "id": "L37",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L38",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The notes say there is no attribution or no named group.",
+      "changed": false
+    },
+    {
+      "id": "N02",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL32",
+      "previous": "unknown",
+      "actor": "Bill Gates",
+      "justification": "The title names Bill Gates as the source of the warnings.",
+      "changed": true
+    },
+    {
+      "id": "VL33",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL34",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL35",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "VL36",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L21",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L23",
+      "previous": "unknown",
+      "actor": "SSA",
+      "justification": "The title says SSA cut its connections, so SSA took the action.",
+      "changed": true
+    },
+    {
+      "id": "L26",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is n/a, and the text does not name a responsible actor or producer.",
+      "changed": false
+    },
+    {
+      "id": "L27",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The notes say there is no attribution or no named group.",
+      "changed": false
+    },
+    {
+      "id": "L22",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L24",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is n/a, and the text does not name a responsible actor or producer.",
+      "changed": false
+    },
+    {
+      "id": "L28",
+      "previous": "unknown",
+      "actor": "China-linked group (suspected, unnamed)",
+      "justification": "The title says a China-linked group is suspected in 41 countries, though no group is named.",
+      "changed": true
+    },
+    {
+      "id": "L36",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L41",
+      "previous": "unknown",
+      "actor": "@0xAIGOAT",
+      "justification": "The title names the account that posted the list.",
+      "changed": true
+    },
+    {
+      "id": "N05",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L29",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L30",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L31",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "L35",
+      "previous": "unknown",
+      "actor": "Shahid Kaveh",
+      "justification": "The title says the EU sanctioned the IRGC cyber unit Shahid Kaveh.",
+      "changed": true
+    },
+    {
+      "id": "L39",
+      "previous": "unknown",
+      "actor": "House Rules Committee",
+      "justification": "The title is a House Rules markup.",
+      "changed": true
+    },
+    {
+      "id": "N04",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is unattributed, and the text and notes do not name who did it.",
+      "changed": false
+    },
+    {
+      "id": "N07",
+      "previous": "unknown",
+      "actor": "unknown",
+      "justification": "The compiled actor is n/a, and the text does not name a responsible actor or producer.",
+      "changed": false
+    }
+  ]
+}

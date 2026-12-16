@@ -1,0 +1,524 @@
+{
+  "note": "Hand-tagged source class for the 85 compiled items. Classes follow the baseline format. Unknown means the item text and available source metadata do not make the class clear. Outlet name alone was not used.",
+  "items_total": 85,
+  "counts": {
+    "S1": 7,
+    "S2": 8,
+    "S3": 0,
+    "S4": 6,
+    "S5": 4,
+    "unknown": 60
+  },
+  "items": [
+    {
+      "id": "L34",
+      "known_date": "2026-11-10",
+      "source_class": "unknown",
+      "justification": "The text does not say whether the source is an official release, a victim notice, an outlet report, a claim, or social media."
+    },
+    {
+      "id": "VL01",
+      "known_date": "2026-11-12",
+      "source_class": "S5",
+      "justification": "The recorded source is an X post, which is social media."
+    },
+    {
+      "id": "VL02",
+      "known_date": "2026-11-13",
+      "source_class": "unknown",
+      "justification": "The text describes the ground-stop cause, not the type of source."
+    },
+    {
+      "id": "VL03",
+      "known_date": "2026-11-13",
+      "source_class": "unknown",
+      "justification": "The text says a disaster-recovery test hit production, but does not identify the source type."
+    },
+    {
+      "id": "L33",
+      "known_date": "2026-11-15",
+      "source_class": "unknown",
+      "justification": "The text names a French attribution, but does not say what kind of source the item itself came from."
+    },
+    {
+      "id": "VL04",
+      "known_date": "2026-11-15",
+      "source_class": "unknown",
+      "justification": "The text says no root cause was published, and does not identify the source type."
+    },
+    {
+      "id": "L01",
+      "known_date": "2026-11-16",
+      "source_class": "S2",
+      "justification": "The title says Google GTIG found the pipeline, and the source is Google's own threat-intelligence blog."
+    },
+    {
+      "id": "L03",
+      "known_date": "2026-11-16",
+      "source_class": "S1",
+      "justification": "The title is an FBI FLASH, which is an official alert, and the saved check identifies FLASH-20261113-001."
+    },
+    {
+      "id": "VL05",
+      "known_date": "2026-11-16",
+      "source_class": "unknown",
+      "justification": "The text records Chase's explanation of the outage, not the type of source."
+    },
+    {
+      "id": "VL06",
+      "known_date": "2026-11-16",
+      "source_class": "S5",
+      "justification": "The recorded source is an X post, which is social media."
+    },
+    {
+      "id": "L02",
+      "known_date": "2026-11-17",
+      "source_class": "S2",
+      "justification": "The saved source is Equinor's own update regarding the cyber-attack, a victim notice."
+    },
+    {
+      "id": "VL07",
+      "known_date": "2026-11-17",
+      "source_class": "unknown",
+      "justification": "The text records Apple's explanation, not the type of source."
+    },
+    {
+      "id": "VL08",
+      "known_date": "2026-11-17",
+      "source_class": "unknown",
+      "justification": "The text records the DNI and NSA statement, not the type of source."
+    },
+    {
+      "id": "VL09",
+      "known_date": "2026-11-19",
+      "source_class": "unknown",
+      "justification": "The text does not say whether the source is the companies' own notice or later reporting."
+    },
+    {
+      "id": "VL10",
+      "known_date": "2026-11-20",
+      "source_class": "unknown",
+      "justification": "The text says the scope is unclear and does not identify the source type."
+    },
+    {
+      "id": "VL11",
+      "known_date": "2026-11-20",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "VL12",
+      "known_date": "2026-11-24",
+      "source_class": "unknown",
+      "justification": "The text says no classified compromise and does not identify the source type."
+    },
+    {
+      "id": "VL13",
+      "known_date": "2026-11-24",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "VL20",
+      "known_date": "2026-11-26",
+      "source_class": "unknown",
+      "justification": "The text notes a date error and does not identify the source type."
+    },
+    {
+      "id": "VL14",
+      "known_date": "2026-11-27",
+      "source_class": "unknown",
+      "justification": "The text describes paused migrations, not the type of source."
+    },
+    {
+      "id": "L04",
+      "known_date": "2026-11-30",
+      "source_class": "S1",
+      "justification": "The title is a CISA advisory, which is a regulator notice."
+    },
+    {
+      "id": "VL15",
+      "known_date": "2026-12-01",
+      "source_class": "S2",
+      "justification": "The recorded source is the College Board newsroom security update, a victim notice."
+    },
+    {
+      "id": "VL16",
+      "known_date": "2026-12-02",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "VL17",
+      "known_date": "2026-12-02",
+      "source_class": "unknown",
+      "justification": "The text notes suspicious activity and does not identify the source type."
+    },
+    {
+      "id": "VL18",
+      "known_date": "2026-12-03",
+      "source_class": "unknown",
+      "justification": "The text cites a breach-count figure and does not identify the source type."
+    },
+    {
+      "id": "VL29",
+      "known_date": "2026-12-03",
+      "source_class": "S2",
+      "justification": "The recorded source is IBM's own newsroom statement by its CEO, a first-party vendor notice."
+    },
+    {
+      "id": "L05",
+      "known_date": "2026-12-04",
+      "source_class": "unknown",
+      "justification": "The note says there was an official benign explanation, but it does not say the item's source is that official statement."
+    },
+    {
+      "id": "VL19",
+      "known_date": "2026-12-04",
+      "source_class": "S2",
+      "justification": "The recorded source is a Perplexity status-page incident, which the spec lists as first-party."
+    },
+    {
+      "id": "VL21",
+      "known_date": "2026-12-04",
+      "source_class": "S1",
+      "justification": "The recorded source is an SEC 8-K filing, a register entry."
+    },
+    {
+      "id": "L06",
+      "known_date": "2026-12-06",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal watch note, and the text does not identify the original source type."
+    },
+    {
+      "id": "L07",
+      "known_date": "2026-12-06",
+      "source_class": "unknown",
+      "justification": "The source is named only as a trade publication per a log, which is outlet naming, and the text does not make the class clear."
+    },
+    {
+      "id": "VL22",
+      "known_date": "2026-12-06",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "VL23",
+      "known_date": "2026-12-06",
+      "source_class": "S2",
+      "justification": "The recorded source is 1Password's own blog update on the incident, a first-party vendor notice."
+    },
+    {
+      "id": "L08",
+      "known_date": "2026-12-07",
+      "source_class": "S4",
+      "justification": "The title is an extortion claim by Emperador, and the log says the group claimed it and cites its listing."
+    },
+    {
+      "id": "L09",
+      "known_date": "2026-12-07",
+      "source_class": "S1",
+      "justification": "The title cites UKMTO reports 236 and 237, which are official maritime alerts."
+    },
+    {
+      "id": "L12",
+      "known_date": "2026-12-07",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "L13",
+      "known_date": "2026-12-07",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L15",
+      "known_date": "2026-12-07",
+      "source_class": "unknown",
+      "justification": "The note mentions unnamed sources, but the item is sourced to an internal log and the original source type is not clear."
+    },
+    {
+      "id": "VL24",
+      "known_date": "2026-12-07",
+      "source_class": "unknown",
+      "justification": "The text says a workaround kept payments moving, and does not identify the source type."
+    },
+    {
+      "id": "L10",
+      "known_date": "2026-12-08",
+      "source_class": "S4",
+      "justification": "The title is Iran's own claim, the actor is marked self-claimed, and the note says there is no independent confirmation."
+    },
+    {
+      "id": "L11",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "L14",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L16",
+      "known_date": "2026-12-08",
+      "source_class": "S4",
+      "justification": "The title names Xinhua and is an Iran claim, and the actor is marked self-claimed. Xinhua is state media carrying the claim."
+    },
+    {
+      "id": "L17",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "L18",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "L20",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "VL25",
+      "known_date": "2026-12-08",
+      "source_class": "unknown",
+      "justification": "The text says no cause was given and does not identify the source type."
+    },
+    {
+      "id": "L19",
+      "known_date": "2026-12-09",
+      "source_class": "unknown",
+      "justification": "The item is sourced to an internal log, and the text does not identify the original source type."
+    },
+    {
+      "id": "N06",
+      "known_date": "2026-12-09",
+      "source_class": "unknown",
+      "justification": "The text describes a monitoring flight and does not identify the source type."
+    },
+    {
+      "id": "VL26",
+      "known_date": "2026-12-09",
+      "source_class": "unknown",
+      "justification": "The text says AI involvement is suspected and does not identify the source type."
+    },
+    {
+      "id": "VL27",
+      "known_date": "2026-12-09",
+      "source_class": "unknown",
+      "justification": "The text says no breach and does not identify the source type."
+    },
+    {
+      "id": "N01",
+      "known_date": "2026-12-10",
+      "source_class": "unknown",
+      "justification": "The notes cite a CISA alert about the vulnerability, but the victim count is claimed from attacker logs, and the item source type is not clear."
+    },
+    {
+      "id": "N03",
+      "known_date": "2026-12-10",
+      "source_class": "S1",
+      "justification": "The recorded source is a CISA alert, and the title says the flaw was added to KEV."
+    },
+    {
+      "id": "VL28",
+      "known_date": "2026-12-10",
+      "source_class": "unknown",
+      "justification": "The text says operations were unaffected and does not identify the source type."
+    },
+    {
+      "id": "VL30",
+      "known_date": "2026-12-10",
+      "source_class": "unknown",
+      "justification": "The text says the item is advice, not an action, and does not identify the source type."
+    },
+    {
+      "id": "VL31",
+      "known_date": "2026-12-10",
+      "source_class": "unknown",
+      "justification": "The text says commentary and does not identify the source type."
+    },
+    {
+      "id": "VL37",
+      "known_date": "2026-12-10",
+      "source_class": "unknown",
+      "justification": "The text records a Pentagon explanation and does not identify the source type."
+    },
+    {
+      "id": "L37",
+      "known_date": "2026-12-11",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L38",
+      "known_date": "2026-12-11",
+      "source_class": "unknown",
+      "justification": "The text says there is no attribution and does not identify the source type."
+    },
+    {
+      "id": "N02",
+      "known_date": "2026-12-11",
+      "source_class": "S2",
+      "justification": "The note calls it a verified vendor observation, and the source is Microsoft's own security blog."
+    },
+    {
+      "id": "VL32",
+      "known_date": "2026-12-11",
+      "source_class": "unknown",
+      "justification": "The text says it is a template source, not an incident, and does not identify the source type."
+    },
+    {
+      "id": "VL33",
+      "known_date": "2026-12-11",
+      "source_class": "unknown",
+      "justification": "The text says no exploitation was stated and does not identify the source type."
+    },
+    {
+      "id": "VL34",
+      "known_date": "2026-12-11",
+      "source_class": "unknown",
+      "justification": "The text says Samsung is investigating and does not identify the source type."
+    },
+    {
+      "id": "VL35",
+      "known_date": "2026-12-11",
+      "source_class": "S2",
+      "justification": "The recorded source is the UK Atomic Energy Authority incident update, a victim notice."
+    },
+    {
+      "id": "VL36",
+      "known_date": "2026-12-11",
+      "source_class": "S1",
+      "justification": "The recorded source is a Maryland governor press release, a government release."
+    },
+    {
+      "id": "L21",
+      "known_date": "2026-12-12",
+      "source_class": "unknown",
+      "justification": "The note says the vendor is not confirming an intrusion, and the text does not identify the source type."
+    },
+    {
+      "id": "L23",
+      "known_date": "2026-12-12",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L26",
+      "known_date": "2026-12-12",
+      "source_class": "S1",
+      "justification": "The recorded source is a White House statement that the bill was signed, a government release."
+    },
+    {
+      "id": "L27",
+      "known_date": "2026-12-12",
+      "source_class": "unknown",
+      "justification": "The text says sabotage is not ruled out and does not identify the source type."
+    },
+    {
+      "id": "L22",
+      "known_date": "2026-12-13",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L24",
+      "known_date": "2026-12-13",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L25",
+      "known_date": "2026-12-13",
+      "source_class": "S4",
+      "justification": "The title is an IRGC claim, the actor is marked self-claimed, and the note says the claim could not be verified."
+    },
+    {
+      "id": "L28",
+      "known_date": "2026-12-13",
+      "source_class": "unknown",
+      "justification": "The text says the item is context only and does not identify the source type."
+    },
+    {
+      "id": "L36",
+      "known_date": "2026-12-13",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L40",
+      "known_date": "2026-12-13",
+      "source_class": "S4",
+      "justification": "The actor is marked self-published, and the note says the paper is self-reported."
+    },
+    {
+      "id": "L41",
+      "known_date": "2026-12-13",
+      "source_class": "S5",
+      "justification": "The title identifies the item as a social-media post."
+    },
+    {
+      "id": "N05",
+      "known_date": "2026-12-13",
+      "source_class": "unknown",
+      "justification": "The note calls the source a roundup, but that does not show whether it is an outlet report or an aggregator."
+    },
+    {
+      "id": "L29",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The text says no breach was identified and does not identify the source type."
+    },
+    {
+      "id": "L30",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L31",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The note identifies an MSCIO alert, but the text does not say whether that alert is an official notice."
+    },
+    {
+      "id": "L32",
+      "known_date": "2026-12-14",
+      "source_class": "S4",
+      "justification": "The title is an Iran navy claim, and the actor is marked self-claimed. The denial is recorded separately and does not change the claim's source class."
+    },
+    {
+      "id": "L35",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "L39",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The source is recorded only as a log, and the text does not identify the original source type."
+    },
+    {
+      "id": "N04",
+      "known_date": "2026-12-14",
+      "source_class": "unknown",
+      "justification": "The text does not identify the source type."
+    },
+    {
+      "id": "N07",
+      "known_date": "2026-12-14",
+      "source_class": "S5",
+      "justification": "The note calls the figure a tracker figure, which is a dashboard."
+    }
+  ]
+}
