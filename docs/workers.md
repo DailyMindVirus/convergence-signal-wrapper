@@ -149,7 +149,7 @@ Pipeline (fixed order):
 
 ### Double-count guards
 
-- **G1 Same event, several reports.** Items sharing an event_key merge into one: status = the highest status any report meets, known_date = the earliest, tags = union, sources listed. (Implemented in csw/items.py.)
+- **G1 Same event, several reports (revised 16 Dec 2026).** Duplicates and near-duplicates are never merged or dropped. Every incident item is scored on its own and cross-linked (report keys duplicate_links, item_roles, arc_drivers, context_items). Link types: duplicate (same event_key), near-duplicate (same named actor and country, event dates within 3 days, shared tag), response-to / confirms (a later item whose own text names the action's actor, in the same country or issued by the victim state, with response or confirmation wording; or an explicit responds_to field). The originating action drives the arc; a response or confirmation is scored separately and is never labelled the originating action. Context and watch items stay unscored. Before this revision, same-event_key items merged into one. (Implemented in csw/items.py.)
 - **G2 Echo.** Outlets that repeat one primary source count as one report. Independence needs different underlying sourcing.
 - **G3 Victim lists.** A list of affected parties inside one report is ONE item unless each is separately confirmed from its own source.
 - **G4 Campaign vs incident.** Distinct events within one campaign_id are separate incidents, but the campaign_id is passed to the skeptic and the link ledger so the cluster cannot look like independent corroboration.

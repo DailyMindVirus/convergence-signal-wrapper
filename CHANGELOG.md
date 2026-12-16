@@ -1,5 +1,69 @@
 # Changelog
 
+## 0.2.0-draft (2026-12-16) - pre-expert-review snapshot
+
+Public update that brings the repository level with the local prototype before outside expert review. Scoring parameters (config/params.json) unchanged.
+
+- Publishes the shadow layers added since 0.1.7: approval guard (one review per candidate on interactive, batch and direct approval), enables-link relationship-evidence schema, competing-hypotheses check, geographic versus thematic theaters, offsets kept separate from detected actions, documented action-type overlay, qualitative index confidence, semantic duplicate screening, the blinded historical calibration track (dataset not built), widened shadow cross-domain queries and the duplicate-handling rule. Entries 0.1.8 to 0.1.11 below give the detail.
+- Strategy-baseline nodes now map the NSS Western Hemisphere priority (nss-r1) to theater f, with nds-loe1 and nds-t1, as a reference annotation only.
+- Adds examples/uk-fsb-centre16-items-2026-12-16.json, a three-item fixture for the duplicate-handling tests. The source release gives the attack month (June 2026) and the Poland operation month (December 2025) without a day; the day values in the fixture are placeholders.
+- Test suite: 213 tests.
+- README rewritten for expert review: what the index measures, what the shadow layers do, where the human adjudication gate sits, and the decisions open for review. Earlier warnings kept.
+- Not published: the runtime SQLite database, the live candidate queue, runtime index runs and reports, original strategy PDFs and the third-party NMS page.
+- Approver: requested by the project owner, 16 Dec 2026.
+
+## 0.1.11-draft (2026-12-16)
+
+Duplicate-handling rule.
+- G1 de-duplication (csw/items.py dedupe) no longer merges items that share an event_key; it returns every item unchanged and merges is always []. New link_duplicates() cross-links duplicates (same event_key), near-duplicates (same named actor and country, event dates within 3 days, shared tag) and action/response pairs (response-to, confirms) without changing any score.
+- Roles: originating-action (listed in arc_drivers), response, confirmation, duplicate-report, context. A response or confirmation can never be the originating action. Context and watch items stay unscored and are listed in context_items with the reason (different geography, different time window over 90 days).
+- csw/coordinator.py report adds duplicate_links, item_roles, arc_drivers, context_items. ops/semantic_dedupe.py semantic suggestions now carry keep_separate, originating_action and response_item when the pair is an action and its response; the suggestion itself is unchanged.
+- UK/FSB Centre 16 rerun (2026-12-16): scores identical to the supplied score file (arc 8.6 BASELINE UNRESOLVED, P2 11.0, P5 37.4); sanctions linked response-to the June energy attack; Poland stays context.
+- Synthetic example changes because SYN21/SYN22 are no longer merged: arc_adj 29.8 to 27.5, P2 65.8 to 67.3, P3 16.7 to 0.0, evidence confidence 95.0 to 94.1.
+- Tests: tests/test_duplicate_links.py added (16 tests); test_basic dedup test rewritten. Fixture examples/uk-fsb-centre16-items-2026-12-16.json.
+- Approver: requested by the project owner, 16 Dec 2026.
+
+## 0.1.10-draft (2026-12-16)
+
+Pre-push fixes from the red-team review.
+
+- One review per candidate (ops/workflow.py, ops/__main__.py _approve): batch promotion and direct approval now refuse a second review of a queue candidate under any event key, including the same one, and refuse the same candidate twice in one batch. The interactive guard is unchanged. Tests cover interactive, batch and direct paths. tests/test_ops_soft_workflow.py updated: a directly approved candidate can no longer be promoted again.
+- Enables-link relationship evidence (ops/enables_links.py, ops/reference/enables-links.json, ops/theater_score.py): each link can record temporal ordering, documented mechanism, causal direction, material effect, alternative explanations and independence separately from its URL. Detection and relationship status are reported side by side (link_relationships). rung_up needs a route whose links are all established; a URL alone or a bare status label never establishes one. L33 -> L35 kept, filled only from evidence already recorded: ordering, mechanism and direction established; material effect not established; alternatives not assessed; status partly established.
+- Competing hypotheses (ops/competing_hypotheses.py): shadow ACH record over spread, parallel, common cause and duplicate reporting for each detected documented action, using the review's illustrative ratings only where the run shows the evidence. No leading hypothesis is chosen. Never changes the index, the composite or rung_up. Current run: no proposed trees classification.
+- Geography vs thematic theaters (ops/normalize.py, ops/theater_score.py): d and e are thematic. Run-time overlays theater_kind, geographic_theater, thematic_attributes on copies; independent theaters counted on the geographic key, so a thematic event in a geography already in the chain is not a separate theater (collapsed_chains). Stored records not retagged.
+- Offsets (ops/theater_score.py): never overridden. Output separates escalatory_action_detected / detected_actions, gross_pressure (counts), mitigation, and net_escalation_judgment (never automatic). offsets_ignored is always false; rung_up is a shadow flag with adjudication_required. Tests that expected offsets_ignored true updated. Numeric rung size still null.
+- Action types (ops/action_types.py, ops/reference/action-type-overlay.json): scoring-time overlay with evidence. One annotation, L35 sanctions-escalation, from the already opened Al Jazeera page. LIVE06 considered and left for a reviewer. 174 of 175 reference records have no action type. No keyword tagging.
+- Confidence (ops/index_confidence.py, docs/index-confidence.md): qualitative ratings added for each enables link and for a proposed rung finding (capped by weakest link and by unresolved offsets). L33 -> L35 rated Moderate. Not numeric; not the frozen alert axis.
+- Duplicate screening (ops/semantic_dedupe.py): no record or queue item has a consequences field, so that dimension is not added. Added queue_hints and queue_semantic_suggestions (actor and place suggestions from queue text only; country-level actor matches excluded; nothing written or merged). Current queue: 0 suggestions.
+- Calibration: blinded historical dataset left not built; no cases invented.
+- Package hygiene: removed a local filesystem path from ops/index_confidence.py and docs/index-confidence.md. docs/tree-line-rule.md updated.
+- Scoring run (python3 -m ops.index_run --write): index 63, rung_up false, index confidence Low (unchanged).
+- Tests: added tests/test_pre_push_fixes.py. 197 tests pass.
+- Approver: requested by the project owner, 16 Dec 2026.
+
+## 0.1.9-draft (2026-12-16)
+
+Four remaining open items.
+
+- Index confidence (ops/index_confidence.py, ops/index_run.py, docs/index-confidence.md): qualitative High / Moderate / Low / Insufficient on the PHIA factors (information base, analytical rigour, complexity and volatility), overall = lowest factor, plus a separate rating for any rung-up finding. Stored as index_confidence beside the score in each run; never inside the index, the composite or the frozen alert axis. python3 -m ops.index_run [--write] populates it per run; --write saves to runtime/index-runs/.
+- Enables links (ops/reference/enables-links.json, ops/enables_links.py): one documented link, L33 -> L35 (IRGC Shahid Kaveh sabotage in France forced the 14 Dec EU sanctions), evidence https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks (opened 16 Dec), corroborated by The Record. Applied as an overlay at run time; queue, sqlite and reference lists unchanged. Theater assignment (L33 a, L35 b) is an analyst judgment recorded in the file. Rejected pairs and reasons are listed. The link does not form a chain or move the rung.
+- Shadow queries (ops/cross-domain-queries.json): six class queries widened (old text kept as query_before_2026_12_16); 22 new shadow outlets, at least 4 per class. All shadow, not in ops/feeds.json, the composite or the frozen test.
+- Western Hemisphere (ops/cross-domain-queries.json western_hemisphere_sources): 9 Latin America and Caribbean security and political sources added as shadow; both WH Latin America queries widened with political-event terms.
+- Tests: added tests/test_remaining_items.py. 171 tests pass.
+- Approver: requested by the project owner, 16 Dec 2026.
+
+## 0.1.8-draft (2026-12-16)
+
+Red-team review fixes.
+
+- Tree-line rule (ops/theater_score.py, docs/tree-line-rule.md): rung_up now needs a documented third-theater action: an event with action_type or tag military-deployment, sanctions-escalation or infrastructure-takeover, a domain-classified S1-S5 source, not denied, and tied to spreading either as the third-theater end of a gated three-theater enables chain or by evidence-backed links from gated earlier events in two other theaters. A bare three-theater chain is a detection signal only (chain_signal, role "detection only", review flag). Numeric index unchanged, rung size null, offsets recorded, recorded index not written.
+- Evidence gate (ops/evidence_gate.py): removed the fallback that let a record's own source_class make its own URL classifiable. Eligibility comes from DOMAIN_CLASSES only. Gate results now carry claim_verification (checked false unless a reviewer's claim_check block is present), gate_scope, claimed_source_class and label_mismatch_urls. The gate does not verify claim truth. Domains added as obvious omissions: committees.parliament.uk (S1), defense.gov (S1), jcs.mil (S1), challengergray.com (S3). Effect on reference lists: baseline-85 eligible 19 -> 13, live-90 eligible 87 -> 14, queue unchanged at 42.
+- Duplicate screening (ops/semantic_dedupe.py, ops/__main__.py duplicate_matches): added semantic possible-duplicate suggestions on actor, target, place, date and type. URL possible-duplicate and title/id hard-duplicate rules unchanged; semantic matches are never hard. The UK FSB Centre 16 external draft now gets suggestions against LIVE06 and LIVE07.
+- Calibration track (ops/calibration_track.py, calibration/blinded-historical-shadow/): parallel blinded historical shadow run, calibration only. It does not gate the chain or the rung rule and does not change scores, the composite or the recorded index. Dataset marked not built; no cases invented.
+- Tests: added tests/test_red_team_fixes.py; updated fixtures that relied on the own-label fallback or on a bare chain forcing the rung. 156 tests pass.
+- Scoring parameters unchanged. Frozen 72-hour test files unchanged. Live queue and sqlite unchanged.
+- Approver: requested by the project owner, 16 Dec 2026.
+
 ## 0.1.7-draft (2026-12-16)
 
 Public update: operations layer, tests, calibration layer, review records and test post-mortem. No scoring change.

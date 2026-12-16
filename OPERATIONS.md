@@ -19,7 +19,7 @@ Tests: `python -m unittest discover -s tests`. Production prerequisites: validat
 
 ## Local hardening, 15 Dec 2026
 
-This copy is local only.
+These hardening notes describe the operations layer as first built on 15 Dec 2026.
 
 - BBC World and Al Jazeera use an incident filter. An item is kept only when its title or summary contains an incident keyword. A feed can also set require_sector, and then the item must mention one of the listed sectors. Specialist feeds are not filtered.
 - The queue marks a candidate as a duplicate when its URL, title, or id matches the 85-item baseline or the 90-record list. Duplicates stay visible, with counts_as_new set to false. Approving a reviewed record that matches either list is rejected.
