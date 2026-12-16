@@ -4,7 +4,21 @@
   "provenance": {
     "file": "templates/gates-rogue-ai.json",
     "origin": "derived from the detector template originally named gates_ai_warnings",
-    "speaker_metadata": "Public statements by Bill Gates, 29 Nov to 11 Dec 2026. Metadata only: never used in scoring."
+    "speaker_metadata": "Public statements by Bill Gates, 29 Nov to 11 Dec 2026, plus later public warnings in the same window. Metadata only: never used in scoring.",
+    "additional_public_warnings": [
+      {
+        "date": "2026-12-10",
+        "source": "Fortune interview",
+        "note": "A company president said a cyber-based disruption of critical infrastructure, such as the water supply, food chain, or electrical grid, could happen in the next 60 days. Context only. Not an incident and not scored.",
+        "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "Axios",
+        "note": "Two executives briefed senators that AI-enabled cyberattacks could disrupt critical infrastructure such as banks and technology companies. This report has no 60-day window and no water, food, or grid list. Context only. Not an incident and not scored.",
+        "url": "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress"
+      }
+    ]
   },
   "what_it_is": "Public statements, not an exercise: a conference appearance, an interview, an open letter to a legislature, and a broadcast interview, made between 29 Nov and 11 Dec 2026.",
   "described_scenario": [
@@ -135,6 +149,8 @@
     "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-says-open-source-ai-can-now-break-the-software-that-runs-hospitals-banks-and-power-grids-warns-youre-going-to-see-a-dramatic-increase-in-/articleshow/136259749.cms (opened 14 Dec 2026)",
     "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks (opened 14 Dec 2026)",
     "https://www.gatesnotes.com/an-open-letter-to-congress (opened 14 Dec 2026)",
-    "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html (opened 14 Dec 2026)"
+    "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html (opened 14 Dec 2026)",
+    "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/ (opened 15 Dec 2026)",
+    "https://www.axios.com/2026/12/11/jamie-dimon-brad-smith-ai-cyberattacks-congress (opened 15 Dec 2026)"
   ]
 }

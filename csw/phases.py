@@ -31,9 +31,12 @@ def named_actor(item, registry):
     if any(w in a.lower() for w in GENERIC_ACTOR_WORDS):
         return None
     for s in registry:
-        for al in s.get("aliases", []) + [s["actor"]]:
-            if al.lower() in a.lower():
-                return s["actor"]
+        name = s.get("actor") or s.get("entity")
+        if not name:
+            continue
+        for al in list(s.get("aliases", [])) + [name]:
+            if al and al.lower() in a.lower():
+                return name
     return a.split(" (")[0]
 
 
