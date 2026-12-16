@@ -1,0 +1,33 @@
+{
+  "name": "blinded-historical-shadow",
+  "status": "not built",
+  "role": "parallel calibration only; does not gate the three-theater chain or the documented-action rung rule; does not change live scoring, the composite, or the recorded index",
+  "created": "2026-12-16",
+  "reason_not_built": "No local dataset of historical theater-escalation cases with events, cross-references, documented action types and sealed outcomes exists. Cases were not invented.",
+  "existing_files_reviewed": [
+    {
+      "path": "source-library/precursor/historical-check-2026-12-15.md (working copy kept outside the repository)",
+      "why_not_used": "Five national-halt cases and quiet stretches for the P6a shutdown precursor checklist. Shutdown precursors, not theater-chain events, and written with outcomes known, so not blinded."
+    },
+    {
+      "path": "blind-score and evidence-pack working notes, 8 Dec 2026 (not in this repository)",
+      "why_not_used": "Contemporary blind scoring of live items as of 8 Dec 2026, not historical cases with known outcomes."
+    },
+    {
+      "path": "held-out replay window file (not in this repository) and tests/held-out-expected.jsonl",
+      "why_not_used": "Replay of scorer outputs for 21 Nov to 15 Dec 2026, not escalation outcomes."
+    }
+  ],
+  "build_rules": [
+    "Cases are assembled by someone who does not see the outcome file; outcomes are written separately to outcomes.jsonl.",
+    "Each case has case_id, as_of and events; each event carries theater, cross_references, action_type or tags, and source URLs as they stood at as_of.",
+    "Include escalation and non-escalation cases; record how cases were chosen before scoring.",
+    "Set status to ready only when cases.jsonl and outcomes.jsonl both exist.",
+    "Results go to results/ and are never written into scores, the composite, run-log.md, flags.jsonl or the recorded index."
+  ],
+  "files": {
+    "cases": "cases.jsonl (absent)",
+    "outcomes": "outcomes.jsonl (absent)",
+    "results": "results/"
+  }
+}
