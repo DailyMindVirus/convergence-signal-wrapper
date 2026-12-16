@@ -1,0 +1,231 @@
+[
+  {
+    "entity": "@0xAIGOAT",
+    "item_ids": [
+      "L41"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "@elder_plinius (self-published)",
+    "item_ids": [
+      "L40"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Anthropic",
+    "item_ids": [
+      "L18"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Bill Gates",
+    "item_ids": [
+      "VL32"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Brad Smith (Microsoft)",
+    "item_ids": [
+      "L17"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "CISA",
+    "item_ids": [
+      "L04"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "China-linked group (suspected, unnamed)",
+    "item_ids": [
+      "L28"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Emperador (self-claimed)",
+    "item_ids": [
+      "L08"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "FBI",
+    "item_ids": [
+      "L03"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Google engineer (unnamed)",
+    "item_ids": [
+      "VL31"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Hegseth",
+    "item_ids": [
+      "L20"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "House Rules Committee",
+    "item_ids": [
+      "L39"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "IBM",
+    "item_ids": [
+      "VL29"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "IRGC (self-claimed)",
+    "item_ids": [
+      "L10",
+      "L16",
+      "L25"
+    ],
+    "item_count": 3
+  },
+  {
+    "entity": "IRGC/Iran navy (self-claimed)",
+    "item_ids": [
+      "L32"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "India",
+    "item_ids": [
+      "L11"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "NATO CCDCOE chief",
+    "item_ids": [
+      "VL30"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "SSA",
+    "item_ids": [
+      "L23"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "Shahid Kaveh",
+    "item_ids": [
+      "L33",
+      "L35"
+    ],
+    "item_count": 2
+  },
+  {
+    "entity": "Trump aide (unnamed)",
+    "item_ids": [
+      "L19"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "foreign adversary (unnamed, claimed)",
+    "item_ids": [
+      "VL28"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "suspected China (early signs per CNN, claimed)",
+    "item_ids": [
+      "VL12"
+    ],
+    "item_count": 1
+  },
+  {
+    "entity": "suspected China (officials, claimed)",
+    "item_ids": [
+      "VL10",
+      "VL11"
+    ],
+    "item_count": 2
+  },
+  {
+    "entity": "unknown",
+    "item_ids": [
+      "L34",
+      "VL01",
+      "VL02",
+      "VL03",
+      "VL04",
+      "L01",
+      "VL05",
+      "VL06",
+      "L02",
+      "VL07",
+      "VL08",
+      "VL09",
+      "VL13",
+      "VL20",
+      "VL14",
+      "VL15",
+      "VL16",
+      "VL17",
+      "VL18",
+      "L05",
+      "VL19",
+      "VL21",
+      "L06",
+      "L07",
+      "VL22",
+      "VL23",
+      "L09",
+      "L12",
+      "L13",
+      "L15",
+      "VL24",
+      "L14",
+      "VL25",
+      "N06",
+      "VL26",
+      "VL27",
+      "N01",
+      "N03",
+      "VL37",
+      "L37",
+      "L38",
+      "N02",
+      "VL33",
+      "VL34",
+      "VL35",
+      "VL36",
+      "L21",
+      "L26",
+      "L27",
+      "L22",
+      "L24",
+      "L36",
+      "N05",
+      "L29",
+      "L30",
+      "L31",
+      "N04",
+      "N07"
+    ],
+    "item_count": 58
+  }
+]
