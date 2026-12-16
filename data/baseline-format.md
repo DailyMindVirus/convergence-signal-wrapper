@@ -26,11 +26,12 @@ Draft v0.1. Two things are described here: the **item schema** you write when yo
   "source": "URL actually opened",
   "source_class": "S1 | S2 | S3 | S4 | S5",
   "independent_sources": ["other URLs reporting it from their own sourcing"],
-  "notes": "plain text"
+  "notes": "plain text",
+  "cross_references": [{"id": "other event or candidate id", "link_type": "enables | depends-on | same-actor | same-target", "note": "optional plain text"}]
 }
 ~~~
 
-Required: id, known_date, event_date, title, country, sector, actor, tags, status, kind, source, source_class. The rest are optional and default to unknown, A0 and perpetrator.
+Required: id, known_date, event_date, title, country, sector, actor, tags, status, kind, source, source_class. The rest are optional and default to unknown, A0 and perpetrator. `cross_references` is optional and defaults to an empty list. Each entry names another event or candidate id, a link type of enables, depends-on, same-actor, or same-target, and an optional note.
 
 - **Point-in-time replay** uses only items with known_date on or before the as-of date, and each item's status and actor class as of that date. No hindsight.
 - **kind**: incident = a real event; context = statements, advisories, background (no phase); watch = tracked but not scored.

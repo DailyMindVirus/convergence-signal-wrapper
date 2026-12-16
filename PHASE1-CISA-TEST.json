@@ -1,0 +1,573 @@
+{
+  "test_only": true,
+  "record": {
+    "candidate_id": "507423f05a0cbf790ed8ac54",
+    "id": "C-507423f05a0cbf790ed8ac54",
+    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "source": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "known_date": "2026-12-10",
+    "event_date": "2026-12-10",
+    "country": "unknown",
+    "sector": "tech",
+    "actor": "unknown",
+    "tags": [],
+    "status": "unverified",
+    "kind": "context",
+    "source_class": "S1",
+    "event_key": "phase1-cisa-context",
+    "reviewer": "phase1-test-operator",
+    "review_basis": "Pattern: S1 advisory treated as vulnerability context, not an incident. Affected country unknown and no specific intrusion established, so the record is kind context with no phase.",
+    "verification_basis": null,
+    "published_date": "2026-12-10",
+    "queue_decision_reason": "Phase 1 test only: supplied advisory context",
+    "queue_decided_at": "2026-12-16T04:21:43.279073+00:00",
+    "possible_duplicate": true,
+    "possible_duplicate_matches": [
+      {
+        "list": "baseline-85.json",
+        "id": "N03",
+        "matched_on": [
+          "url"
+        ],
+        "match": "possible duplicate"
+      }
+    ]
+  },
+  "engine": {
+    "spec_version": "0.1.0-draft",
+    "params_sha256": "5e640e2e451b0c153c8c19fa4f3c3f0e89ba13db3df2e7c9ae1379da27eb760c",
+    "as_of": "2026-12-15",
+    "items_in": 1,
+    "items_after_point_in_time": 1,
+    "items_after_dedup": 1,
+    "merges": [],
+    "phase_scores": {
+      "P1": 0.0,
+      "P2": 0.0,
+      "P3": 0.0,
+      "P4": 0.0,
+      "P5": 0.0,
+      "P6": 0.0
+    },
+    "phase_scores_before_dissent": {
+      "P1": 0.0,
+      "P2": 0.0,
+      "P3": 0.0,
+      "P4": 0.0,
+      "P5": 0.0,
+      "P6": 0.0
+    },
+    "dissent_phase_detail": {
+      "P1": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      },
+      "P2": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      },
+      "P3": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      },
+      "P4": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      },
+      "P5": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      },
+      "P6": {
+        "D_phase": 0.0,
+        "S_before": 0.0,
+        "S_after": 0.0
+      }
+    },
+    "arc_raw": 0.0,
+    "arc_after_phase_dissent": 0.0,
+    "D": 0.0,
+    "L": 0.0,
+    "M": 1.0,
+    "arc_adj": 0.0,
+    "band": "BASELINE",
+    "gate_met": false,
+    "p6_tripwire": false,
+    "furthest_active_phase": "none",
+    "verdict": "UNRESOLVED",
+    "evidence_confidence": {
+      "value": 30.0,
+      "label": "Low",
+      "V": 0.0,
+      "Ind": 0.0,
+      "value_before_ledger": 30.0,
+      "ledger_corroboration": 0.0,
+      "phase_independence": {}
+    },
+    "actor_arcs": {
+      "state-linked-theater": 0.0,
+      "ai-framework": 0.0,
+      "other-state": 0.0,
+      "unknown": 0.0
+    },
+    "templates": [
+      {
+        "template": "pandemic-tabletop",
+        "score": 0.0,
+        "band": "low",
+        "shape_only": false,
+        "confidence": {
+          "value": 0.0,
+          "label": "Low",
+          "VS": 0.0,
+          "matched_items": 0,
+          "SC": 0.0
+        }
+      },
+      {
+        "template": "ai-misuse-warning",
+        "score": 0.0,
+        "band": "low",
+        "shape_only": false,
+        "confidence": {
+          "value": 0.0,
+          "label": "Low",
+          "VS": 0.0,
+          "matched_items": 0,
+          "SC": 0.0
+        }
+      }
+    ],
+    "falsifiers": [],
+    "flags": [],
+    "wording": "Co-occurrence score of public events; not a forecast of intent, and not proof of one connected campaign.",
+    "skeptic": {
+      "D": 0.0,
+      "L": 0.0,
+      "M": 1.0,
+      "verdict": "UNRESOLVED",
+      "rebutted": [],
+      "gap_entries": [],
+      "d_item": {},
+      "ledger_corroboration": 0.0,
+      "corroborated_items": [],
+      "corroborated_domains": {},
+      "null_result": true
+    },
+    "workers": {
+      "phase": {
+        "P1": {
+          "worker": "phase",
+          "phase": "P1",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        },
+        "P2": {
+          "worker": "phase",
+          "phase": "P2",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        },
+        "P3": {
+          "worker": "phase",
+          "phase": "P3",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        },
+        "P4": {
+          "worker": "phase",
+          "phase": "P4",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        },
+        "P5": {
+          "worker": "phase",
+          "phase": "P5",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        },
+        "P6": {
+          "worker": "phase",
+          "phase": "P6",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "items_in": 0,
+          "items_vetoed": [],
+          "E": 0.0,
+          "S": 0.0,
+          "contributions": [],
+          "newest_item_date": null,
+          "distinct_source_domains": 0,
+          "flags": []
+        }
+      },
+      "actor": [
+        {
+          "worker": "actor",
+          "class": "state-linked-theater",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "assignments": [],
+          "S": {
+            "P1": 0.0,
+            "P2": 0.0,
+            "P3": 0.0,
+            "P4": 0.0,
+            "P5": 0.0,
+            "P6": 0.0
+          },
+          "arc": 0.0,
+          "furthest_active_phase": "none",
+          "phase_order_active": [],
+          "newest_item_date": null,
+          "named_actors": [],
+          "flags": []
+        },
+        {
+          "worker": "actor",
+          "class": "ai-framework",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "assignments": [],
+          "S": {
+            "P1": 0.0,
+            "P2": 0.0,
+            "P3": 0.0,
+            "P4": 0.0,
+            "P5": 0.0,
+            "P6": 0.0
+          },
+          "arc": 0.0,
+          "furthest_active_phase": "none",
+          "phase_order_active": [],
+          "newest_item_date": null,
+          "named_actors": [],
+          "flags": []
+        },
+        {
+          "worker": "actor",
+          "class": "other-state",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "assignments": [],
+          "S": {
+            "P1": 0.0,
+            "P2": 0.0,
+            "P3": 0.0,
+            "P4": 0.0,
+            "P5": 0.0,
+            "P6": 0.0
+          },
+          "arc": 0.0,
+          "furthest_active_phase": "none",
+          "phase_order_active": [],
+          "newest_item_date": null,
+          "named_actors": [],
+          "flags": []
+        },
+        {
+          "worker": "actor",
+          "class": "unknown",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "assignments": [],
+          "S": {
+            "P1": 0.0,
+            "P2": 0.0,
+            "P3": 0.0,
+            "P4": 0.0,
+            "P5": 0.0,
+            "P6": 0.0
+          },
+          "arc": 0.0,
+          "furthest_active_phase": "none",
+          "phase_order_active": [],
+          "newest_item_date": null,
+          "named_actors": [],
+          "flags": []
+        }
+      ],
+      "template": [
+        {
+          "worker": "template",
+          "template": "pandemic-tabletop",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "score": 0.0,
+          "raw": 0.0,
+          "band": "low",
+          "shape_only": false,
+          "breakdown": {
+            "sectors": 0.0,
+            "scenario_features": 0.0,
+            "sequence": 0.0,
+            "actor_roles": 0.0
+          },
+          "confidence": {
+            "value": 0.0,
+            "label": "Low",
+            "VS": 0.0,
+            "matched_items": 0,
+            "SC": 0.0
+          },
+          "window_incidents": 0,
+          "timing_caveat": "The exercise is a fictional training scenario from 2019.",
+          "scope_limit": "similarity only; no motive, foreknowledge or planning inferred",
+          "detail": {
+            "sectors": {
+              "health": {
+                "value": 0.0,
+                "examples": []
+              },
+              "travel-aviation": {
+                "value": 0.0,
+                "examples": []
+              },
+              "trade-supply-chain": {
+                "value": 0.0,
+                "examples": []
+              },
+              "finance": {
+                "value": 0.0,
+                "examples": []
+              },
+              "communications-media": {
+                "value": 0.0,
+                "examples": []
+              }
+            },
+            "features": {
+              "novel-pathogen-outbreak": {
+                "value": 0.0,
+                "examples": []
+              },
+              "spread-in-healthcare-settings": {
+                "value": 0.0,
+                "examples": []
+              },
+              "air-travel-export": {
+                "value": 0.0,
+                "examples": []
+              },
+              "exponential-case-growth": {
+                "value": 0.0,
+                "examples": []
+              },
+              "economic-societal-consequences": {
+                "value": 0.0,
+                "examples": []
+              },
+              "countermeasure-gap": {
+                "value": 0.0,
+                "examples": []
+              }
+            },
+            "sequence_active": [],
+            "actor_roles": {
+              "governments": {
+                "value": 0.0,
+                "examples": []
+              },
+              "public-health-authorities": {
+                "value": 0.0,
+                "examples": []
+              },
+              "global-business": {
+                "value": 0.0,
+                "examples": []
+              },
+              "airlines-travel": {
+                "value": 0.0,
+                "examples": []
+              },
+              "finance": {
+                "value": 0.0,
+                "examples": []
+              },
+              "media-communications": {
+                "value": 0.0,
+                "examples": []
+              }
+            }
+          }
+        },
+        {
+          "worker": "template",
+          "template": "ai-misuse-warning",
+          "spec_version": "0.1.0-draft",
+          "as_of": "2026-12-15",
+          "score": 0.0,
+          "raw": 0.0,
+          "band": "low",
+          "shape_only": false,
+          "breakdown": {
+            "sectors": 0.0,
+            "scenario_features": 0.0,
+            "sequence": 0.0,
+            "actor_roles": 0.0
+          },
+          "confidence": {
+            "value": 0.0,
+            "label": "Low",
+            "VS": 0.0,
+            "matched_items": 0,
+            "SC": 0.0
+          },
+          "window_incidents": 0,
+          "timing_caveat": "These statements were made while the incident wave they describe was already under way. A match shows the description fits events, not that anyone knew in advance.",
+          "scope_limit": "similarity only; no motive, foreknowledge or planning inferred",
+          "detail": {
+            "sectors": {
+              "health-hospitals": {
+                "value": 0.0,
+                "examples": []
+              },
+              "banks-finance": {
+                "value": 0.0,
+                "examples": []
+              },
+              "electric-grid-energy": {
+                "value": 0.0,
+                "examples": []
+              },
+              "water": {
+                "value": 0.0,
+                "examples": []
+              },
+              "government-digital-systems": {
+                "value": 0.0,
+                "examples": []
+              },
+              "businesses-all-sizes": {
+                "value": 0.0,
+                "examples": []
+              }
+            },
+            "features": {
+              "ai-assisted-intrusion": {
+                "value": 0.0,
+                "examples": []
+              },
+              "autonomous-probing-agents": {
+                "value": 0.0,
+                "examples": []
+              },
+              "open-weight-safeguards-stripped": {
+                "value": 0.0,
+                "examples": []
+              },
+              "systems-disrupted-or-scrambled": {
+                "value": 0.0,
+                "examples": []
+              },
+              "unseen-long-dwell": {
+                "value": 0.0,
+                "examples": []
+              },
+              "weekly-cadence": {
+                "value": 0.0,
+                "examples": []
+              }
+            },
+            "sequence_active": [],
+            "actor_roles": {
+              "attack-teams-using-ai-tools": {
+                "value": 0.0,
+                "examples": []
+              },
+              "autonomous-ai-attack-agents": {
+                "value": 0.0,
+                "examples": []
+              },
+              "open-weight-model-releases": {
+                "value": 0.0,
+                "examples": []
+              },
+              "government-regulators": {
+                "value": 0.0,
+                "examples": []
+              }
+            }
+          }
+        }
+      ]
+    },
+    "p6a": {
+      "points": 0,
+      "max_points": 13,
+      "precursor_count": 8,
+      "distinct_precursors": 0,
+      "distinct_records": 0,
+      "verified_records": 0,
+      "line": 6,
+      "min_distinct_precursors": 2,
+      "window_days": 10,
+      "detected": false,
+      "present": [],
+      "abnormal_flow_points": 1,
+      "folded_into_arc": false,
+      "accumulation_warning": false,
+      "accumulation_threshold": 5,
+      "accumulation_types": [],
+      "accumulation_review_only": true,
+      "accumulation_changes_detection": false,
+      "accumulation_changes_arc": false,
+      "accumulation_triggers_escalation": false
+    },
+    "phase_counts": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0,
+      "P4": 0,
+      "P5": 0,
+      "P6": 0,
+      "P6a_is_not_a_phase_count": true
+    },
+    "arc_ceiling_without_p6": 70.0
+  }
+}
