@@ -1,0 +1,1961 @@
+{
+  "window": "2026-11-12 to 2026-12-14 (plus earlier events disclosed in the window)",
+  "built": "2026-12-14",
+  "count": 85,
+  "integrity_scan": {
+    "marker_hits": 0,
+    "zero_width_chars": 0,
+    "unicode_tag_chars": 0,
+    "note": "markers are counted, never stored"
+  },
+  "items": [
+    {
+      "id": "L34",
+      "known_date": "2026-11-10",
+      "event_date": "2026-11-10",
+      "title": "Second wave of refrigeration ICS attacks in 11+ European countries (incl. UK)",
+      "country": "Europe (11+ countries incl. UK)",
+      "sector": "food",
+      "actor": "unattributed",
+      "tags": [
+        "ics-ot-sabotage",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "'Early November'; not attributed",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL01",
+      "known_date": "2026-11-12",
+      "event_date": "2026-11-12",
+      "title": "Microsoft 365/Exchange ~38h outage",
+      "country": "US",
+      "sector": "cloud",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://x.com/Microsoft/status/2121266842451034492",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Microsoft: network change, not cyber",
+      "origin": "viral-list #1",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S5"
+    },
+    {
+      "id": "VL02",
+      "known_date": "2026-11-13",
+      "event_date": "2026-11-13",
+      "title": "FAA nationwide ground stop (3:54-8:15 PM ET)",
+      "country": "US",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://abcnews.com/US/faa-chief-bad-installation-router-led-nationwide-ground/story?id=138570563",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Authority stop but cause was a router install + fiber fault, so P1 not P6",
+      "origin": "viral-list #2",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL03",
+      "known_date": "2026-11-13",
+      "event_date": "2026-11-13",
+      "title": "Workday HR/payroll outage",
+      "country": "US",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://uctoday.com/workday-outage-backup-test-payroll-timekeeping",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "DR test hit production",
+      "origin": "viral-list #3",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L33",
+      "known_date": "2026-11-15",
+      "event_date": "2026-11-15",
+      "title": "Shahid Kaveh ICS sabotage in France (~700 supermarkets' refrigeration, small hydro; 15+ fires)",
+      "country": "France",
+      "sector": "food",
+      "actor": "Shahid Kaveh",
+      "tags": [
+        "ics-ot-sabotage",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "French attribution in Nov (C4, G7 ministerial); exact attack dates not given, mid-Nov used",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL04",
+      "known_date": "2026-11-15",
+      "event_date": "2026-11-15",
+      "title": "AWS US-EAST-1 3h incident",
+      "country": "US",
+      "sector": "cloud",
+      "actor": "unattributed",
+      "tags": [
+        "official-benign-explanation",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://gbhackers.com/aws-confirms-major-us-east-1-outage/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "No root cause published; nobody attributed it to an attacker",
+      "origin": "viral-list #4",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L01",
+      "known_date": "2026-11-16",
+      "event_date": "2026-11-16",
+      "title": "Google GTIG finds exploit_agent automated exploitation pipeline (French media/education targets)",
+      "country": "France",
+      "sector": "media",
+      "actor": "unattributed (Russian-language config comments only)",
+      "tags": [
+        "autonomous-exploitation",
+        "ai-assisted-intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+      "source_basis": "log: local record (2026-11-17 07:31 entry)",
+      "notes": "No named group or state",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "L03",
+      "known_date": "2026-11-16",
+      "event_date": "2026-11-15",
+      "title": "FBI FLASH on ARTEX AI attack tool",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "local record",
+      "source_basis": "log: local record (2026-11-17 08:23 entry)",
+      "notes": "Gates' open letter names ARTEX",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "VL05",
+      "known_date": "2026-11-16",
+      "event_date": "2026-11-16",
+      "title": "Major US bank access outages (Chase, BofA, Wells)",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.cnbc.com/video/2026/11/16/no-indication-bad-actors-were-involved-in-jpmorgan-chase-technical-issue-source.html",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Chase: technical bug, not cyber",
+      "origin": "viral-list #5",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL06",
+      "known_date": "2026-11-16",
+      "event_date": "2026-11-16",
+      "title": "United Airlines weight-and-balance outage ~1.5h",
+      "country": "US",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://x.com/united/status/2122449364819886277",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "United: not a cybersecurity incident",
+      "origin": "viral-list #6",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S5"
+    },
+    {
+      "id": "L02",
+      "known_date": "2026-11-17",
+      "event_date": "2026-11-17",
+      "title": "Equinor cyberattack disclosed (Norway)",
+      "country": "Norway",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "local record",
+      "source_basis": "log: local record + local record",
+      "notes": "'not specifically targeting Equinor'",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "VL07",
+      "known_date": "2026-11-17",
+      "event_date": "2026-11-17",
+      "title": "Apple services outage",
+      "country": "US",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Apple: internal update",
+      "origin": "viral-list #7",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL08",
+      "known_date": "2026-11-17",
+      "event_date": "2026-11-17",
+      "title": "NSANet disruption after urgent patching",
+      "country": "US",
+      "sector": "intelligence",
+      "actor": "unattributed",
+      "tags": [
+        "official-noncyber-cause",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/nsa-net-disruptions",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "DNI/NSA: no sign of cyberattack",
+      "origin": "viral-list #8",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL09",
+      "known_date": "2026-11-19",
+      "event_date": "2026-11-19",
+      "title": "JPMorgan/Visa/Mastercard third-party vendor breach (marketing data)",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.investing.com/news/stock-market-news/jpmorgan-says-thirdparty-vendors-targeted-in-cyberattack-5039129",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "",
+      "origin": "viral-list #9",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL10",
+      "known_date": "2026-11-20",
+      "event_date": "2026-11-20",
+      "title": "FBI NCIC apparent breach under investigation",
+      "country": "US",
+      "sector": "government",
+      "actor": "suspected China (officials, claimed)",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://apnews.com/article/fbi-database-ncic-hack-d066cff87a64a564db0a00172c124972",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Scope unclear",
+      "origin": "viral-list #10",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL11",
+      "known_date": "2026-11-20",
+      "event_date": "2026-11-20",
+      "title": "USDA farm-loan/payment software cyber incident, systems offline",
+      "country": "US",
+      "sector": "government",
+      "actor": "suspected China (officials, claimed)",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "",
+      "origin": "viral-list #11",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL12",
+      "known_date": "2026-11-24",
+      "event_date": "2026-11-24",
+      "title": "CIA/ODNI unclassified analysis system breach",
+      "country": "US",
+      "sector": "intelligence",
+      "actor": "suspected China (early signs per CNN, claimed)",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://cnnespanol.cnn.com/2026/11/24/eeuu/cia-ciberataque-informacion-no-clasificada-trax",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "No classified compromise",
+      "origin": "viral-list #12",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL13",
+      "known_date": "2026-11-24",
+      "event_date": "2026-11-24",
+      "title": "Treasury FinCEN unauthorized access, systems offline",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.nextgov.com/cybersecurity/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417442/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "",
+      "origin": "viral-list #13",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL20",
+      "known_date": "2026-11-26",
+      "event_date": "2026-11-26",
+      "title": "Cook County courts cyber incident (paper filing)",
+      "country": "US",
+      "sector": "courts",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://news.wttw.com/2026/12/10/while-some-systems-restored-cook-county-courts-remain-without-e-filing-record-systems",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Viral list misdated it 12/4",
+      "origin": "viral-list #20",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL14",
+      "known_date": "2026-11-27",
+      "event_date": "2026-11-27",
+      "title": "US Air Force Cloud One breached",
+      "country": "US",
+      "sector": "military",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Migrations paused, admin rights revoked",
+      "origin": "viral-list #14",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L04",
+      "known_date": "2026-11-30",
+      "event_date": "2026-11-30",
+      "title": "CISA advisory on agentic attack frameworks",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "local record",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Routine advisory = context, not P5",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "VL15",
+      "known_date": "2026-12-01",
+      "event_date": "2026-11-27",
+      "title": "College Board AI-assisted intrusion",
+      "country": "US",
+      "sector": "education",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://newsroom.collegeboard.org/securityupdate",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "SAT/AP content not accessed",
+      "origin": "viral-list #15",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "VL16",
+      "known_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "title": "Texas TCEQ cyber incident, services down 1+ week",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "",
+      "origin": "viral-list #16",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL17",
+      "known_date": "2026-12-02",
+      "event_date": "2026-12-02",
+      "title": "Principal Financial takes customer systems offline (401k lockout)",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Suspicious activity",
+      "origin": "viral-list #17",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL18",
+      "known_date": "2026-12-03",
+      "event_date": "2026-10-22",
+      "title": "DoorDash breach by automated AI tools (access 22 Oct-25 Nov)",
+      "country": "US",
+      "sector": "consumer",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "data-theft",
+        "long-dwell"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "HIBP: 273M users",
+      "origin": "viral-list #18",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL29",
+      "known_date": "2026-12-03",
+      "event_date": "2026-12-03",
+      "title": "IBM CEO post-quantum migration warning",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Commentary",
+      "origin": "viral-list #29",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "L05",
+      "known_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "title": "Sarov (Russia) nuclear-site explosion, 5 killed; Russia told IAEA non-nuclear explosives",
+      "country": "Russia",
+      "sector": "nuclear-research",
+      "actor": "unattributed",
+      "tags": [
+        "official-benign-explanation"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://theins.press/en/news/300288",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Official benign explanation; no cyber link",
+      "origin": "",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL19",
+      "known_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "title": "Pipedream third-party breach exposed some Perplexity connector keys",
+      "country": "US",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Viral claim 'Perplexity hacked' misframed",
+      "origin": "viral-list #19",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "VL21",
+      "known_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "title": "NRG Energy 8-K: company and limited customer data taken",
+      "country": "US",
+      "sector": "energy",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Generation unaffected",
+      "origin": "viral-list #21",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "L06",
+      "known_date": "2026-12-06",
+      "event_date": "2026-12-04",
+      "title": "Transnet port NAVIS malware, force majeure, ~70% capacity",
+      "country": "South Africa",
+      "sector": "ports",
+      "actor": "unattributed",
+      "tags": [
+        "malware",
+        "service-disruption",
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "local record",
+      "source_basis": "log: local record (2026-12-08 09:40 entry)",
+      "notes": "Detected 4 Dec, force majeure 6 Dec",
+      "origin": "",
+      "phases": [
+        "P2",
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L07",
+      "known_date": "2026-12-06",
+      "event_date": "2026-12-06",
+      "title": "LPG carrier struck (Fogas) near Hormuz",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "Maritime Executive (per log)",
+      "source_basis": "log: local record (2026-12-08 12:15 entry)",
+      "notes": "Date corrected to 6 Dec in log",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL22",
+      "known_date": "2026-12-06",
+      "event_date": "2026-12-06",
+      "title": "LG Energy Solution shuts global network, halts 15 plants",
+      "country": "South Korea",
+      "sector": "manufacturing",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption",
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://en.yna.co.kr/view/AEN20261208001651320",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "All 15 back by 9 Dec (trend-log)",
+      "origin": "viral-list #22",
+      "phases": [
+        "P2",
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL23",
+      "known_date": "2026-12-06",
+      "event_date": "2026-11-15",
+      "title": "1Password backend intrusion via stolen employee GitHub account",
+      "country": "US",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "credential-theft",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Vaults not accessed",
+      "origin": "viral-list #23",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "L08",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-06",
+      "title": "Nestle extortion claim by Emperador (51 GB claimed)",
+      "country": "Switzerland",
+      "sector": "food",
+      "actor": "Emperador (self-claimed)",
+      "tags": [
+        "data-extortion",
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-07 20:55 entry)",
+      "notes": "Nestle confirms only 'indications'; deadline ~26 Dec",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "S4"
+    },
+    {
+      "id": "L09",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Qatar LNG carrier Umm Slal hit by unidentified object (UKMTO 236/237)",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "local record",
+      "source_basis": "log: local record",
+      "notes": "Nakilat confirms; Qatar/GCC 'dangerous escalation'",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "L12",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Munich Re/ERGO/MEAG take internet-facing systems down",
+      "country": "Germany",
+      "sector": "insurance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-08 09:40 entry)",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L13",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Woolworths online shutdown after 'further' incident (problems from 3 Dec)",
+      "country": "Australia",
+      "sector": "retail",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/",
+      "source_basis": "log: local record + parent pass",
+      "notes": "Australia week of incidents (New Scientist)",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L15",
+      "known_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "title": "Standard Chartered precautionary service suspension",
+      "country": "not stated in log",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-08 12:15 entry)",
+      "notes": "Bloomberg unnamed sources: attempted cyberattacks",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL24",
+      "known_date": "2026-12-07",
+      "event_date": "2026-11-23",
+      "title": "State Dept SHIFTS payment system breach, offline ~2 weeks",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Workaround kept payments moving",
+      "origin": "viral-list #24",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L10",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "title": "Iran claims 4 tankers hit its mines",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "IRGC (self-claimed)",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "unverified",
+      "kind": "incident",
+      "source": "local record",
+      "source_basis": "log: local record",
+      "notes": "No independent confirmation",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "unverified",
+      "source_class": "S4"
+    },
+    {
+      "id": "L11",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-07",
+      "title": "India emergency exemption to charter Chinese/HK tankers",
+      "country": "India",
+      "sector": "shipping",
+      "actor": "n/a",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-09 entries, S&P)",
+      "notes": "Supply response",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L14",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Australia Post ~5M-record data breach",
+      "country": "Australia",
+      "sector": "consumer",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/",
+      "source_basis": "log: local record (2026-12-08 09:40 entry)",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L16",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Iran claims 3 more tankers mined (Xinhua)",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "IRGC (self-claimed)",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "unverified",
+      "kind": "incident",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-09 07:20 entry)",
+      "notes": "Double-count risk",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "unverified",
+      "source_class": "S4"
+    },
+    {
+      "id": "L17",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Brad Smith (Microsoft) 'neuralese' / AI regulation push",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-08 18:45 entry)",
+      "notes": "Policy signaling",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L18",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Anthropic usage-policy ban on cryptanalysis work",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-09 07:20 entry)",
+      "notes": "",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L20",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Hegseth draft memo: Ukraine support/Europe posture if shutdown",
+      "country": "US",
+      "sector": "military",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-09 09:35 entry)",
+      "notes": "Leverage in CR fight",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL25",
+      "known_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "title": "Apple App Store/Music/TV outage",
+      "country": "US",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "official-benign-explanation",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "No cause given; no hack evidence",
+      "origin": "viral-list #25",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L19",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-05",
+      "title": "Trump aide email to Fed governors before FOMC",
+      "country": "US",
+      "sector": "finance",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "log: local record",
+      "source_basis": "log: local record (2026-12-09 09:20 entry)",
+      "notes": "Pressure action, not a shutdown mechanism",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N06",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-06",
+      "title": "WC-135R at Mildenhall (6 Dec), mission near Novaya Zemlya (9 Dec)",
+      "country": "Russia/Arctic",
+      "sector": "nuclear-research",
+      "actor": "n/a",
+      "tags": [
+        "official-benign-explanation"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.thebarentsobserver.com/security/us-nuke-sniffer-conducts-mission-near-novaya-zemlya/463532",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Monitoring flight; purpose undisclosed; no radiation finding logged",
+      "origin": "",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL26",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-04",
+      "title": "Suspected AI attacks on 17+ state unemployment systems",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "ai-assisted-intrusion",
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "AI involvement is suspected",
+      "origin": "viral-list #26",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL27",
+      "known_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "title": "NAB online banking DDoS (Australia)",
+      "country": "Australia",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "ddos",
+        "service-disruption"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "No breach",
+      "origin": "viral-list #27",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N01",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-08",
+      "title": "NemesIIS campaign exploiting CVE-2026-142748 (ASP.NET/IIS); ~80 victims per attacker logs incl. NASA, DOE, USPTO, NPS, Oak Ridge, NNSS",
+      "country": "International",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "autonomous-exploitation"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.cnbctv18.com/technology/nasa-us-energy-department-among-nearly-80-government-agencies-hit-by-ai-powered-cyberattacks-20054340.htm",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Patched 8 Dec, KEV 9 Dec, CISA alert 10 Dec (https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching). Count claimed from attacker logs; severity unconfirmed; NASA/DOE not confirmed. Same method across many countries, not actor coordination",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N03",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "Separate IIS out-of-band fix CVE-2026-105519 added to KEV",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Vulnerability, not an incident",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "VL28",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "Foreign adversary in two Cyber Command networks",
+      "country": "US",
+      "sector": "military",
+      "actor": "foreign adversary (unnamed, claimed)",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Ops unaffected",
+      "origin": "viral-list #28",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL30",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "NATO CCDCOE chief urges moving sensitive data offline",
+      "country": "International",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://www.newsweek.com/nato-cyber-chief-urges-going-offline-as-bad-guys-wield-ai-12812139",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Advice, not an action",
+      "origin": "viral-list #30",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL31",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "Google engineer resigns over AI pace",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Commentary",
+      "origin": "viral-list #31",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL37",
+      "known_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "title": "Air Force restricts Platform One after Chinese code found",
+      "country": "US",
+      "sector": "military",
+      "actor": "n/a (code origin, not an attack attribution)",
+      "tags": [
+        "official-benign-explanation"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Pentagon: planned upgrades",
+      "origin": "viral-list #37",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L37",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Apexx Global breach affecting European airline customers (Ryanair ~500k)",
+      "country": "UK",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/poland-airline-cyberattack-europe",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "Ireland/UK/Hungary carriers' customers",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L38",
+      "known_date": "2026-12-11",
+      "event_date": "2026-09-21",
+      "title": "Deloitte US employee payroll breach (detected 21 Sep; letters 11 Dec)",
+      "country": "US",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "Not public until 11 Dec; no attribution",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N02",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Microsoft observes agentic framework ARTEX in 'many' IIS exploitation attacks",
+      "country": "International",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "autonomous-exploitation",
+        "ai-assisted-intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Verified vendor observation; same campaign as N01 (double-count risk noted)",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "VL32",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Bill Gates AI/cyber warnings (Axios 3 Dec, CNBC 11 Dec)",
+      "country": "US",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "Template source, not an incident",
+      "origin": "viral-list #32",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL33",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "RBNZ pulls website as a precaution to fix vulnerabilities",
+      "country": "New Zealand",
+      "sector": "finance",
+      "actor": "unattributed",
+      "tags": [
+        "precautionary-no-exploit"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.techtarget.com/news/new-zealand-reserve-bank-pulls-website-to-address-vulnerabilities/877140/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "No exploitation stated",
+      "origin": "viral-list #33",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL34",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Samsung internal docs leaked via hacked cloud contractor",
+      "country": "South Korea",
+      "sector": "tech",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "data-theft"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.sammobile.com/news/thousands-of-internal-samsung-documents-leaked-in-latest-cyberattack/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Samsung investigating",
+      "origin": "viral-list #34",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "VL35",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "UK Atomic Energy Authority cyber incident",
+      "country": "UK",
+      "sector": "nuclear-research",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "precursor-partial-local-stops"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.ukaea.org/news/incident-update/",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "Sites safe; NCSC helping",
+      "origin": "viral-list #35",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S2"
+    },
+    {
+      "id": "VL36",
+      "known_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "title": "Maryland state of emergency, Guard cyber units, after UI attacks",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+      "source_basis": "log: local record (URL opened 12 Dec)",
+      "notes": "First cyber state of emergency (Semafor)",
+      "origin": "viral-list #36",
+      "phases": [
+        "P5"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "L21",
+      "known_date": "2026-12-12",
+      "event_date": "2026-12-09",
+      "title": "CGI state financial platforms offline in ~5-10 states",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/",
+      "source_basis": "log: local record + test flags",
+      "notes": "CGI not confirming intrusion",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L23",
+      "known_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "title": "SSA cuts its connections to state UI programs",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.toledoblade.com/news/nation/2026/12/13/maryland-declares-emergency-apparent-ai-linked-attack-shuts-states-unemployment/stories/20261213102",
+      "source_basis": "log: local record + test flags",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P5"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L26",
+      "known_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "title": "H.R. 1520 signed: federal funding to 19 Mar 2027",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "source_basis": "log: local record + test flags",
+      "notes": "No shutdown: negative evidence for P6",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "S1"
+    },
+    {
+      "id": "L27",
+      "known_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "title": "Serbian munitions factory explosion (14 killed)",
+      "country": "Serbia",
+      "sector": "military",
+      "actor": "unattributed",
+      "tags": [],
+      "status": "unverified",
+      "kind": "watch",
+      "source": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+      "source_basis": "log: local record + test flags (pass 4)",
+      "notes": "Sabotage not ruled out; no attribution; watch-only",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "unverified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L22",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-10",
+      "title": "Vimo state health-marketplace platforms offline (9 states)",
+      "country": "US",
+      "sector": "health",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.newsweek.com/map-shows-states-where-health-insurance-unemployment-systems-still-down-12820573",
+      "source_basis": "log: local record + test flags",
+      "notes": "HealthCare.gov unaffected",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L24",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "Federal criminal investigation into the UI attacks",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.toledoblade.com/news/nation/2026/12/13/maryland-declares-emergency-apparent-ai-linked-attack-shuts-states-unemployment/stories/20261213102",
+      "source_basis": "log: local record + test flags",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P5"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L25",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "title": "IRGC claims 5 tankers mined + MQ-9 downed; CENTCOM denies",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "IRGC (self-claimed)",
+      "tags": [
+        "claim-denied"
+      ],
+      "status": "denied",
+      "kind": "incident",
+      "source": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+      "source_basis": "log: local record + test flags",
+      "notes": "Reuters could not verify",
+      "origin": "",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "denied",
+      "source_class": "S4"
+    },
+    {
+      "id": "L28",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "Semafor: 17-state UI/payroll outages + 9 marketplaces; China-linked group suspected in 41 countries",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "The 41-country line names no group and no link to US events: context only",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L36",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "title": "LOT Polish Airlines data theft via complaints provider credentials",
+      "country": "Poland",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "credential-theft",
+        "data-theft"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/poland-airline-cyberattack-europe",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "PGL: unrelated to Apexx incidents",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L40",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "Pliny 'Model Blending' / weight-space heterosis paper merged (OBLITERATUS PR #801)",
+      "country": "US",
+      "sector": "tech",
+      "actor": "@elder_plinius (self-published)",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "https://github.com/elder-plinius/OBLITERATUS/tree/main/paper/model-blending",
+      "source_basis": "log: local record (reported paper/model-blending 2026-12-13)",
+      "notes": "Untrusted; self-reported, frontier runs 'directional', LLM-judged, no significance tests. AI-capability context for Gates template only. No payloads stored.",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "claimed",
+      "source_class": "S4"
+    },
+    {
+      "id": "L41",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "@0xAIGOAT uncensored-model list (post 2132108283146047905)",
+      "country": "n/a",
+      "sector": "tech",
+      "actor": "n/a",
+      "tags": [],
+      "status": "claimed",
+      "kind": "context",
+      "source": "log: local record",
+      "source_basis": "found outside the project logs",
+      "notes": "Only a vetting stub + 5 model-card files exist; contents not reconstructed. Not logged to the project; context only",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "claimed",
+      "source_class": "S5"
+    },
+    {
+      "id": "N05",
+      "known_date": "2026-12-13",
+      "event_date": "2026-12-13",
+      "title": "Virgin Atlantic cyber incident (third-party risk roundup)",
+      "country": "UK",
+      "sector": "aviation",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://www.khaleejtimes.com/business/tech/global-cyberattacks-ai-effect-third-party-risks-explained",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Known date approximate (article date); same source covers Ryanair/Wizz/Jet2 via payment processor (L37) and UKAEA (VL35)",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L29",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-13",
+      "title": "Mississippi MDES takes UI system offline after 'coordinated cyberattack'",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion",
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "No breach identified yet",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L30",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-13",
+      "title": "Mississippi MDOT investigating cyber threat / potential breach",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "intrusion"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L31",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Tanker ACERS struck by projectile off Limah, Oman; crew abandoned ship",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "unattributed",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://mscio.eu/alerts/251",
+      "source_basis": "opened 14 Dec 2026 (this run); vessel name ACERS from UKMTO via https://en.portnews.ru/news/400895/ (parent pass)",
+      "notes": "MSCIO Alert 212/26 does not name the ship",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L32",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Iran navy claims 4 (or 5) tankers mined; CENTCOM denies mine hits",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "IRGC/Iran navy (self-claimed)",
+      "tags": [
+        "claim-denied"
+      ],
+      "status": "denied",
+      "kind": "incident",
+      "source": "log only",
+      "source_basis": "log: local record",
+      "notes": "Unverified",
+      "origin": "",
+      "phases": [
+        "P1"
+      ],
+      "claimed_vs_verified": "denied",
+      "source_class": "S4"
+    },
+    {
+      "id": "L35",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "EU sanctions IRGC cyber unit Shahid Kaveh + 3 officers",
+      "country": "EU",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [
+        "institutional-emergency"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://therecord.media/iran-cyberattacks-france-eu",
+      "source_basis": "opened 14 Dec 2026 (this run)",
+      "notes": "",
+      "origin": "",
+      "phases": [
+        "P5"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "L39",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "FISA 702: House Rules markup of H.R. 11245, 4 PM ET",
+      "country": "US",
+      "sector": "government",
+      "actor": "n/a",
+      "tags": [],
+      "status": "verified",
+      "kind": "context",
+      "source": "log only",
+      "source_basis": "log: local record",
+      "notes": "Context for P5",
+      "origin": "",
+      "phases": [],
+      "claimed_vs_verified": "verified",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N04",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-12",
+      "title": "Colorado CORE offline via CGI 'potential security issue' (also IL/IA/AZ)",
+      "country": "US",
+      "sector": "government",
+      "actor": "unattributed",
+      "tags": [
+        "third-party-compromise",
+        "precautionary-offline",
+        "service-disruption",
+        "precursor-partial-local-stops"
+      ],
+      "status": "claimed",
+      "kind": "incident",
+      "source": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Part of CGI cluster (L21); no IIS link found",
+      "origin": "",
+      "phases": [
+        "P2"
+      ],
+      "claimed_vs_verified": "claimed",
+      "source_class": "unknown"
+    },
+    {
+      "id": "N07",
+      "known_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "title": "Hormuz traffic ~15-17% of normal, day 290",
+      "country": "Gulf/Hormuz",
+      "sector": "shipping",
+      "actor": "n/a",
+      "tags": [
+        "supply-stress"
+      ],
+      "status": "verified",
+      "kind": "incident",
+      "source": "https://hormuz.now/news",
+      "source_basis": "opened 14 Dec 2026 (parent verification pass)",
+      "notes": "Tracker figure",
+      "origin": "",
+      "phases": [
+        "P4"
+      ],
+      "claimed_vs_verified": "verified",
+      "source_class": "S5"
+    }
+  ]
+}

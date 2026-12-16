@@ -1,0 +1,110 @@
+[
+ {
+  "id": "cisa",
+  "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+  "region": "North America",
+  "source_class": "S1"
+ },
+ {
+  "id": "cert-eu",
+  "url": "https://cert.europa.eu/publications/security-advisories-rss/",
+  "region": "Europe",
+  "source_class": "S1"
+ },
+ {
+  "id": "reliefweb",
+  "url": "https://reliefweb.int/updates/rss.xml",
+  "region": "Global",
+  "source_class": "unknown"
+ },
+ {
+  "id": "usgs",
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom",
+  "region": "Global",
+  "source_class": "S1"
+ },
+ {
+  "id": "bbc-world",
+  "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "region": "Global",
+  "source_class": "S3",
+  "incident_filter": true,
+  "keywords": [
+   "cyber",
+   "cyberattack",
+   "cyber attack",
+   "hack",
+   "hacked",
+   "hacking",
+   "ransomware",
+   "breach",
+   "intrusion",
+   "malware",
+   "outage",
+   "offline",
+   "shutdown",
+   "shut down",
+   "data leak",
+   "ddos",
+   "denial of service",
+   "phishing",
+   "wiper"
+  ],
+  "sectors": [
+   "government",
+   "finance",
+   "energy",
+   "health",
+   "technology",
+   "shipping",
+   "aviation",
+   "water",
+   "food",
+   "retail",
+   "education"
+  ],
+  "require_sector": false
+ },
+ {
+  "id": "aljazeera",
+  "url": "https://www.aljazeera.com/xml/rss/all.xml",
+  "region": "Global",
+  "source_class": "S3",
+  "incident_filter": true,
+  "keywords": [
+   "cyber",
+   "cyberattack",
+   "cyber attack",
+   "hack",
+   "hacked",
+   "hacking",
+   "ransomware",
+   "breach",
+   "intrusion",
+   "malware",
+   "outage",
+   "offline",
+   "shutdown",
+   "shut down",
+   "data leak",
+   "ddos",
+   "denial of service",
+   "phishing",
+   "wiper"
+  ],
+  "sectors": [
+   "government",
+   "finance",
+   "energy",
+   "health",
+   "technology",
+   "shipping",
+   "aviation",
+   "water",
+   "food",
+   "retail",
+   "education"
+  ],
+  "require_sector": false
+ }
+]
