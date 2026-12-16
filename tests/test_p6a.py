@@ -9,8 +9,8 @@ from csw.precursor import MAX_POINTS, PRECURSORS, score_p6a
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def _item(i, tags, kind="incident"):
-    return {
+def _item(i, tags, kind="incident", **kw):
+    d = {
         "id": "P6A%d" % i,
         "known_date": "2026-12-15",
         "event_date": "2026-12-15",
@@ -25,6 +25,8 @@ def _item(i, tags, kind="incident"):
         "source_class": "S1",
         "event_key": "p6a-%d" % i,
     }
+    d.update(kw)
+    return d
 
 
 class P6aChecklist(unittest.TestCase):
@@ -99,3 +101,70 @@ class P6aChecklist(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class P6aSafeguards(unittest.TestCase):
+    def _run(self, items, asof="2026-12-15"):
+        return evaluate(items, asof, params=load_params())["p6a"]
+
+    def test_old_evidence_outside_ten_day_window_does_not_trigger(self):
+        scored = self._run([
+            _item(1, ["precursor-partial-local-stops"], known_date="2025-01-01", event_date="2025-01-01"),
+            _item(2, ["precursor-emergency-support"], known_date="2025-01-01", event_date="2025-01-01"),
+            _item(3, ["precursor-abnormal-flows"], known_date="2025-01-01", event_date="2025-01-01"),
+        ])
+        self.assertEqual(scored["points"], 0)
+        self.assertFalse(scored["detected"])
+
+    def test_earlier_waves_may_be_older_than_ten_days(self):
+        old = _item(1, ["precursor-earlier-waves"], known_date="2025-01-01", event_date="2025-01-01")
+        recent_a = _item(2, ["precursor-partial-local-stops"])
+        recent_b = _item(3, ["precursor-emergency-support"])
+        scored = self._run([old, recent_a, recent_b])
+        # 1 + 3 + 2 = 6, and earlier waves is the allowed older precursor
+        self.assertEqual(scored["points"], 6)
+        self.assertTrue(scored["detected"])
+
+    def test_denied_evidence_does_not_trigger(self):
+        scored = self._run([
+            _item(1, ["precursor-partial-local-stops"], status="denied"),
+            _item(2, ["precursor-emergency-support"], status="denied"),
+            _item(3, ["precursor-abnormal-flows"], status="denied"),
+        ])
+        self.assertEqual(scored["points"], 0)
+        self.assertFalse(scored["detected"])
+
+    def test_unverified_evidence_does_not_trigger_without_a_verified_record(self):
+        scored = self._run([
+            _item(1, ["precursor-partial-local-stops"], status="unverified", source_class="S5"),
+            _item(2, ["precursor-emergency-support"], status="unverified", source_class="S5"),
+            _item(3, ["precursor-abnormal-flows"], status="unverified", source_class="S5"),
+        ])
+        self.assertEqual(scored["points"], 6)
+        self.assertEqual(scored["verified_records"], 0)
+        self.assertFalse(scored["detected"])
+
+    def test_context_only_records_do_not_score(self):
+        scored = self._run([
+            _item(1, ["precursor-partial-local-stops"], kind="context"),
+            _item(2, ["precursor-emergency-support"], kind="context"),
+            _item(3, ["precursor-abnormal-flows"], kind="context"),
+        ])
+        self.assertEqual(scored["points"], 0)
+        self.assertFalse(scored["detected"])
+
+    def test_one_record_with_all_tags_does_not_trigger(self):
+        tags = [tag for _, tag, _ in PRECURSORS]
+        scored = self._run([_item(1, tags)])
+        self.assertEqual(scored["points"], 13)
+        self.assertEqual(scored["distinct_records"], 1)
+        self.assertFalse(scored["detected"])
+
+    def test_three_verified_recent_precursors_still_trigger(self):
+        scored = self._run([
+            _item(1, ["precursor-partial-local-stops"]),
+            _item(2, ["precursor-emergency-support"]),
+            _item(3, ["precursor-abnormal-flows"]),
+        ])
+        self.assertEqual(scored["points"], 6)
+        self.assertTrue(scored["detected"])

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.4-draft (2026-12-15)
+
+P6a safeguards after the independent v0.1.3 test. Checklist point values are unchanged.
+
+- Evidence older than 10 days before the as-of date no longer counts, except the earlier-waves precursor.
+- Denied records no longer count.
+- Context and other non-incident records no longer count.
+- Detection now also requires at least two distinct records, and at least one verified record.
+- Precursor points are still not added to the arc.
+
+
 ## 0.1.3-draft (2026-12-15)
 
 P6a checklist wired into the engine as a separate score.

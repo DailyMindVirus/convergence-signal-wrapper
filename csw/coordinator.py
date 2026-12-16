@@ -159,5 +159,5 @@ def evaluate(raw_items, asof, params=None, templates=None, registry=None, dissen
                            "confidence": t["confidence"]} for t in tracks],
             "falsifiers": falsifiers, "flags": flags, "wording": params["wording"],
             "skeptic": sk, "workers": {"phase": workers, "actor": actors, "template": tracks},
-            "p6a": score_p6a(clean), "phase_counts": phase_counts(inc),
+            "p6a": score_p6a(clean, asof), "phase_counts": phase_counts(inc),
             "arc_ceiling_without_p6": ceiling_without_p6(params)}

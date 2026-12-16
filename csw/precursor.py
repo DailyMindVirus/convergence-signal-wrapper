@@ -38,22 +38,71 @@ def _excluded_flow(item):
     return bool(tags & FLOW_EXCLUSION_TAGS)
 
 
-def score_p6a(items):
+WINDOW_DAYS = 10
+EARLIER_WAVES_KEY = "earlier_waves_same_disruption"
+
+
+def _item_date(item):
+    return item.get("event_date") or item.get("known_date") or ""
+
+
+def _in_window(item, asof, key):
+    """Keep evidence from the 10 days ending on asof. Earlier waves may be older."""
+    if not asof:
+        return True
+    stamp = _item_date(item)
+    if not stamp:
+        return False
+    if stamp > asof:
+        return False
+    if key == EARLIER_WAVES_KEY:
+        return True
+    from datetime import date, timedelta
+    start = (date.fromisoformat(asof) - timedelta(days=WINDOW_DAYS)).isoformat()
+    return stamp >= start
+
+
+def _eligible(item):
+    """Denied records and non-incident records do not score P6a."""
+    if item.get("status") == "denied":
+        return False
+    if item.get("kind", "incident") != "incident":
+        return False
+    return True
+
+
+def score_p6a(items, asof=None):
     """Score the checklist from precursor tags on items already filtered to the as-of date.
 
     Each precursor counts once, however many items carry its tag. A repeated
     abnormal-flow episode therefore still awards 1 point.
+
+    Safeguards added 15 Dec 2026 after the independent v0.1.3 test:
+    - Evidence older than 10 days before asof does not count, except the
+      earlier-waves precursor.
+    - Denied records do not count.
+    - Context and other non-incident records do not count.
+    - Detection also requires the counting precursors to come from at least
+      two distinct records, and at least one of those records to be verified.
+    Checklist point values are unchanged. Precursor points stay out of the arc.
     """
     present = []
+    contributing = []
     for key, tag, points in PRECURSORS:
         hits = []
+        hit_items = []
         for it in items:
             tags = set(it.get("tags") or [])
             if tag not in tags:
                 continue
             if key == "abnormal_money_or_market_flows" and _excluded_flow(it):
                 continue
+            if not _eligible(it):
+                continue
+            if not _in_window(it, asof, key):
+                continue
             hits.append(it.get("id"))
+            hit_items.append(it)
         if hits:
             present.append({
                 "precursor": key,
@@ -61,16 +110,27 @@ def score_p6a(items):
                 "points": points,
                 "item_ids": hits,
             })
+            contributing.extend(hit_items)
     total = sum(row["points"] for row in present)
     distinct = len(present)
-    detected = total >= P6A_LINE and distinct >= P6A_MIN_PRECURSORS
+    record_ids = sorted({it.get("id") for it in contributing if it.get("id") is not None})
+    verified_records = sorted({it.get("id") for it in contributing if it.get("status") == "verified"})
+    detected = (
+        total >= P6A_LINE
+        and distinct >= P6A_MIN_PRECURSORS
+        and len(record_ids) >= 2
+        and len(verified_records) >= 1
+    )
     return {
         "points": total,
         "max_points": MAX_POINTS,
         "precursor_count": len(PRECURSORS),
         "distinct_precursors": distinct,
+        "distinct_records": len(record_ids),
+        "verified_records": len(verified_records),
         "line": P6A_LINE,
         "min_distinct_precursors": P6A_MIN_PRECURSORS,
+        "window_days": WINDOW_DAYS,
         "detected": detected,
         "present": present,
         "abnormal_flow_points": 1,
