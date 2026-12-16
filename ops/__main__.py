@@ -178,6 +178,16 @@ def duplicate_matches(candidate, references):
     "matched_on": reasons,
     "match": "duplicate" if hard else "possible duplicate",
    })
+ # Red-team fix 3 (16 Dec 2026): semantic suggestions on actor, target, place, date and type.
+ # Always possible duplicates; exact title or id rules alone make a hard duplicate.
+ from ops.semantic_dedupe import semantic_matches
+ by_key = {(m["list"], m["id"]): m for m in matches}
+ for sm in semantic_matches(candidate, references):
+  existing = by_key.get((sm["list"], sm["id"]))
+  if existing is not None:
+   existing["semantic_matched_on"] = sm["semantic_matched_on"]
+   continue
+  matches.append(sm)
  return matches
 
 def record_decision(c, candidate_id, decision, reason):
@@ -316,8 +326,35 @@ def approve(c,rows):
   c.rollback()
   raise
 
+def _review_candidate_id(x):
+ ident = x.get('candidate_id')
+ if isinstance(ident, str) and ident.strip():
+  return ident.strip()
+ return None
+
+def _reviewed_candidate_ids(c):
+ out = {}
+ for r in c.execute('SELECT event_key,payload FROM reviews'):
+  ident = _review_candidate_id(json.loads(r['payload']))
+  if ident:
+   out.setdefault(ident, r['event_key'])
+ return out
+
 def _approve(c,rows):
  allowed={t for p in load_params()['phases'].values() for t in p['tags']}|{x[1] for x in PRECURSORS}
+ # One review per candidate (16 Dec 2026): direct approval, batch promotion and the
+ # interactive form all end here, so a second review of a queue candidate is refused
+ # whatever event key it carries.
+ reviewed = _reviewed_candidate_ids(c)
+ batch = set()
+ for x in rows:
+  ident = _review_candidate_id(x)
+  if ident:
+   if ident in reviewed:
+    raise ValueError('candidate ' + ident + ' already has a review entry (event key ' + str(reviewed[ident]) + '); a second review is blocked')
+   if ident in batch:
+    raise ValueError('candidate ' + ident + ' appears twice in this batch; one review per candidate')
+   batch.add(ident)
  for x in rows:
   validate(x)
   for k in ('known_date','event_date'): dt.date.fromisoformat(x[k])

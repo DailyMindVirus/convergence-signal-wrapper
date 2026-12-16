@@ -9,39 +9,98 @@
    "id": "dprk_russia_ukraine",
    "class": "North Korean deployments supporting Russia",
    "theater": "b",
-   "query": "(\"North Korea\" OR DPRK OR Pyongyang) (Russia OR Ukraine) (troops OR soldiers OR deploy OR deployment OR missiles OR ammunition)"
+   "query": "(\"North Korea\" OR DPRK OR Pyongyang OR KPA OR \"North Korean\") (Russia OR Ukraine OR Kursk OR Moscow) (troops OR soldiers OR deploy OR deployment OR rotation OR engineers OR workers OR missiles OR ammunition OR \"artillery shells\" OR KN-23 OR \"arms transfer\" OR treaty)",
+   "query_before_2026_12_16": "(\"North Korea\" OR DPRK OR Pyongyang) (Russia OR Ukraine) (troops OR soldiers OR deploy OR deployment OR missiles OR ammunition)",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "nk-news",
+    "38-north",
+    "daily-nk",
+    "yonhap-nk",
+    "ukrainska-pravda-en",
+    "militarnyi",
+    "kyiv-post"
+   ]
   },
   {
    "id": "europe_ukraine_military",
    "class": "European force pledges for Ukraine",
    "theater": "b",
-   "query": "(Europe OR EU OR France OR Germany OR Poland OR NATO) Ukraine (pledge OR \"military aid\" OR \"military support\" OR \"air defense\" OR \"air defence\" OR troops OR deployment)"
+   "query": "(Europe OR EU OR France OR Germany OR Poland OR UK OR Britain OR Nordic OR Baltic OR NATO OR \"coalition of the willing\" OR Ramstein) Ukraine (pledge OR pledges OR \"military aid\" OR \"military support\" OR \"air defense\" OR \"air defence\" OR troops OR deployment OR \"reassurance force\" OR brigade OR PURL OR financing OR \"defence package\" OR \"defense package\")",
+   "query_before_2026_12_16": "(Europe OR EU OR France OR Germany OR Poland OR NATO) Ukraine (pledge OR \"military aid\" OR \"military support\" OR \"air defense\" OR \"air defence\" OR troops OR deployment)",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "ukrainska-pravda-en",
+    "european-pravda",
+    "militarnyi",
+    "kyiv-post"
+   ]
   },
   {
    "id": "china_chips",
    "class": "China chip export or market moves",
    "theater": "c",
-   "query": "(China OR Beijing) (chip OR chips OR semiconductor OR Nvidia) (export OR shipment OR halt OR restrict OR controls OR market)"
+   "query": "(China OR Beijing OR Chinese OR MOFCOM OR Huawei OR SMIC) (chip OR chips OR semiconductor OR Nvidia OR TSMC OR ASML OR lithography OR gallium OR germanium OR antimony OR \"rare earth\" OR \"rare earths\") (export OR exports OR shipment OR halt OR ban OR restrict OR controls OR \"entity list\" OR licence OR license OR probe OR market)",
+   "query_before_2026_12_16": "(China OR Beijing) (chip OR chips OR semiconductor OR Nvidia) (export OR shipment OR halt OR restrict OR controls OR market)",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "scmp-china",
+    "nikkei-asia",
+    "digitimes",
+    "tomshardware"
+   ]
   },
   {
    "id": "iran_middle_east",
    "class": "Iran kinetic actions across Middle Eastern countries",
    "theater": "a",
-   "query": "(Iran OR IRGC) (Kuwait OR Bahrain OR Qatar OR Saudi OR Hormuz OR Gulf) (attack OR strike OR drone OR missile OR mine)"
+   "query": "(Iran OR IRGC OR Houthi OR Houthis) (Kuwait OR Bahrain OR Qatar OR Saudi OR UAE OR Oman OR Iraq OR Hormuz OR Gulf OR \"Red Sea\" OR \"Bab el-Mandeb\" OR tanker OR UKMTO) (attack OR strike OR drone OR missile OR mine OR seized OR seizure OR blockade OR boarded)",
+   "query_before_2026_12_16": "(Iran OR IRGC) (Kuwait OR Bahrain OR Qatar OR Saudi OR Hormuz OR Gulf) (attack OR strike OR drone OR missile OR mine)",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "iran-international",
+    "the-national",
+    "gcaptain",
+    "maritime-executive"
+   ]
   },
   {
    "id": "irgc_cyber_europe",
    "class": "IRGC cyber incidents against European infrastructure",
    "theater": "b",
-   "query": "(IRGC OR Iran) (cyber OR hack OR sabotage) (Europe OR France OR EU OR infrastructure)"
+   "query": "(IRGC OR Iran OR Iranian OR \"Shahid Kaveh\" OR CyberAv3ngers OR \"Emennet Pasargad\" OR \"Charming Kitten\" OR APT35 OR MuddyWater OR Handala) (cyber OR cyberattack OR hack OR hacked OR sabotage OR \"industrial control\" OR ICS OR OT) (Europe OR EU OR France OR Germany OR UK OR Netherlands OR Albania OR Sweden OR infrastructure OR sanctions)",
+   "query_before_2026_12_16": "(IRGC OR Iran) (cyber OR hack OR sabotage) (Europe OR France OR EU OR infrastructure)",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "iran-international",
+    "the-record",
+    "securityweek",
+    "cert-fr",
+    "industrial-cyber"
+   ]
   },
   {
    "id": "us_infra_probe",
    "class": "US infrastructure probing",
    "theater": "f",
    "theater_note": "cyber dimension; mapped to theater f (Western Hemisphere, North America) for coverage on 16 Dec 2026. Previously: cyber dimension, not one of the five escalation theaters. The normalizer still leaves US infrastructure probing items untagged, and a catalog or advisory notice is not a documented probe by a state actor.",
-   "query": "(\"critical infrastructure\" OR grid OR utility OR pipeline) (probe OR probing OR exploited OR intrusion) (US OR \"United States\")",
-   "subregion": "north-america"
+   "query": "(\"critical infrastructure\" OR grid OR utility OR \"water utility\" OR \"water system\" OR pipeline OR port OR telecom OR OT OR ICS) (probe OR probing OR exploited OR intrusion OR \"pre-positioning\" OR prepositioning OR \"Volt Typhoon\" OR \"Salt Typhoon\" OR CyberAv3ngers) (US OR \"United States\" OR American)",
+   "subregion": "north-america",
+   "query_before_2026_12_16": "(\"critical infrastructure\" OR grid OR utility OR pipeline) (probe OR probing OR exploited OR intrusion) (US OR \"United States\")",
+   "widened": "2026-12-16",
+   "status": "shadow",
+   "shadow_outlets": [
+    "the-record",
+    "securityweek",
+    "industrial-cyber",
+    "cyberscoop",
+    "utility-dive"
+   ]
   },
   {
    "id": "wh_north_america_security",
@@ -49,7 +108,8 @@
    "theater": "f",
    "subregion": "north-america",
    "status": "shadow",
-   "query": "(\"United States\" OR US OR Canada OR Mexico OR Greenland OR Alaska OR Arctic) (cartel OR \"narco-terrorist\" OR border OR military OR deployment OR troops OR strike OR sanctions OR \"critical infrastructure\") (security OR defense OR defence OR operation)"
+   "query": "(\"United States\" OR US OR Canada OR Mexico OR Greenland OR Alaska OR Arctic) (cartel OR \"narco-terrorist\" OR border OR military OR deployment OR troops OR strike OR sanctions OR \"critical infrastructure\") (security OR defense OR defence OR operation)",
+   "shadow_outlets": []
   },
   {
    "id": "wh_central_america_caribbean_security",
@@ -57,7 +117,18 @@
    "theater": "f",
    "subregion": "central-america-caribbean",
    "status": "shadow",
-   "query": "(Haiti OR \"Dominican Republic\" OR Jamaica OR Caribbean OR Cuba OR Panama OR \"Panama Canal\" OR Guatemala OR Honduras OR \"Central America\") (gang OR gangs OR violence OR cartel OR military OR deployment OR troops OR intervention OR sanctions OR blockade)"
+   "query": "(Haiti OR \"Dominican Republic\" OR Jamaica OR Caribbean OR Cuba OR Panama OR \"Panama Canal\" OR Guatemala OR Honduras OR \"El Salvador\" OR Nicaragua OR \"Costa Rica\" OR Belize OR Bahamas OR Barbados OR \"Trinidad and Tobago\" OR \"Puerto Rico\" OR \"Central America\") (gang OR gangs OR violence OR cartel OR military OR deployment OR troops OR intervention OR \"security mission\" OR sanctions OR blockade OR election OR coup OR protest OR \"state of emergency\" OR \"state of exception\" OR curfew)",
+   "query_before_2026_12_16": "(Haiti OR \"Dominican Republic\" OR Jamaica OR Caribbean OR Cuba OR Panama OR \"Panama Canal\" OR Guatemala OR Honduras OR \"Central America\") (gang OR gangs OR violence OR cartel OR military OR deployment OR troops OR intervention OR sanctions OR blockade)",
+   "widened": "2026-12-16",
+   "shadow_outlets": [
+    "insight-crime",
+    "crisis-group",
+    "latin-america-reports",
+    "el-pais-america",
+    "haitian-times",
+    "jamaica-gleaner",
+    "barbados-today"
+   ]
   },
   {
    "id": "wh_south_america_security",
@@ -65,7 +136,17 @@
    "theater": "f",
    "subregion": "south-america",
    "status": "shadow",
-   "query": "(Venezuela OR Colombia OR Brazil OR Peru OR Ecuador OR Guyana OR \"South America\" OR \"Latin America\") (military OR deployment OR troops OR strike OR cartel OR \"narco-terrorist\" OR sanctions OR blockade OR \"naval\")"
+   "query": "(Venezuela OR Colombia OR Brazil OR Peru OR Ecuador OR Guyana OR Essequibo OR Bolivia OR Argentina OR Chile OR Paraguay OR \"South America\" OR \"Latin America\") (military OR deployment OR troops OR strike OR cartel OR \"narco-terrorist\" OR sanctions OR blockade OR naval OR election OR coup OR protest OR \"state of emergency\" OR \"state of exception\" OR assassination OR guerrilla OR ELN OR FARC)",
+   "query_before_2026_12_16": "(Venezuela OR Colombia OR Brazil OR Peru OR Ecuador OR Guyana OR \"South America\" OR \"Latin America\") (military OR deployment OR troops OR strike OR cartel OR \"narco-terrorist\" OR sanctions OR blockade OR \"naval\")",
+   "widened": "2026-12-16",
+   "shadow_outlets": [
+    "insight-crime",
+    "crisis-group",
+    "latin-america-reports",
+    "el-pais-america",
+    "mercopress",
+    "buenos-aires-times"
+   ]
   }
  ],
  "specialist_outlets": [
@@ -131,7 +212,7 @@
   "central-america-caribbean": "Central America / Caribbean",
   "south-america": "South America"
  },
- "western_hemisphere_note": "Theater f added 16 Dec 2026 (local only) to match the NSS 'Western Hemisphere first' regional priority and the NDS Line of Effort 1 / Homeland and Hemisphere section. Strategy priorities are statements, not documented actions, and name no escalation indicators. Mapping a query to f is coverage only.",
+ "western_hemisphere_note": "Theater f added 16 Dec 2026 to match the NSS 'Western Hemisphere first' regional priority and the NDS Line of Effort 1 / Homeland and Hemisphere section. Strategy priorities are statements, not documented actions, and name no escalation indicators. Mapping a query to f is coverage only.",
  "feed_theater_map": [
   {
    "feed": "cisa",
@@ -174,7 +255,964 @@
    "theater": null,
    "subregion": null,
    "note": "Global or regional feed; items are tagged individually by place, not by feed."
+  },
+  {
+   "feed": "insight-crime",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": null,
+   "subregions": [
+    "south-america",
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "crisis-group",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": null,
+   "subregions": [
+    "south-america",
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "latin-america-reports",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": null,
+   "subregions": [
+    "south-america",
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "el-pais-america",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": null,
+   "subregions": [
+    "south-america",
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "mercopress",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": "south-america",
+   "subregions": [
+    "south-america"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "buenos-aires-times",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": "south-america",
+   "subregions": [
+    "south-america"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "haitian-times",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": "central-america-caribbean",
+   "subregions": [
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "jamaica-gleaner",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": "central-america-caribbean",
+   "subregions": [
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
+  },
+  {
+   "feed": "barbados-today",
+   "feed_region": "Latin America and Caribbean",
+   "theater": "f",
+   "subregion": "central-america-caribbean",
+   "subregions": [
+    "central-america-caribbean"
+   ],
+   "status": "shadow",
+   "note": "Shadow source, coverage only. Items are still tagged individually by place; a regional feed does not make an item theater f."
   }
  ],
- "feed_theater_map_note": "Annotation only. ops/feeds.json and feeds/config.json are unchanged."
+ "feed_theater_map_note": "Annotation only. ops/feeds.json and feeds/config.json are unchanged.",
+ "shadow_outlets_added_2026_12_16": [
+  {
+   "id": "nk-news",
+   "name": "NK News",
+   "url": "https://www.nknews.org/feed/",
+   "classes": [
+    "dprk_russia_ukraine"
+   ],
+   "kind": "regional specialist (Korea)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.nknews.org/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "38-north",
+   "name": "38 North (Stimson Center)",
+   "url": "https://www.38north.org/feed/",
+   "classes": [
+    "dprk_russia_ukraine"
+   ],
+   "kind": "regional specialist analysis (Korea)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.38north.org/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "daily-nk",
+   "name": "Daily NK (English)",
+   "url": "https://www.dailynk.com/english/feed/",
+   "classes": [
+    "dprk_russia_ukraine"
+   ],
+   "kind": "regional specialist (Korea)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.dailynk.com/english/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "yonhap-nk",
+   "name": "Yonhap News Agency, North Korea section",
+   "url": "https://en.yna.co.kr/RSS/nk.xml",
+   "classes": [
+    "dprk_russia_ukraine"
+   ],
+   "kind": "wire (South Korea)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://en.yna.co.kr/RSS/nk.xml",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "ukrainska-pravda-en",
+   "name": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/rss/",
+   "classes": [
+    "europe_ukraine_military",
+    "dprk_russia_ukraine"
+   ],
+   "kind": "regional news (Ukraine)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.pravda.com.ua/eng/rss/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "european-pravda",
+   "name": "European Pravda (English)",
+   "url": "https://www.eurointegration.com.ua/eng/rss/",
+   "classes": [
+    "europe_ukraine_military"
+   ],
+   "kind": "regional news (Ukraine-EU relations)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.eurointegration.com.ua/eng/rss/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "militarnyi",
+   "name": "Militarnyi (English)",
+   "url": "https://militarnyi.com/en/feed/",
+   "classes": [
+    "europe_ukraine_military",
+    "dprk_russia_ukraine"
+   ],
+   "kind": "defense specialist (Ukraine)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://militarnyi.com/en/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "kyiv-post",
+   "name": "Kyiv Post",
+   "url": "https://www.kyivpost.com/feed",
+   "classes": [
+    "europe_ukraine_military",
+    "dprk_russia_ukraine"
+   ],
+   "kind": "regional news (Ukraine)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.kyivpost.com/feed",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "scmp-china",
+   "name": "South China Morning Post, China section",
+   "url": "https://www.scmp.com/rss/4/feed",
+   "classes": [
+    "china_chips"
+   ],
+   "kind": "regional news (China)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.scmp.com/rss/4/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "nikkei-asia",
+   "name": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/rss/feed/nar",
+   "classes": [
+    "china_chips"
+   ],
+   "kind": "regional business news (Asia)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://asia.nikkei.com/rss/feed/nar",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "digitimes",
+   "name": "DigiTimes Asia daily",
+   "url": "https://www.digitimes.com/rss/daily.xml",
+   "classes": [
+    "china_chips"
+   ],
+   "kind": "semiconductor trade press (Taiwan)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.digitimes.com/rss/daily.xml",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "tomshardware",
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/feeds.xml",
+   "classes": [
+    "china_chips"
+   ],
+   "kind": "hardware and chip trade press",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.tomshardware.com/feeds.xml",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "iran-international",
+   "name": "Iran International (English)",
+   "url": "https://www.iranintl.com/en/feed",
+   "classes": [
+    "iran_middle_east",
+    "irgc_cyber_europe"
+   ],
+   "kind": "regional news (Iran, diaspora outlet; treat claims with care)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.iranintl.com/en/feed",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "the-national",
+   "name": "The National (UAE)",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "classes": [
+    "iran_middle_east"
+   ],
+   "kind": "regional news (Gulf)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "gcaptain",
+   "name": "gCaptain",
+   "url": "https://gcaptain.com/feed/",
+   "classes": [
+    "iran_middle_east"
+   ],
+   "kind": "maritime specialist",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://gcaptain.com/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "maritime-executive",
+   "name": "The Maritime Executive",
+   "url": "https://maritime-executive.com/articles.rss",
+   "classes": [
+    "iran_middle_east"
+   ],
+   "kind": "maritime specialist",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://maritime-executive.com/articles.rss",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "the-record",
+   "name": "The Record (Recorded Future News)",
+   "url": "https://therecord.media/feed/",
+   "classes": [
+    "irgc_cyber_europe",
+    "us_infra_probe"
+   ],
+   "kind": "cyber news",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://therecord.media/feed",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "securityweek",
+   "name": "SecurityWeek",
+   "url": "https://www.securityweek.com/feed/",
+   "classes": [
+    "irgc_cyber_europe",
+    "us_infra_probe"
+   ],
+   "kind": "cyber news",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.securityweek.com/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "cert-fr",
+   "name": "CERT-FR (ANSSI)",
+   "url": "https://www.cert.ssi.gouv.fr/feed/",
+   "classes": [
+    "irgc_cyber_europe"
+   ],
+   "kind": "national CERT (France)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://cert.cyber.gouv.fr/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "industrial-cyber",
+   "name": "Industrial Cyber",
+   "url": "https://industrialcyber.co/feed/",
+   "classes": [
+    "irgc_cyber_europe",
+    "us_infra_probe"
+   ],
+   "kind": "ICS/OT specialist",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://industrialcyber.co/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "cyberscoop",
+   "name": "CyberScoop",
+   "url": "https://cyberscoop.com/feed/",
+   "classes": [
+    "us_infra_probe"
+   ],
+   "kind": "cyber policy news (US)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://cyberscoop.com/feed/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  },
+  {
+   "id": "utility-dive",
+   "name": "Utility Dive",
+   "url": "https://www.utilitydive.com/feeds/news/",
+   "classes": [
+    "us_infra_probe"
+   ],
+   "kind": "utility trade press (US)",
+   "status": "shadow",
+   "added": "2026-12-16",
+   "feeds_live_composite": false,
+   "feeds_frozen_test": false,
+   "promoted": false,
+   "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+   "feed_check": {
+    "feed_url_fetched": true,
+    "http_status": 200,
+    "returned_feed_xml": true,
+    "final_url": "https://www.utilitydive.com/feeds/news/",
+    "checked": "2026-12-16",
+    "articles_opened": false
+   }
+  }
+ ],
+ "western_hemisphere_sources": {
+  "note": "Latin America and Caribbean regional security and political-event sources added 16 Dec 2026, beyond USGS seismic data. Shadow only: not in ops/feeds.json, feeds/config.json, the live composite or the frozen test. Feed URLs were fetched once on 16 Dec 2026 to confirm they return feed XML; no articles were opened.",
+  "sources": [
+   {
+    "id": "insight-crime",
+    "name": "InSight Crime",
+    "url": "https://insightcrime.org/feed/",
+    "classes": [
+     "wh_south_america_security",
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "regional security (organized crime, Latin America and Caribbean)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://insightcrime.org/feed/",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "security"
+    ],
+    "subregions": [
+     "south-america",
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "crisis-group",
+    "name": "International Crisis Group",
+    "url": "https://www.crisisgroup.org/rss.xml",
+    "classes": [
+     "wh_south_america_security",
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "conflict analysis (global feed; filter to Latin America and Caribbean by place)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://www.crisisgroup.org/rss.xml",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "security",
+     "political"
+    ],
+    "subregions": [
+     "south-america",
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "latin-america-reports",
+    "name": "Latin America Reports",
+    "url": "https://latinamericareports.com/feed/",
+    "classes": [
+     "wh_south_america_security",
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "regional political and security news",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://latinamericareports.com/feed/",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political",
+     "security"
+    ],
+    "subregions": [
+     "south-america",
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "el-pais-america",
+    "name": "El País América (Spanish)",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+    "classes": [
+     "wh_south_america_security",
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "regional political news (Spanish language)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political"
+    ],
+    "subregions": [
+     "south-america",
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "mercopress",
+    "name": "MercoPress",
+    "url": "https://en.mercopress.com/rss/",
+    "classes": [
+     "wh_south_america_security"
+    ],
+    "kind": "regional political news (South America, South Atlantic)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://en.mercopress.com/rss/",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political"
+    ],
+    "subregions": [
+     "south-america"
+    ]
+   },
+   {
+    "id": "buenos-aires-times",
+    "name": "Buenos Aires Times",
+    "url": "https://www.batimes.com.ar/feed",
+    "classes": [
+     "wh_south_america_security"
+    ],
+    "kind": "national political news (Argentina)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://www.batimes.com.ar/feed",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political"
+    ],
+    "subregions": [
+     "south-america"
+    ]
+   },
+   {
+    "id": "haitian-times",
+    "name": "The Haitian Times",
+    "url": "https://haitiantimes.com/feed/",
+    "classes": [
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "Caribbean security and political news (Haiti)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://haitiantimes.com/feed/",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "security",
+     "political"
+    ],
+    "subregions": [
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "jamaica-gleaner",
+    "name": "The Gleaner (Jamaica)",
+    "url": "https://jamaica-gleaner.com/feed/rss.xml",
+    "classes": [
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "Caribbean political news",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://jamaica-gleaner.com/feed/rss.xml",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political"
+    ],
+    "subregions": [
+     "central-america-caribbean"
+    ]
+   },
+   {
+    "id": "barbados-today",
+    "name": "Barbados Today",
+    "url": "https://barbadostoday.bb/feed/",
+    "classes": [
+     "wh_central_america_caribbean_security"
+    ],
+    "kind": "Caribbean political news (Eastern Caribbean)",
+    "status": "shadow",
+    "added": "2026-12-16",
+    "feeds_live_composite": false,
+    "feeds_frozen_test": false,
+    "promoted": false,
+    "source_class": "unknown (not in evidence-gate domain map; items need a classifiable source to score)",
+    "feed_check": {
+     "feed_url_fetched": true,
+     "http_status": 200,
+     "returned_feed_xml": true,
+     "final_url": "https://barbadostoday.bb/feed/",
+     "checked": "2026-12-16",
+     "articles_opened": false
+    },
+    "wh_coverage": [
+     "political"
+    ],
+    "subregions": [
+     "central-america-caribbean"
+    ]
+   }
+  ]
+ },
+ "sources_tried_not_added_2026_12_16": [
+  {
+   "id": "euractiv-defence",
+   "url": "https://www.euractiv.com/sections/defence-and-security/feed/",
+   "result": "HTTP 403, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "nato-news",
+   "url": "https://www.nato.int/cps/rss/en/natohq/rssFeed.xsl/rssFeed.xml",
+   "result": "HTTP 404, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "isw",
+   "url": "https://understandingwar.org/feed/",
+   "result": "HTTP 403, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "breaking-defense-europe",
+   "url": "https://breakingdefense.com/category/global/europe/feed/",
+   "result": "HTTP 404, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "americas-quarterly",
+   "url": "https://americasquarterly.org/feed/",
+   "result": "HTTP 403, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "dialogo-americas",
+   "url": "https://dialogo-americas.com/feed/",
+   "result": "HTTP 403, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "oas-press",
+   "url": "https://www.oas.org/en/media_center/rss/press_releases.xml",
+   "result": "HTTP 403, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "caricom",
+   "url": "https://caricom.org/feed/",
+   "result": "fetch failed: HttpFetchError: HTTP request failed.",
+   "added": false
+  },
+  {
+   "id": "caribbean-national-weekly",
+   "url": "https://www.caribbeannationalweekly.com/feed/",
+   "result": "HTTP 200, feed XML returned: false",
+   "added": false
+  },
+  {
+   "id": "the-register",
+   "url": "https://www.theregister.com/headlines.atom",
+   "result": "HTTP 200, feed XML returned: false",
+   "added": false
+  }
+ ]
 }
