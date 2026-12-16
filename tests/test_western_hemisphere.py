@@ -13,6 +13,13 @@ from ops.normalize import (
 )
 from ops.theater_score import score_theater_state
 
+# 16 Dec 2026: rung_up needs links whose relationship is established, not a URL alone.
+# Test fixture only; not evidence about any real event.
+ESTABLISHED = {k: {"status": "established", "basis": "test fixture"} for k in
+               ("temporal_ordering", "documented_mechanism", "causal_direction", "material_effect")}
+ESTABLISHED["alternative_explanations"] = {"status": "assessed: no credible alternative", "basis": "test fixture"}
+
+
 ROOT = Path(__file__).resolve().parents[1]
 # Five queue records the subregion test needs, copied from a local collection run. Falls back to a live queue if present.
 QUEUE = ROOT / "tests" / "fixtures" / "queue-western-hemisphere.json"
@@ -138,10 +145,15 @@ class WesternHemisphereTheaterTests(unittest.TestCase):
         self.assertIsNone(result["numeric_rung_size"])
 
     def test_f_counts_as_a_distinct_theater_only_with_documented_enables(self):
-        link = {"link_type": "enables", "source": "https://www.reuters.com/world/example"}
+        link = {"link_type": "enables", "source": "https://www.reuters.com/world/example", "relationship_evidence": ESTABLISHED}
         a = ev("a", "a", [dict(link, id="b")])
         b = ev("b", "b", [dict(link, id="f1")])
         f1 = ev("f1", "f")
+        # 16 Dec 2026: the bare chain is detection only; f counts as the third theater
+        # when its event is a documented action.
+        self.assertFalse(score_theater_state([a, b, f1], index=63)["rung_up"])
+        self.assertTrue(score_theater_state([a, b, f1], index=63)["chain_signal"])
+        f1["action_type"] = "infrastructure-takeover"
         self.assertTrue(score_theater_state([a, b, f1], index=63)["rung_up"])
         same = ev("f2", "f")
         b2 = ev("b", "b", [dict(link, id="f2")])

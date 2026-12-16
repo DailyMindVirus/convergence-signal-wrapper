@@ -39,8 +39,16 @@ class SoftWorkflowTests(unittest.TestCase):
         approve(self.c, [self.record(x)])
         self.assertTrue(self.stored()["possible_duplicate"])
         record_decision(self.c, x["id"], "approve", "fixture")
-        promote(self.c, [self.record(x)], approve, queue_rows)
-        self.assertGreaterEqual(self.c.execute("SELECT count(*) FROM reviews").fetchone()[0], 1)
+        # 16 Dec 2026: one review per candidate. The directly approved candidate cannot be
+        # promoted again; a different candidate with the same URL still promotes.
+        with self.assertRaisesRegex(ValueError, "already has a review entry"):
+            promote(self.c, [self.record(x)], approve, queue_rows)
+        y = self.candidate(id="soft-test-2", title="Second unique soft match fixture", url=self.ref["source"])
+        self.insert(y)
+        record_decision(self.c, y["id"], "approve", "fixture")
+        promote(self.c, [self.record(y)], approve, queue_rows)
+        self.assertEqual(self.c.execute("SELECT count(*) FROM reviews").fetchone()[0], 2)
+        self.assertTrue(self.stored()["possible_duplicate"])
 
     def test_source_urls_match_is_possible_duplicate_on_promotion(self):
         x = self.candidate(source_urls=[self.live["source"]])

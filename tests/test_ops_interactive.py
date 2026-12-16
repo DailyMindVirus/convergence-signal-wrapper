@@ -10,7 +10,7 @@ class InteractiveTests(unittest.TestCase):
   self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
   self.path=pathlib.Path(self.tmp.name)/'db'; self.c=dbopen(self.path); self.addCleanup(self.c.close)
   self.day=datetime.date.today().isoformat()
-  self.x=dict(id='form-test',title='Unique form test',url='https://example.org/form',published=self.day,source_class='S3')
+  self.x=dict(id='form-test',title='Unique form test',url='https://www.reuters.com/synthetic/form',published=self.day,source_class='S3')
   self.c.execute('INSERT INTO candidates VALUES(?,?,?)',(self.x['id'],json.dumps(self.x),self.day)); self.c.commit(); decide(self.c,'form-test','approve','test')
  def answers(self): return ['incident','P2','intrusion','tech','','S3','US',self.day,self.day,'form-event','analyst','fixture','yes']
  def form(self,answers): return complete(queue_rows(self.c)[0],lambda _:next(answers),lambda _:None)

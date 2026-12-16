@@ -6,7 +6,7 @@ class OpsTests(unittest.TestCase):
   self.assertEqual(len(rows),1); self.assertIsNone(rows[0]['published'])
  def test_review_and_report(self):
   with tempfile.TemporaryDirectory() as d:
-   c=dbopen(pathlib.Path(d)/'db'); day=datetime.datetime.now(datetime.timezone.utc).date().isoformat(); x=dict(id='a',event_key='a',known_date=day,event_date=day,title='Synthetic test',country='Test',sector='government',actor='unknown',tags=['intrusion'],status='verified',kind='incident',source='https://example.org/a',source_class='S1',reviewer='test',review_basis='fixture',verification_basis='fixture')
+   c=dbopen(pathlib.Path(d)/'db'); day=datetime.datetime.now(datetime.timezone.utc).date().isoformat(); x=dict(id='a',event_key='a',known_date=day,event_date=day,title='Synthetic test',country='Test',sector='government',actor='unknown',tags=['intrusion'],status='verified',kind='incident',source='https://www.cisa.gov/synthetic/a',source_class='S1',reviewer='test',review_basis='fixture',verification_basis='fixture')
    approve(c,[x]); approve(c,[dict(x,title='Updated synthetic test')]); out=pathlib.Path(d)/'report.json'; report(c,day,30,out,[{'id':'test'}]); r=json.loads(out.read_text()); self.assertEqual(r['engine']['items_in'],1); self.assertEqual(r['assessment_status'],'INSUFFICIENT COLLECTION'); self.assertGreater(r['engine']['arc_adj'],0)
  def test_reject_dtd(self):
   with self.assertRaises(ValueError): parse_feed(b'<!DOCTYPE x><x/>',{})
