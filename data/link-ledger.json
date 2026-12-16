@@ -1,0 +1,598 @@
+[
+  {
+    "item_id": "L34",
+    "known_date": "2026-11-10",
+    "source_urls": [
+      "https://therecord.media/iran-cyberattacks-france-eu"
+    ]
+  },
+  {
+    "item_id": "VL01",
+    "known_date": "2026-11-12",
+    "source_urls": [
+      "https://x.com/Microsoft/status/2121266842451034492"
+    ]
+  },
+  {
+    "item_id": "VL02",
+    "known_date": "2026-11-13",
+    "source_urls": [
+      "https://abcnews.com/US/faa-chief-bad-installation-router-led-nationwide-ground/story?id=138570563"
+    ]
+  },
+  {
+    "item_id": "VL03",
+    "known_date": "2026-11-13",
+    "source_urls": [
+      "https://uctoday.com/workday-outage-backup-test-payroll-timekeeping"
+    ]
+  },
+  {
+    "item_id": "L33",
+    "known_date": "2026-11-15",
+    "source_urls": [
+      "https://therecord.media/iran-cyberattacks-france-eu"
+    ]
+  },
+  {
+    "item_id": "VL04",
+    "known_date": "2026-11-15",
+    "source_urls": [
+      "https://gbhackers.com/aws-confirms-major-us-east-1-outage/"
+    ]
+  },
+  {
+    "item_id": "L01",
+    "known_date": "2026-11-16",
+    "source_urls": [
+      "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+    ]
+  },
+  {
+    "item_id": "L03",
+    "known_date": "2026-11-16",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL05",
+    "known_date": "2026-11-16",
+    "source_urls": [
+      "https://www.cnbc.com/video/2026/11/16/no-indication-bad-actors-were-involved-in-jpmorgan-chase-technical-issue-source.html"
+    ]
+  },
+  {
+    "item_id": "VL06",
+    "known_date": "2026-11-16",
+    "source_urls": [
+      "https://x.com/united/status/2122449364819886277"
+    ]
+  },
+  {
+    "item_id": "L02",
+    "known_date": "2026-11-17",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL07",
+    "known_date": "2026-11-17",
+    "source_urls": [
+      "https://www.theguardian.com/technology/2026/nov/22/hacks-ai-internet-outages-airlines-banks-microsoft-apple"
+    ]
+  },
+  {
+    "item_id": "VL08",
+    "known_date": "2026-11-17",
+    "source_urls": [
+      "https://therecord.media/nsa-net-disruptions"
+    ]
+  },
+  {
+    "item_id": "VL09",
+    "known_date": "2026-11-19",
+    "source_urls": [
+      "https://www.investing.com/news/stock-market-news/jpmorgan-says-thirdparty-vendors-targeted-in-cyberattack-5039129"
+    ]
+  },
+  {
+    "item_id": "VL10",
+    "known_date": "2026-11-20",
+    "source_urls": [
+      "https://apnews.com/article/fbi-database-ncic-hack-d066cff87a64a564db0a00172c124972"
+    ]
+  },
+  {
+    "item_id": "VL11",
+    "known_date": "2026-11-20",
+    "source_urls": [
+      "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/"
+    ]
+  },
+  {
+    "item_id": "VL12",
+    "known_date": "2026-11-24",
+    "source_urls": [
+      "https://cnnespanol.cnn.com/2026/11/24/eeuu/cia-ciberataque-informacion-no-clasificada-trax"
+    ]
+  },
+  {
+    "item_id": "VL13",
+    "known_date": "2026-11-24",
+    "source_urls": [
+      "https://www.nextgov.com/cybersecurity/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417442/"
+    ]
+  },
+  {
+    "item_id": "VL20",
+    "known_date": "2026-11-26",
+    "source_urls": [
+      "https://news.wttw.com/2026/12/10/while-some-systems-restored-cook-county-courts-remain-without-e-filing-record-systems"
+    ]
+  },
+  {
+    "item_id": "VL14",
+    "known_date": "2026-11-27",
+    "source_urls": [
+      "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/"
+    ]
+  },
+  {
+    "item_id": "L04",
+    "known_date": "2026-11-30",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL15",
+    "known_date": "2026-12-01",
+    "source_urls": [
+      "https://newsroom.collegeboard.org/securityupdate"
+    ]
+  },
+  {
+    "item_id": "VL16",
+    "known_date": "2026-12-02",
+    "source_urls": [
+      "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/"
+    ]
+  },
+  {
+    "item_id": "VL17",
+    "known_date": "2026-12-02",
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
+    ]
+  },
+  {
+    "item_id": "VL18",
+    "known_date": "2026-12-03",
+    "source_urls": [
+      "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    ]
+  },
+  {
+    "item_id": "VL29",
+    "known_date": "2026-12-03",
+    "source_urls": [
+      "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today"
+    ]
+  },
+  {
+    "item_id": "L05",
+    "known_date": "2026-12-04",
+    "source_urls": [
+      "https://theins.press/en/news/300288"
+    ]
+  },
+  {
+    "item_id": "VL19",
+    "known_date": "2026-12-04",
+    "source_urls": [
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+    ]
+  },
+  {
+    "item_id": "VL21",
+    "known_date": "2026-12-04",
+    "source_urls": [
+      "https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm"
+    ]
+  },
+  {
+    "item_id": "L06",
+    "known_date": "2026-12-06",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L07",
+    "known_date": "2026-12-06",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL22",
+    "known_date": "2026-12-06",
+    "source_urls": [
+      "https://en.yna.co.kr/view/AEN20261208001651320"
+    ]
+  },
+  {
+    "item_id": "VL23",
+    "known_date": "2026-12-06",
+    "source_urls": [
+      "https://1password.com/blog/update-on-nov-2026-security-incident"
+    ]
+  },
+  {
+    "item_id": "L08",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L09",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L12",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L13",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/"
+    ]
+  },
+  {
+    "item_id": "L15",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL24",
+    "known_date": "2026-12-07",
+    "source_urls": [
+      "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
+    ]
+  },
+  {
+    "item_id": "L10",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L11",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L14",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/"
+    ]
+  },
+  {
+    "item_id": "L16",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L17",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L18",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L20",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "VL25",
+    "known_date": "2026-12-08",
+    "source_urls": [
+      "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/"
+    ]
+  },
+  {
+    "item_id": "L19",
+    "known_date": "2026-12-09",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "N06",
+    "known_date": "2026-12-09",
+    "source_urls": [
+      "https://www.thebarentsobserver.com/security/us-nuke-sniffer-conducts-mission-near-novaya-zemlya/463532"
+    ]
+  },
+  {
+    "item_id": "VL26",
+    "known_date": "2026-12-09",
+    "source_urls": [
+      "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+    ]
+  },
+  {
+    "item_id": "VL27",
+    "known_date": "2026-12-09",
+    "source_urls": [
+      "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    ]
+  },
+  {
+    "item_id": "N01",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://www.cnbctv18.com/technology/nasa-us-energy-department-among-nearly-80-government-agencies-hit-by-ai-powered-cyberattacks-20054340.htm",
+      "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+    ]
+  },
+  {
+    "item_id": "N03",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+    ]
+  },
+  {
+    "item_id": "VL28",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
+    ]
+  },
+  {
+    "item_id": "VL30",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://www.newsweek.com/nato-cyber-chief-urges-going-offline-as-bad-guys-wield-ai-12812139"
+    ]
+  },
+  {
+    "item_id": "VL31",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    ]
+  },
+  {
+    "item_id": "VL37",
+    "known_date": "2026-12-10",
+    "source_urls": [
+      "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/"
+    ]
+  },
+  {
+    "item_id": "L37",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://therecord.media/poland-airline-cyberattack-europe"
+    ]
+  },
+  {
+    "item_id": "L38",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    ]
+  },
+  {
+    "item_id": "N02",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    ]
+  },
+  {
+    "item_id": "VL32",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+    ]
+  },
+  {
+    "item_id": "VL33",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.techtarget.com/news/new-zealand-reserve-bank-pulls-website-to-address-vulnerabilities/877140/"
+    ]
+  },
+  {
+    "item_id": "VL34",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.sammobile.com/news/thousands-of-internal-samsung-documents-leaked-in-latest-cyberattack/"
+    ]
+  },
+  {
+    "item_id": "VL35",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://www.ukaea.org/news/incident-update/"
+    ]
+  },
+  {
+    "item_id": "VL36",
+    "known_date": "2026-12-11",
+    "source_urls": [
+      "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    ]
+  },
+  {
+    "item_id": "L21",
+    "known_date": "2026-12-12",
+    "source_urls": [
+      "https://www.adn.com/politics/2026/12/12/alaska-government-payment-system-taken-down-as-precaution-amid-multi-state-cyberattack/"
+    ]
+  },
+  {
+    "item_id": "L23",
+    "known_date": "2026-12-12",
+    "source_urls": [
+      "https://www.toledoblade.com/news/nation/2026/12/13/maryland-declares-emergency-apparent-ai-linked-attack-shuts-states-unemployment/stories/20261213102"
+    ]
+  },
+  {
+    "item_id": "L26",
+    "known_date": "2026-12-12",
+    "source_urls": [
+      "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+    ]
+  },
+  {
+    "item_id": "L27",
+    "known_date": "2026-12-12",
+    "source_urls": [
+      "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states"
+    ]
+  },
+  {
+    "item_id": "L22",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://www.newsweek.com/map-shows-states-where-health-insurance-unemployment-systems-still-down-12820573"
+    ]
+  },
+  {
+    "item_id": "L24",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://www.toledoblade.com/news/nation/2026/12/13/maryland-declares-emergency-apparent-ai-linked-attack-shuts-states-unemployment/stories/20261213102"
+    ]
+  },
+  {
+    "item_id": "L25",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+    ]
+  },
+  {
+    "item_id": "L28",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states"
+    ]
+  },
+  {
+    "item_id": "L36",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://therecord.media/poland-airline-cyberattack-europe"
+    ]
+  },
+  {
+    "item_id": "L40",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://github.com/elder-plinius/OBLITERATUS/tree/main/paper/model-blending"
+    ]
+  },
+  {
+    "item_id": "L41",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "N05",
+    "known_date": "2026-12-13",
+    "source_urls": [
+      "https://www.khaleejtimes.com/business/tech/global-cyberattacks-ai-effect-third-party-risks-explained"
+    ]
+  },
+  {
+    "item_id": "L29",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/"
+    ]
+  },
+  {
+    "item_id": "L30",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://www.wlox.com/2026/12/14/mdes-system-offline-after-agency-identifies-cyberattack/"
+    ]
+  },
+  {
+    "item_id": "L31",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://mscio.eu/alerts/251"
+    ]
+  },
+  {
+    "item_id": "L32",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "L35",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://therecord.media/iran-cyberattacks-france-eu"
+    ]
+  },
+  {
+    "item_id": "L39",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "unknown"
+    ]
+  },
+  {
+    "item_id": "N04",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/"
+    ]
+  },
+  {
+    "item_id": "N07",
+    "known_date": "2026-12-14",
+    "source_urls": [
+      "https://hormuz.now/news"
+    ]
+  }
+]

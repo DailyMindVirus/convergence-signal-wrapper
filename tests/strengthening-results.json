@@ -1,0 +1,369 @@
+{
+  "base_rate": {
+    "pattern": "band above BASELINE, gate met, or adjusted arc at or above the watch line of 40",
+    "pattern_hits": 0,
+    "pattern_rate": 0.0,
+    "quiet_cases": 5,
+    "rows": [
+      {
+        "arc_adj": 0.0,
+        "as_of": "2026-11-01",
+        "band": "BASELINE",
+        "case": "empty",
+        "gate_met": false,
+        "incidents_known": 0,
+        "pattern_appeared": false,
+        "phase_scores": {
+          "P1": 0.0,
+          "P2": 0.0,
+          "P3": 0.0,
+          "P4": 0.0,
+          "P5": 0.0,
+          "P6": 0.0
+        }
+      },
+      {
+        "arc_adj": 0.0,
+        "as_of": "2030-03-31",
+        "band": "BASELINE",
+        "case": "context-only-example",
+        "gate_met": false,
+        "incidents_known": 0,
+        "pattern_appeared": false,
+        "phase_scores": {
+          "P1": 0.0,
+          "P2": 0.0,
+          "P3": 0.0,
+          "P4": 0.0,
+          "P5": 0.0,
+          "P6": 0.0
+        }
+      },
+      {
+        "arc_adj": 0.0,
+        "as_of": "2026-09-21",
+        "band": "BASELINE",
+        "case": "compiled-baseline-before-first-item",
+        "gate_met": false,
+        "incidents_known": 0,
+        "pattern_appeared": false,
+        "phase_scores": {
+          "P1": 0.0,
+          "P2": 0.0,
+          "P3": 0.0,
+          "P4": 0.0,
+          "P5": 0.0,
+          "P6": 0.0
+        }
+      },
+      {
+        "arc_adj": 0.0,
+        "as_of": "2026-10-22",
+        "band": "BASELINE",
+        "case": "compiled-baseline-before-first-item",
+        "gate_met": false,
+        "incidents_known": 0,
+        "pattern_appeared": false,
+        "phase_scores": {
+          "P1": 0.0,
+          "P2": 0.0,
+          "P3": 0.0,
+          "P4": 0.0,
+          "P5": 0.0,
+          "P6": 0.0
+        }
+      },
+      {
+        "arc_adj": 0.0,
+        "as_of": "2026-11-01",
+        "band": "BASELINE",
+        "case": "compiled-baseline-before-first-item",
+        "gate_met": false,
+        "incidents_known": 0,
+        "pattern_appeared": false,
+        "phase_scores": {
+          "P1": 0.0,
+          "P2": 0.0,
+          "P3": 0.0,
+          "P4": 0.0,
+          "P5": 0.0,
+          "P6": 0.0
+        }
+      }
+    ]
+  },
+  "base_rate_note": "Quiet cases are an empty input, the two context-only example items, and three compiled-baseline dates before the first known item on 2026-11-10. There is no separate quiet real-world incident window after scoring began.",
+  "local_only": true,
+  "source_independence": {
+    "compiled_baseline_2026-12-14": {
+      "alone_reproduces_count": 0,
+      "arc_adj": 55.4,
+      "as_of": "2026-12-14",
+      "band": "WATCH",
+      "largest_phase_drop_when_one_outlet_removed": 23.7,
+      "no_single_outlet_reproduces_a_phase": true,
+      "outlet_groups": 51,
+      "phase_scores": {
+        "P1": 74.5,
+        "P2": 96.3,
+        "P3": 47.2,
+        "P4": 89.9,
+        "P5": 85.1,
+        "P6": 0.0
+      },
+      "removal_zeros_a_phase_count": 0
+    },
+    "compiled_baseline_note": "The compiled baseline is not stored in this draft.  Source strings that are local logs have no outlet hostname, so they were grouped together. That grouping can overstate one outlet.",
+    "synthetic_example": {
+      "alone_reproduces": [],
+      "arc_adj": 29.6,
+      "as_of": "2030-03-31",
+      "band": "BASELINE",
+      "no_single_outlet_reproduces_a_phase": true,
+      "note": "P3 is computed from cross-country clusters, so one outlet can be necessary for a P3 cluster without reproducing that phase by itself.",
+      "outlets": 16,
+      "phase_scores": {
+        "P1": 12.5,
+        "P2": 65.8,
+        "P3": 16.7,
+        "P4": 55.0,
+        "P5": 45.6,
+        "P6": 0.0
+      },
+      "removal_zeros_a_phase": [
+        {
+          "full_score": 16.7,
+          "outlet": "news-b.example",
+          "phase": "P3"
+        },
+        {
+          "full_score": 16.7,
+          "outlet": "news-c.example",
+          "phase": "P3"
+        },
+        {
+          "full_score": 16.7,
+          "outlet": "news-i.example",
+          "phase": "P3"
+        }
+      ]
+    }
+  },
+  "weight_sensitivity": {
+    "compiled_baseline_2026-12-14": {
+      "as_of": "2026-12-14",
+      "baseline_arc_adj": 55.4,
+      "baseline_band": "WATCH",
+      "largest_absolute_change": 4.0,
+      "renormalized": true,
+      "rows": [
+        {
+          "arc_adj": 54.4,
+          "arc_adj_change": -1.0,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P1"
+        },
+        {
+          "arc_adj": 56.4,
+          "arc_adj_change": 1.0,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P1"
+        },
+        {
+          "arc_adj": 53.2,
+          "arc_adj_change": -2.2,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P2"
+        },
+        {
+          "arc_adj": 57.7,
+          "arc_adj_change": 2.3,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P2"
+        },
+        {
+          "arc_adj": 55.9,
+          "arc_adj_change": 0.5,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P3"
+        },
+        {
+          "arc_adj": 55.0,
+          "arc_adj_change": -0.4,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P3"
+        },
+        {
+          "arc_adj": 53.3,
+          "arc_adj_change": -2.1,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P4"
+        },
+        {
+          "arc_adj": 57.6,
+          "arc_adj_change": 2.2,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P4"
+        },
+        {
+          "arc_adj": 53.6,
+          "arc_adj_change": -1.8,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P5"
+        },
+        {
+          "arc_adj": 57.3,
+          "arc_adj_change": 1.9,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P5"
+        },
+        {
+          "arc_adj": 59.4,
+          "arc_adj_change": 4.0,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P6"
+        },
+        {
+          "arc_adj": 51.5,
+          "arc_adj_change": -3.9,
+          "band": "WATCH",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P6"
+        }
+      ],
+      "score": "adjusted arc score",
+      "shift": 0.05
+    },
+    "note": "This is the wrapper adjusted arc score, not the separate forecast composite.",
+    "synthetic_example": {
+      "as_of": "2030-03-31",
+      "baseline_arc_adj": 29.6,
+      "baseline_band": "BASELINE",
+      "largest_absolute_change": 2.1,
+      "renormalized": true,
+      "rows": [
+        {
+          "arc_adj": 30.7,
+          "arc_adj_change": 1.1,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P1"
+        },
+        {
+          "arc_adj": 28.5,
+          "arc_adj_change": -1.1,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P1"
+        },
+        {
+          "arc_adj": 27.5,
+          "arc_adj_change": -2.1,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P2"
+        },
+        {
+          "arc_adj": 31.6,
+          "arc_adj_change": 2.0,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P2"
+        },
+        {
+          "arc_adj": 30.4,
+          "arc_adj_change": 0.8,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P3"
+        },
+        {
+          "arc_adj": 28.8,
+          "arc_adj_change": -0.8,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P3"
+        },
+        {
+          "arc_adj": 28.0,
+          "arc_adj_change": -1.6,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P4"
+        },
+        {
+          "arc_adj": 31.2,
+          "arc_adj_change": 1.6,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P4"
+        },
+        {
+          "arc_adj": 28.6,
+          "arc_adj_change": -1.0,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P5"
+        },
+        {
+          "arc_adj": 30.6,
+          "arc_adj_change": 1.0,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P5"
+        },
+        {
+          "arc_adj": 31.7,
+          "arc_adj_change": 2.1,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": -0.05,
+          "weight": "P6"
+        },
+        {
+          "arc_adj": 27.5,
+          "arc_adj_change": -2.1,
+          "band": "BASELINE",
+          "band_changed": false,
+          "shift": 0.05,
+          "weight": "P6"
+        }
+      ],
+      "score": "adjusted arc score",
+      "shift": 0.05
+    }
+  }
+}
