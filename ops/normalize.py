@@ -209,6 +209,59 @@ def tag_theater(item):
     return None
 
 
+# Theater kinds (16 Dec 2026, red-team section 10). d and e are thematic dimensions;
+# a, b, c and f are geographic (b also actor-based, c also economic). A single event
+# that carries a thematic attribute and a geographic location is one event in one
+# geography, never two independent theaters. These fields are run-time overlays on
+# normalized copies; stored records and reference lists are not retagged.
+THEATER_KINDS = {"a": "geographic", "b": "geographic", "c": "geographic",
+                 "d": "thematic", "e": "thematic", "f": "geographic"}
+GEOGRAPHIC_THEATERS = ("a", "b", "c", "f")
+THEMATIC_THEATERS = ("d", "e")
+
+
+def _rule_hits(text, theaters):
+    hits = []
+    for theater, words in THEATER_RULES:
+        if theater in theaters and any(re.search(r"(?<!\w)" + re.escape(word), text) for word in words):
+            hits.append(theater)
+    return hits
+
+
+def geographic_theater(item, theater=None):
+    """Return the geographic theater (a, b, c or f) an item sits in, or None.
+
+    An explicit geographic theater is kept as the analyst set it. For a thematic
+    item (d or e) the geography is read from the same keyword rules restricted to
+    a, b and c, then the Western Hemisphere place list; ambiguous text gives None.
+    """
+    theater = theater if theater is not None else item.get("theater")
+    if theater in GEOGRAPHIC_THEATERS:
+        return theater
+    text = _text(item)
+    hits = _rule_hits(text, ("a", "b", "c"))
+    if len(hits) == 1:
+        return hits[0]
+    if "b" in hits and any(word in text for word in ("ukraine", "north korea", "dprk")):
+        return "b"
+    if "a" in hits and any(word in text for word in ("hormuz", "iran", "irgc")):
+        return "a"
+    if "c" in hits and any(word in text for word in ("chip", "semiconductor", "nvidia")):
+        return "c"
+    if not hits and western_hemisphere_subregion(item):
+        return WESTERN_HEMISPHERE
+    return None
+
+
+def thematic_attributes(item, theater=None):
+    """Return the thematic dimensions (d, e) an item carries, from its theater or text."""
+    theater = theater if theater is not None else item.get("theater")
+    found = set(_rule_hits(_text(item), THEMATIC_THEATERS))
+    if theater in THEMATIC_THEATERS:
+        found.add(theater)
+    return sorted(found)
+
+
 def _link_source_ok(ref):
     url = ref.get("source") or ref.get("basis_source") or ref.get("url")
     if not isinstance(url, str) or not url.strip():
@@ -286,6 +339,9 @@ def normalize_items(items):
     normalized = [copy.deepcopy(item) for item in items or []]
     for item in normalized:
         item["theater"] = tag_theater(item)
+        item["theater_kind"] = THEATER_KINDS.get(item["theater"])
+        item["geographic_theater"] = geographic_theater(item, item["theater"])
+        item["thematic_attributes"] = thematic_attributes(item, item["theater"])
         if item["theater"] == WESTERN_HEMISPHERE:
             item["theater_subregion"] = western_hemisphere_subregion(item)
             item["humanitarian_or_disaster"] = is_humanitarian_or_disaster(item)

@@ -24,6 +24,7 @@ def draft(candidate):
 def promote(c, rows, approve, queue):
     candidates={x['id']:x for x in queue(c)}
     prepared=[]
+    seen_in_batch=set()
     for row in rows:
         x=dict(row); ident=x.get('candidate_id'); candidate=candidates.get(ident)
         if not candidate or candidate['decision']!='approve':
@@ -40,10 +41,18 @@ def promote(c, rows, approve, queue):
             if not isinstance(x.get(key),str) or not x[key].strip(): raise ValueError('missing review field: '+key)
         if not isinstance(x.get('tags'),list) or not all(isinstance(t,str) for t in x['tags']): raise ValueError('tags must be a list of strings')
         if x['known_date']>dt.datetime.now(dt.timezone.utc).date().isoformat(): raise ValueError('future knowledge date')
+        # One review per candidate (16 Dec 2026): batch promotion refuses a second review of
+        # the same candidate, under another event key or the same one, and a repeat in one batch.
+        if ident in seen_in_batch:
+            raise ValueError('candidate ' + ident + ' appears twice in this batch; one review per candidate')
+        seen_in_batch.add(ident)
         prior=c.execute('SELECT event_key,payload FROM reviews').fetchall()
         for p in prior:
             old=json.loads(p['payload'])
-            if old.get('candidate_id')==ident and p['event_key']!=x['event_key']: raise ValueError('candidate already assigned to another event')
+            if old.get('candidate_id')==ident:
+                if p['event_key']!=x['event_key']:
+                    raise ValueError('candidate already assigned to another event; candidate ' + ident + ' already has a review entry; a second review is blocked')
+                raise ValueError('candidate ' + ident + ' already has a review entry under the same event key; a second review is blocked')
         x['queue_decision_reason']=candidate.get('decision_reason') or candidate.get('reason'); x['queue_decided_at']=candidate['decided_at']
         if candidate.get('collection_source') == 'external':
             # External side door: provenance comes from the queue record, not the review file,
